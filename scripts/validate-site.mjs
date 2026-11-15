@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { lastmodFor, readLedger } from "./sitemap-lastmod.mjs";
 
 const root = process.cwd();
 const site = "https://www.trust-schluesseldienstberlin.de";
@@ -54,6 +55,10 @@ for (const page of pages) {
   if (metas.length !== 1 || !metas[0]?.[1]) errors.push(`${rel}: genau eine Meta-Description erwartet`);
   if (canonicals.length !== 1) errors.push(`${rel}: genau ein Canonical erwartet`);
   if (h1s.length !== 1 || !decode(h1s[0]?.[1])) errors.push(`${rel}: genau eine nicht-leere H1 erwartet`);
+  for (const image of page.html.matchAll(/<img\b[^>]*>/gi)) {
+    const alt = image[0].match(/\balt=["']([^"']*)["']/i)?.[1];
+    if (alt === undefined || !alt.trim()) errors.push(`${rel}: Bild ohne aussagekräftiges alt-Attribut`);
+  }
   if (canonicals[0] === `${site}${page.route}`) canonicalPages.push({ ...page, title: decode(titles[0]?.[1] || ""), description: metas[0]?.[1] || "", canonical: canonicals[0] });
 
   const scripts = [...page.html.matchAll(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/gi)];
@@ -108,6 +113,13 @@ for (const page of canonicalPages) if (page.route !== "/" && !internalTargets.ha
 if (!sitemap.startsWith('<?xml version="1.0" encoding="UTF-8"?>') || !sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push("Sitemap: XML-Kopf oder Namespace fehlt");
 if (new Set(sitemapUrls).size !== sitemapUrls.length) errors.push("Sitemap enthält doppelte URLs");
 const canonicalUrls = new Set(canonicalPages.map((page) => page.canonical));
+const lastmodLedger = readLedger(root);
+const sitemapDates = new Map([...sitemap.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map(([, url, date]) => [url, date ?? null]));
+if (sitemapDates.size !== sitemapUrls.length) errors.push("Sitemap: unerwartetes URL- oder lastmod-Format");
+for (const page of canonicalPages) {
+  const slug = page.route.replace(/^\/|\/$/g, "");
+  if (sitemapDates.get(page.canonical) !== lastmodFor(page.html, lastmodLedger[slug])) errors.push(`${page.route}: lastmod passt nicht zum belegten Seitenstand`);
+}
 for (const url of sitemapUrls) if (!canonicalUrls.has(url)) errors.push(`Sitemap enthält keine bevorzugte Canonical-URL: ${url}`);
 for (const url of canonicalUrls) if (!sitemapUrls.includes(url)) errors.push(`Canonical-URL fehlt in Sitemap: ${url}`);
 const robots = fs.readFileSync(path.join(root, "robots.txt"), "utf8");
@@ -117,6 +129,7 @@ if (!navigationScript.includes("menu-toggle") || !navigationScript.includes("ari
 
 const pageByRoute = new Map(pages.map((page) => [page.route, page]));
 const home = pageByRoute.get("/")?.html || "";
+const serviceAreaHub = pageByRoute.get("/schlüsseldienst-in-der-nähe/")?.html || "";
 const emergency = pageByRoute.get("/leistung/schlüsselnotdienst/")?.html || "";
 const doorOpening = pageByRoute.get("/türöffnung-berlin-24h-notdienst/")?.html || "";
 const priceTransition = pageByRoute.get("/türöffnung-berlin-kosten/")?.html || "";
@@ -162,6 +175,30 @@ for (const price of ["59 €", "79 €", "99 €"]) if (!home.includes(price)) e
 for (const price of ["59 €", "79 €", "99 €", "89 €", "109 €", "129 €"]) if (!doorOpening.includes(price)) errors.push(`Türöffnung: veröffentlichter Preis fehlt: ${price}`);
 if (!home.includes("105 Bewertungen")) errors.push("Startseite: bestehende Anzahl von 105 Bewertungen fehlt");
 if (canonicalPages.some((page) => page.html.includes("Suchintention"))) errors.push("Sichtbare SEO-Templateformulierung Suchintention vorhanden");
+
+const districtRoutesFromHub = [...serviceAreaHub.matchAll(/href="\/(schlüsseldienst-[^"]+)\/"/g)]
+  .map((match) => `/${match[1]}/`)
+  .filter((route) => !["/schlüsseldienst-in-der-nähe/", "/schlüsseldienst-berlin-preise/"].includes(route));
+const uniqueDistrictRoutes = [...new Set(districtRoutesFromHub)];
+if (uniqueDistrictRoutes.length !== 67) errors.push(`Einsatzgebiets-Hub: 67 eindeutige Ortsseiten erwartet, gefunden ${uniqueDistrictRoutes.length}`);
+for (const route of uniqueDistrictRoutes) {
+  const page = pageByRoute.get(route);
+  if (!page) { errors.push(`Einsatzgebiets-Hub: Zielseite fehlt ${route}`); continue; }
+  const main = page.html.match(/<main>([\s\S]*?)<\/main>/i)?.[1] || "";
+  if (!main.includes('href="/schlüsseldienst-in-der-nähe/"')) errors.push(`${route}: Rücklink zum Einsatzgebiets-Hub fehlt im Hauptinhalt`);
+  const district = decode(page.html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "").replace(/^Schlüsseldienst\s+/, "").split(" – ")[0];
+  const title = decode(page.html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || "");
+  if (!title.startsWith(`Schlüsseldienst ${district}`)) errors.push(`${route}: Title beginnt nicht mit dem lokalen Hauptkeyword`);
+}
+for (const route of uniqueDistrictRoutes.filter((route) => !["/schlüsseldienst-wedding/", "/schlüsseldienst-gesundbrunnen/", "/schlüsseldienst-mitte/", "/schlüsseldienst-pankow/", "/schlüsseldienst-prenzlauerberg/", "/schlüsseldienst-reinickendorf/"].includes(route))) {
+  if (home.includes(`href="${route}"`)) errors.push(`Startseite: nicht priorisierte Ortsseite wird zu prominent verlinkt ${route}`);
+}
+if (!home.includes('href="/schlüsseldienst-in-der-nähe/">Alle Einsatzgebiete ansehen</a>')) errors.push("Startseite: Link zum vollständigen Einsatzgebiets-Hub fehlt");
+const keywordMap = JSON.parse(fs.readFileSync(path.join(root, "reports", "keyword-url-map.json"), "utf8"));
+if (keywordMap.mappings.length !== canonicalPages.length - 1) errors.push(`Keyword-Matrix: ${canonicalPages.length - 1} Einträge erwartet, gefunden ${keywordMap.mappings.length}`);
+const mappedUrls = new Set(keywordMap.mappings.map((item) => item.preferredUrl));
+for (const page of canonicalPages.filter((page) => page.route !== "/sitemap/")) if (!mappedUrls.has(page.route)) errors.push(`Keyword-Matrix: bevorzugte URL fehlt ${page.route}`);
+if (keywordMap.redirects.length !== 24) errors.push(`Keyword-Matrix: 24 Alias-Zuordnungen erwartet, gefunden ${keywordMap.redirects.length}`);
 
 const alternateSet = [
   ["de", `${site}/`],
@@ -239,6 +276,7 @@ for (const expectation of internationalExpectations) {
   if (canonical !== `${site}${expectation.route}`) errors.push(`${expectation.route}: Canonical ist nicht selbstreferenzierend`);
   if (/noindex/i.test(html)) errors.push(`${expectation.route}: darf nicht noindex sein`);
   if (!html.includes(`<h1>${expectation.h1}</h1>`)) errors.push(`${expectation.route}: vorgegebene H1 fehlt`);
+  if (!html.includes('<nav class="breadcrumb"') || !html.includes('aria-current="page"')) errors.push(`${expectation.route}: sichtbarer, zugänglicher Breadcrumb fehlt`);
   for (const fact of expectation.heroFacts) if (!html.includes(fact)) errors.push(`${expectation.route}: Hero-Fakt fehlt: ${fact}`);
   const priceToken = expectation.hreflang === "en" ? "€59" : "59 €";
   if ((html.split(priceToken).length - 1) < 4) errors.push(`${expectation.route}: Preis muss in Hero, Meta, Preisbereich und FAQ vorkommen`);

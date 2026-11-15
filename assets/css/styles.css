@@ -5265,7 +5265,7 @@ main section.district-case-section .district-case-photo img {
 
 @media (max-width: 860px) {
   .home-page .home-after-price-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 34px;
   }
 
@@ -5282,7 +5282,7 @@ main section.district-case-section .district-case-photo img {
 
   .home-page .home-after-price-content h2 {
     margin-bottom: 17px;
-    font-size: 29px;
+    font-size: 29px !important;
   }
 
   .home-page .home-after-price-content h3 {
@@ -5742,6 +5742,30 @@ main section.district-case-section .district-case-photo img {
   border-radius: 0 !important;
   background: transparent !important;
   color: #fff !important;
+}
+
+.area-hub-action {
+  max-width: 760px;
+  margin: 28px auto 0;
+  text-align: center;
+}
+
+.area-hub-action p { margin: 0 0 16px; }
+
+.service-area-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-area-group { padding: 26px; }
+.service-area-group h2 { margin-top: 0; font-size: clamp(24px, 2.2vw, 32px); }
+.service-area-group .compact-links { grid-template-columns: 1fr; }
+.local-priority-links .priority-area-links { margin-bottom: 16px; }
+
+@media (max-width: 760px) {
+  .service-area-groups { grid-template-columns: 1fr; }
+  .service-area-group { padding: 20px; }
 }
 
 /* Randbezirk pages — Trust editorial design */

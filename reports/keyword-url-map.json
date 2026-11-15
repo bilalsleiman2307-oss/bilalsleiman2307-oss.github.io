@@ -1,84 +1,736 @@
 {
-  "generatedAt": "2026-07-18",
-  "searchConsolePeriod": "letzte 3 Monate laut Projektbriefing",
+  "generatedAt": "2026-11-15",
   "mappings": [
     {
       "primaryKeyword": "Schlüsseldienst Berlin",
-      "intent": "lokal-kommerziell, allgemeine Anbieter- und Leistungswahl",
+      "intent": "lokal-kommerziell: Schlüsseldienst in Berlin auswählen und direkt kontaktieren",
       "preferredUrl": "/",
-      "supportingKeywords": ["seriöser Schlüsseldienst Berlin", "Schlüsseldienst in der Nähe", "Schlüsseldienst Berlin 24/7"],
-      "internalLinkingPages": ["/leistung/", "/schlüsseldienst-in-der-nähe/", "Navigation", "Footer", "Berliner Bezirksseiten"],
-      "mergedOldUrls": ["/startseite/"],
-      "searchConsoleStart": { "scope": "page", "clicks": 101, "impressions": 34084, "averagePosition": 23.69 }
+      "pageGroup": "home",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Locksmith Berlin – 24/7 Door Opening from €59",
+      "intent": "lokal-transaktional: Schlüsseldienst Berlin in en",
+      "preferredUrl": "/en/locksmith-berlin/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Cerrajero en Berlín 24 horas – Apertura desde 59 €",
+      "intent": "lokal-transaktional: Schlüsseldienst Berlin in es",
+      "preferredUrl": "/es/cerrajero-berlin/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Impressum",
+      "intent": "navigational: Unternehmens- und Kontaktdaten prüfen",
+      "preferredUrl": "/impressum/",
+      "pageGroup": "legal",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Leistungen",
+      "intent": "navigational: Website-Inhalte aufrufen",
+      "preferredUrl": "/leistung/",
+      "pageGroup": "service-index",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Montage von Sicherheitsschlössern",
+      "intent": "kommerziell: konkrete Schlüsseldienst-Leistung prüfen und beauftragen",
+      "preferredUrl": "/leistung/montage-von-sicherheitsschlösser/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlosswechsel Berlin",
+      "intent": "kommerziell: konkrete Schlüsseldienst-Leistung prüfen und beauftragen",
+      "preferredUrl": "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
       "primaryKeyword": "Schlüsselnotdienst Berlin",
-      "intent": "lokal-transaktional, akuter Notfall",
+      "intent": "lokal-transaktional: akute Hilfe bei Aussperrung oder Schlüsselproblem",
       "preferredUrl": "/leistung/schlüsselnotdienst/",
-      "supportingKeywords": ["Schlüsselnotdienst 24/7", "ausgesperrt Berlin", "Schlüssel verloren Berlin", "Schlüssel abgebrochen"],
-      "internalLinkingPages": ["/", "/leistung/", "/türöffnung-berlin-24h-notdienst/", "/schlüsseldienst-in-der-nähe/"],
-      "mergedOldUrls": [],
-      "searchConsoleStart": { "scope": "query", "clicks": 0, "impressions": 1261, "averagePosition": 52.8 }
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Türöffnung Berlin",
-      "intent": "lokal-transaktional, Tür öffnen lassen",
-      "preferredUrl": "/türöffnung-berlin-24h-notdienst/",
-      "supportingKeywords": ["Türöffnung Berlin 24/7", "Wohnungstür öffnen Berlin", "Tür zu Schlüssel steckt innen", "Tür abgeschlossen"],
-      "internalLinkingPages": ["/", "/leistung/", "/leistung/schlüsselnotdienst/", "/schlüsseldienst-berlin-preise/"],
-      "mergedOldUrls": ["/leistung/schlüsseldienst-berlin-türöffnung-notdienst-24h/"],
-      "searchConsoleStart": {
-        "query": { "clicks": 1, "impressions": 390, "averagePosition": 44.76 },
-        "page": { "impressions": 68, "averagePosition": 20.28 }
-      }
+      "primaryKeyword": "Sicherheitstechnik & Einbruchschutz Berlin",
+      "intent": "kommerziell: konkrete Schlüsseldienst-Leistung prüfen und beauftragen",
+      "preferredUrl": "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Tür zugefallen Berlin",
-      "intent": "lokal-transaktional, konkrete Türöffnung",
+      "primaryKeyword": "Öffnung bei abgeschlossenen Türen",
+      "intent": "kommerziell: konkrete Schlüsseldienst-Leistung prüfen und beauftragen",
+      "preferredUrl": "/leistung/öffnung-bei-abgeschlossenen-türen/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Öffnung bei zugefallenen Türen",
+      "intent": "kommerziell: konkrete Schlüsseldienst-Leistung prüfen und beauftragen",
       "preferredUrl": "/leistung/öffnung-bei-zugefallenen-türen/",
-      "supportingKeywords": ["zugefallene Tür öffnen", "Tür nur zugefallen", "Türöffnung zugefallene Tür"],
-      "internalLinkingPages": ["/türöffnung-berlin-24h-notdienst/", "/leistung/schlüsselnotdienst/", "/ratgeber/tuer-zugefallen-berlin/"],
-      "mergedOldUrls": [],
-      "searchConsoleStart": { "scope": "page", "impressions": 31, "averagePosition": 15.03 }
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Tür zugefallen was tun",
-      "intent": "informational, erste Hilfe und Entscheidung",
-      "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
-      "supportingKeywords": ["Tür zugefallen Tipps", "ausgesperrt was tun", "Tür zugefallen ohne Schlüssel"],
-      "internalLinkingPages": ["/ratgeber/", "/leistung/öffnung-bei-zugefallenen-türen/"],
-      "mergedOldUrls": ["/tür-zugefallen-was-tun/"],
-      "searchConsoleStart": null
+      "primaryKeyword": "Chaveiro em Berlim 24 horas – Abertura a partir de 59 €",
+      "intent": "lokal-transaktional: Schlüsseldienst Berlin in pt-BR",
+      "preferredUrl": "/pt/chaveiro-berlim/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Schlüsseldienst Berlin Preise",
-      "intent": "kommerziell, Preisvergleich vor Beauftragung",
-      "preferredUrl": "/schlüsseldienst-berlin-preise/",
-      "supportingKeywords": ["Türöffnung Berlin Kosten", "Schlüsseldienst Festpreis", "Türöffnung Preise", "Schlüsseldienst Zuschläge"],
-      "internalLinkingPages": ["/", "/türöffnung-berlin-24h-notdienst/", "/leistung/schlüsselnotdienst/", "/ratgeber/schluesseldienst-kosten-berlin/"],
-      "mergedOldUrls": ["/türöffnung-berlin-kosten/"],
-      "searchConsoleStart": {
-        "cluster": { "clicks": 0, "impressionsApprox": 65 },
-        "mergedPage": { "clicks": 0, "impressions": 18, "averagePosition": 25.33 }
-      }
+      "primaryKeyword": "Ratgeber",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/",
+      "pageGroup": "guide-index",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüssel verloren in Berlin",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/schluessel-verloren-berlin/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
       "primaryKeyword": "Schlüsseldienst Kosten Berlin",
-      "intent": "informational, Kostenfaktoren verstehen",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
       "preferredUrl": "/ratgeber/schluesseldienst-kosten-berlin/",
-      "supportingKeywords": ["was kostet ein Schlüsseldienst", "Schlüsseldienst Kostenfaktoren", "Türöffnung Zuschläge"],
-      "internalLinkingPages": ["/ratgeber/", "/schlüsseldienst-berlin-preise/"],
-      "mergedOldUrls": [],
-      "searchConsoleStart": { "scope": "price-and-cost-query-cluster", "clicks": 0, "impressionsApprox": 65 }
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Sicherheitsschloss montieren Berlin",
-      "intent": "lokal-kommerziell, geplante Sicherheitsmontage",
-      "preferredUrl": "/leistung/montage-von-sicherheitsschlösser/",
-      "supportingKeywords": ["Sicherheitsschloss nachrüsten", "Sicherheitsschloss Montage", "Türsicherheit Berlin"],
-      "internalLinkingPages": ["/leistung/", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/"],
-      "mergedOldUrls": [],
-      "searchConsoleStart": { "scope": "page", "clicks": 2, "impressions": 208 }
+      "primaryKeyword": "Tür zugefallen in Berlin",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüssel steckt innen – Tür zu",
+      "intent": "navigational: Website-Inhalte aufrufen",
+      "preferredUrl": "/schlüssel-steckt-innen-tür-zu/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Adlershof",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Adlershof",
+      "preferredUrl": "/schlüsseldienst-adlershof/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Baumschulenweg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Baumschulenweg",
+      "preferredUrl": "/schlüsseldienst-baumschulenweg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Berlin Preise",
+      "intent": "kommerziell: Preise und Zuschläge vor einer Beauftragung prüfen",
+      "preferredUrl": "/schlüsseldienst-berlin-preise/",
+      "pageGroup": "price",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Biesdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Biesdorf",
+      "preferredUrl": "/schlüsseldienst-biesdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Britz",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Britz",
+      "preferredUrl": "/schlüsseldienst-britz/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Buch",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Buch",
+      "preferredUrl": "/schlüsseldienst-buch/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Buckow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Buckow",
+      "preferredUrl": "/schlüsseldienst-buckow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Charlottenburg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Charlottenburg",
+      "preferredUrl": "/schlüsseldienst-charlottenburg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Dahlem",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Dahlem",
+      "preferredUrl": "/schlüsseldienst-dahlem/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Fennpfuhl",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Fennpfuhl",
+      "preferredUrl": "/schlüsseldienst-fennpfuhl/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Französisch Buchholz",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Französisch Buchholz",
+      "preferredUrl": "/schlüsseldienst-franzoesisch-buchholz/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Friedenau",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Friedenau",
+      "preferredUrl": "/schlüsseldienst-friedenau/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "mit belegtem Einsatzbeispiel erweitert"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Friedrichsfelde",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Friedrichsfelde",
+      "preferredUrl": "/schlüsseldienst-friedrichsfelde/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Friedrichshagen",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Friedrichshagen",
+      "preferredUrl": "/schlüsseldienst-friedrichshagen/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Friedrichshain",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Friedrichshain",
+      "preferredUrl": "/schlüsseldienst-friedrichshain/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Frohnau",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Frohnau",
+      "preferredUrl": "/schlüsseldienst-frohnau/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Gesundbrunnen",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Gesundbrunnen",
+      "preferredUrl": "/schlüsseldienst-gesundbrunnen/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Grunewald",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Grunewald",
+      "preferredUrl": "/schlüsseldienst-grunewald/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Haselhorst",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Haselhorst",
+      "preferredUrl": "/schlüsseldienst-haselhorst/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Heiligensee",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Heiligensee",
+      "preferredUrl": "/schlüsseldienst-heiligensee/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Hellersdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Hellersdorf",
+      "preferredUrl": "/schlüsseldienst-hellersdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Hermsdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Hermsdorf",
+      "preferredUrl": "/schlüsseldienst-hermsdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Hohenschönhausen",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Hohenschönhausen",
+      "preferredUrl": "/schlüsseldienst-hohenschoenhausen/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst in der Nähe",
+      "intent": "lokal-navigational: passendes Berliner Einsatzgebiet auswählen",
+      "preferredUrl": "/schlüsseldienst-in-der-nähe/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Johannisthal",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Johannisthal",
+      "preferredUrl": "/schlüsseldienst-johannisthal/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Karlshorst",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Karlshorst",
+      "preferredUrl": "/schlüsseldienst-karlshorst/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Karow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Karow",
+      "preferredUrl": "/schlüsseldienst-karow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Kaulsdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Kaulsdorf",
+      "preferredUrl": "/schlüsseldienst-kaulsdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Kladow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Kladow",
+      "preferredUrl": "/schlüsseldienst-kladow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Köpenick",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Köpenick",
+      "preferredUrl": "/schlüsseldienst-koepenick/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Kreuzberg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Kreuzberg",
+      "preferredUrl": "/schlüsseldienst-kreuzberg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Lankwitz",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Lankwitz",
+      "preferredUrl": "/schlüsseldienst-lankwitz/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "mit belegtem Einsatzbeispiel erweitert"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Lichtenberg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Lichtenberg",
+      "preferredUrl": "/schlüsseldienst-lichtenberg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Lichtenrade",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Lichtenrade",
+      "preferredUrl": "/schlüsseldienst-lichtenrade/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Lichterfelde",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Lichterfelde",
+      "preferredUrl": "/schlüsseldienst-lichterfelde/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Mahlsdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Mahlsdorf",
+      "preferredUrl": "/schlüsseldienst-mahlsdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Mariendorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Mariendorf",
+      "preferredUrl": "/schlüsseldienst-mariendorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Marienfelde",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Marienfelde",
+      "preferredUrl": "/schlüsseldienst-marienfelde/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Marzahn",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Marzahn",
+      "preferredUrl": "/schlüsseldienst-marzahn/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Mitte",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Mitte",
+      "preferredUrl": "/schlüsseldienst-mitte/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Moabit",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Moabit",
+      "preferredUrl": "/schlüsseldienst-moabit/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Müggelheim",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Müggelheim",
+      "preferredUrl": "/schlüsseldienst-mueggelheim/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Neukölln",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Neukölln",
+      "preferredUrl": "/schlüsseldienst-neukölln/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Niederschönhausen",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Niederschönhausen",
+      "preferredUrl": "/schlüsseldienst-niederschoenhausen/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Pankow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Pankow",
+      "preferredUrl": "/schlüsseldienst-pankow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Prenzlauer Berg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Prenzlauer Berg",
+      "preferredUrl": "/schlüsseldienst-prenzlauerberg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Rahnsdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Rahnsdorf",
+      "preferredUrl": "/schlüsseldienst-rahnsdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Reinickendorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Reinickendorf",
+      "preferredUrl": "/schlüsseldienst-reinickendorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Rosenthal",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Rosenthal",
+      "preferredUrl": "/schlüsseldienst-rosenthal/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Rudow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Rudow",
+      "preferredUrl": "/schlüsseldienst-rudow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Rummelsburg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Rummelsburg",
+      "preferredUrl": "/schlüsseldienst-rummelsburg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Schmargendorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Schmargendorf",
+      "preferredUrl": "/schlüsseldienst-schmargendorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Schöneberg",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Schöneberg",
+      "preferredUrl": "/schlüsseldienst-schoeneberg/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Siemensstadt",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Siemensstadt",
+      "preferredUrl": "/schlüsseldienst-siemensstadt/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Spandau",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Spandau",
+      "preferredUrl": "/schlüsseldienst-spandau/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Staaken",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Staaken",
+      "preferredUrl": "/schlüsseldienst-staaken/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Steglitz",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Steglitz",
+      "preferredUrl": "/schlüsseldienst-steglitz/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Tegel",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Tegel",
+      "preferredUrl": "/schlüsseldienst-tegel/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Tempelhof",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Tempelhof",
+      "preferredUrl": "/schlüsseldienst-tempelhof/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Tiergarten",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Tiergarten",
+      "preferredUrl": "/schlüsseldienst-tiergarten/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Treptow",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Treptow",
+      "preferredUrl": "/schlüsseldienst-treptow/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Wannsee",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Wannsee",
+      "preferredUrl": "/schlüsseldienst-wannsee/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Wedding",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Wedding",
+      "preferredUrl": "/schlüsseldienst-wedding/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "priorisiert und individuell"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Weißensee",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Weißensee",
+      "preferredUrl": "/schlüsseldienst-weißensee/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Westend",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Westend",
+      "preferredUrl": "/schlüsseldienst-westend/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Wilhelmsruh",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Wilhelmsruh",
+      "preferredUrl": "/schlüsseldienst-wilhelmsruh/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Wilmersdorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Wilmersdorf",
+      "preferredUrl": "/schlüsseldienst-wilmersdorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Wittenau",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Wittenau",
+      "preferredUrl": "/schlüsseldienst-wittenau/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst Zehlendorf",
+      "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Zehlendorf",
+      "preferredUrl": "/schlüsseldienst-zehlendorf/",
+      "pageGroup": "Einsatzgebiet",
+      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+    },
+    {
+      "primaryKeyword": "Türöffnung Berlin",
+      "intent": "lokal-transaktional: Türöffnung in Berlin beauftragen",
+      "preferredUrl": "/türöffnung-berlin-24h-notdienst/",
+      "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    }
+  ],
+  "redirects": [
+    {
+      "sourceUrl": "/startseite/",
+      "preferredUrl": "/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schlüsseldienst-köpenick/",
+      "preferredUrl": "/schlüsseldienst-koepenick/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schlüsseldienst-schöneberg/",
+      "preferredUrl": "/schlüsseldienst-schoeneberg/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schlüsseldienst-französisch-buchholz/",
+      "preferredUrl": "/schlüsseldienst-franzoesisch-buchholz/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/leistung/schlüsseldienst-berlin-türöffnung-notdienst-24h/",
+      "preferredUrl": "/türöffnung-berlin-24h-notdienst/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/türöffnung-berlin-kosten/",
+      "preferredUrl": "/schlüsseldienst-berlin-preise/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/tür-zugefallen-was-tun/",
+      "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/ratgeber/tuer-zugefallen-pankow/",
+      "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/ratgeber/tuer-zugefallen-wedding/",
+      "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/ratgeber/schluessel-verloren-gesundbrunnen/",
+      "preferredUrl": "/ratgeber/schluessel-verloren-berlin/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/ratgeber/schluessel-verloren-mitte/",
+      "preferredUrl": "/ratgeber/schluessel-verloren-berlin/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/impressum.html",
+      "preferredUrl": "/impressum/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-gesundbrunnen.html",
+      "preferredUrl": "/schlüsseldienst-gesundbrunnen/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-lichtenberg.html",
+      "preferredUrl": "/schlüsseldienst-lichtenberg/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-marzahn.html",
+      "preferredUrl": "/schlüsseldienst-marzahn/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-neukoelln.html",
+      "preferredUrl": "/schlüsseldienst-neukölln/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-pankow.html",
+      "preferredUrl": "/schlüsseldienst-pankow/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-prenzlauerberg.html",
+      "preferredUrl": "/schlüsseldienst-prenzlauerberg/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-schoeneberg.html",
+      "preferredUrl": "/schlüsseldienst-schoeneberg/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-spandau.html",
+      "preferredUrl": "/schlüsseldienst-spandau/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-tempelhof.html",
+      "preferredUrl": "/schlüsseldienst-tempelhof/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-treptow.html",
+      "preferredUrl": "/schlüsseldienst-treptow/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-wedding.html",
+      "preferredUrl": "/schlüsseldienst-wedding/",
+      "method": "canonical plus immediate meta refresh"
+    },
+    {
+      "sourceUrl": "/schluesseldienst-wilmersdorf.html",
+      "preferredUrl": "/schlüsseldienst-wilmersdorf/",
+      "method": "canonical plus immediate meta refresh"
     }
   ]
 }
