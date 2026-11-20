@@ -47,6 +47,17 @@ const canonicalPages = [];
 const internalTargets = new Map();
 for (const page of pages) {
   const rel = path.relative(root, page.file).replaceAll("\\", "/");
+  if (/\b105\s+(?:Google[- ]?)?(?:Bewertungen|Rezensionen|reviews|reseñas|avaliações)/iu.test(page.html)) errors.push(`${rel}: veraltete Bewertungsanzahl`);
+  if (/"(?:reviewCount|ratingCount)"\s*:/.test(page.html)) errors.push(`${rel}: feste Bewertungsanzahl im Schema`);
+  const visibleQuestions = [...page.html.matchAll(/<details class="faq-item"><summary>([\s\S]*?)<\/summary>/g)].map((m) => decode(m[1]).toLowerCase());
+  if (new Set(visibleQuestions).size !== visibleQuestions.length) errors.push(`${rel}: doppelte FAQ-Frage`);
+  for (const question of page.html.matchAll(/<details class="faq-item"><summary>([\s\S]*?)<\/summary>/g)) if (!question[1].includes("<h3>")) errors.push(`${rel}: FAQ-Frage ohne H3`);
+  let previousHeading = 0;
+  for (const match of (page.html.match(/<main>([\s\S]*?)<\/main>/)?.[1] || "").matchAll(/<h([1-6])\b/g)) {
+    const level = Number(match[1]);
+    if (level > previousHeading + 1) errors.push(`${rel}: Überschriftenebene übersprungen vor H${level}`);
+    previousHeading = level;
+  }
   const titles = [...page.html.matchAll(/<title>([\s\S]*?)<\/title>/gi)];
   const metas = [...page.html.matchAll(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/gi)];
   const canonicals = [...page.html.matchAll(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/gi)].map((m) => m[1]);
@@ -144,7 +155,7 @@ if (homeTitle !== "Schlüsseldienst Berlin 24/7 | Türöffnung ab 59 €") error
 if (homeDescription.length < 145 || homeDescription.length > 160) errors.push(`Startseite: Meta Description hat ${homeDescription.length} statt 145–160 Zeichen`);
 if (!home.includes('<h1><span class="home-h1-brand">Trust Schlüsseldienst Berlin</span><span class="home-h1-offer"> – Türöffnung ab 59 €</span></h1>')) errors.push("Startseite: vorgegebene H1 fehlt");
 if (!home.includes("Tür zugefallen, ausgesperrt, Schlüssel verloren oder Schloss defekt?")) errors.push("Startseite: neuer Hero-Einleitungstext fehlt");
-if (!home.includes('class="home-hero-rating"') || !home.includes("5,0</strong> · 105 Bewertungen")) errors.push("Startseite: kompakter Google-Hinweis fehlt");
+if (!home.includes('class="home-hero-rating"') || !home.includes("5,0</strong> Sterne")) errors.push("Startseite: kompakter Google-Hinweis fehlt");
 if ((home.match(/<li>[^<]+<\/li>/g) || []).filter((item) => /24\/7 Schlüsselnotdienst|10–30 Minuten|ohne Beschädigung|Festpreis vor der Anfahrt/.test(item)).length < 4) errors.push("Startseite: vier Vertrauenspunkte fehlen");
 if (!home.includes('<h2>Preise für die Türöffnung bei zugefallener Tür</h2>')) errors.push("Startseite: Preisüberschrift fehlt");
 if (!home.includes('</section><section id="preise" class="section-soft home-price-section">')) errors.push("Startseite: Preisbereich folgt nicht direkt auf den Hero");
@@ -159,7 +170,7 @@ if (!home.includes('name="twitter:title"') || !home.includes('name="twitter:desc
 for (const href of ["/türöffnung-berlin-24h-notdienst/", "/leistung/schlüsselnotdienst/", "/schlüsseldienst-berlin-preise/", "/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/", "/leistung/schlüsselnotdienst/#schluessel-abgebrochen", "/schlüssel-steckt-innen-tür-zu/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/", "/#kontakt", "/schlüsseldienst-gesundbrunnen/", "/schlüsseldienst-wedding/", "/schlüsseldienst-prenzlauerberg/", "/schlüsseldienst-pankow/", "/schlüsseldienst-mitte/", "/schlüsseldienst-reinickendorf/"]) {
   if (!home.includes(`href="${href}"`)) errors.push(`Startseite: Pflichtlink fehlt ${href}`);
 }
-if ((home.match(/<details class="faq-item">/g) || []).length !== 8) errors.push("Startseite: genau acht sichtbare FAQ erwartet");
+if ((home.match(/<details class="faq-item">/g) || []).length !== 11) errors.push("Startseite: elf sichtbare, unterschiedliche FAQ erwartet");
 if (!emergency.includes('<h1>Schlüsselnotdienst Berlin</h1>')) errors.push("Schlüsselnotdienst: exakte H1 fehlt");
 for (const href of ["/türöffnung-berlin-24h-notdienst/", "/schlüsseldienst-berlin-preise/", "/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/"]) {
   if (!emergency.includes(`href="${href}"`)) errors.push(`Schlüsselnotdienst: Pflichtlink fehlt ${href}`);
@@ -173,7 +184,7 @@ if (!fallenService.includes('href="/ratgeber/tuer-zugefallen-berlin/"')) errors.
 if (!fallenGuide.includes('href="/leistung/öffnung-bei-zugefallenen-türen/"')) errors.push("Zugefallen-Ratgeber: Link zur Leistung fehlt");
 for (const price of ["59 €", "79 €", "99 €"]) if (!home.includes(price)) errors.push(`Startseite: Trust-Preis fehlt: ${price}`);
 for (const price of ["59 €", "79 €", "99 €", "89 €", "109 €", "129 €"]) if (!doorOpening.includes(price)) errors.push(`Türöffnung: veröffentlichter Preis fehlt: ${price}`);
-if (!home.includes("105 Bewertungen")) errors.push("Startseite: bestehende Anzahl von 105 Bewertungen fehlt");
+if (/\b105\s+(?:Google-)?Bewertungen/u.test(home)) errors.push("Startseite: veraltete Bewertungsanzahl vorhanden");
 if (canonicalPages.some((page) => page.html.includes("Suchintention"))) errors.push("Sichtbare SEO-Templateformulierung Suchintention vorhanden");
 
 const districtRoutesFromHub = [...serviceAreaHub.matchAll(/href="\/(schlüsseldienst-[^"]+)\/"/g)]

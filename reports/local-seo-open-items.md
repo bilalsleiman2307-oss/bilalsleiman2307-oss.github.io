@@ -1,6 +1,6 @@
 # Offene lokale Originalinformationen
 
-Stand: 2026-11-15
+Stand: 2026-11-20
 
 Die folgenden bestehenden Einsatzgebietsseiten bleiben indexierbar und technisch erreichbar. Für eine weitere inhaltliche Vertiefung fehlen im Repository jedoch überprüfbare eigene Einsatzfotos, dokumentierte Türsituationen oder andere originale Unternehmensinformationen. Deshalb wurden keine Einsätze, Straßen-Erfahrungen oder Niederlassungen erfunden.
 

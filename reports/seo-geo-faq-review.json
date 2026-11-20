@@ -1,0 +1,1258 @@
+{
+  "date": "2026-11-20",
+  "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7",
+  "canonicalUrls": 88,
+  "districtPages": 67,
+  "existingFaqCount": 299,
+  "finalFaqCount": 312,
+  "inventory": [
+    {
+      "url": "/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Berlin?",
+        "Wird der Festpreis wirklich vor der Anfahrt am Telefon vereinbart?",
+        "Wie schnell ist der Schlüsseldienst vor Ort?",
+        "Wird eine zugefallene Tür ohne Beschädigung geöffnet?",
+        "Was passiert, wenn die Tür abgeschlossen ist?",
+        "Welche Legitimation ist für die Türöffnung erforderlich?",
+        "Ist ein Profilzylinder im Türöffnungspreis enthalten?",
+        "Ist der Schlüsselnotdienst nachts und am Wochenende erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": [
+        {
+          "question": "Wie erkenne ich einen seriösen Schlüsseldienst in Berlin?",
+          "answer": "Prüfen Sie die Unternehmensanschrift und fragen Sie vor der Beauftragung nach dem Gesamtpreis für die beschriebene Türsituation einschließlich Anfahrt. Lassen Sie sich erklären, wann zusätzliche Kosten entstehen können. Bei Trust werden Leistung und Preis vorab besprochen. Material oder weitere Arbeiten führen wir nur mit Ihrer Zustimmung aus; Sie erhalten eine nachvollziehbare Rechnung."
+        },
+        {
+          "question": "Was mache ich, wenn meine Wohnungstür zugefallen ist?",
+          "answer": "Prüfen Sie zuerst, ob eine Vertrauensperson einen Ersatzschlüssel hat. Vermeiden Sie Hebelversuche oder Werkzeug am Türrahmen. Wenn Sie Hilfe benötigen, nennen Sie beim Anruf die Adresse und sagen Sie, ob die Tür nur zugefallen oder abgeschlossen ist und ob ein Schlüssel innen steckt. Für eine nur zugefallene Tür gilt tagsüber der veröffentlichte Preis ab 59 €."
+        },
+        {
+          "question": "Welche Berliner Bezirke deckt Trust Schlüsseldienst ab?",
+          "answer": "Unser Einsatzgebiet ist Berlin. Auf der Einsatzgebietsseite finden Sie die vorhandenen Informationen zu Bezirken und Ortsteilen, darunter Wedding, Gesundbrunnen, Mitte, Prenzlauer Berg, Pankow und Reinickendorf. Der Unternehmenssitz liegt in der Ramlerstr. 2a, 13355 Berlin. Die Ortsseiten beschreiben Einsatzgebiete, keine weiteren Filialen. Anfahrt und voraussichtliche Ankunft klären wir für Ihre konkrete Adresse."
+        }
+      ]
+    },
+    {
+      "url": "/en/locksmith-berlin/",
+      "existingQuestions": [
+        "How much does a door opening cost in Berlin?",
+        "Can you open a shut door without damage?",
+        "How quickly can you arrive?",
+        "Is Trust available 24/7?",
+        "Is the locksmith service open now?",
+        "Can I receive locksmith information in English?",
+        "Does a key left inside cost more?",
+        "What if my key is lost or broken?",
+        "Do you provide a lock changing service?",
+        "Is a new cylinder included in the opening price?",
+        "What proof do I need for the door opening?"
+      ],
+      "improvedAnswers": [
+        {
+          "question": "Is the locksmith service open now?",
+          "answer": "Yes. You can contact Trust 24 hours a day, including nights, weekends and public holidays. Call with your full Berlin address and door condition so we can confirm the price, travel charge and current arrival estimate. The travel time depends on your location, traffic and current availability."
+        }
+      ],
+      "removedQuestions": [
+        {
+          "question": "Is Trust available 24/7?",
+          "answer": "Yes. The emergency locksmith service is available 24 hours a day, seven days a week, including weekends and public holidays."
+        }
+      ],
+      "addedQuestions": []
+    },
+    {
+      "url": "/es/cerrajero-berlin/",
+      "existingQuestions": [
+        "¿Cuánto cuesta abrir una puerta en Berlín?",
+        "¿Se puede abrir la puerta sin causar daños?",
+        "¿Cuánto tardáis en llegar?",
+        "¿El servicio funciona las 24 horas?",
+        "¿Cuesta más si la llave está puesta por dentro?",
+        "¿Qué hacéis si la llave está perdida o rota?",
+        "¿El bombín está incluido en la apertura?",
+        "¿Qué documento necesito para abrir la puerta?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/impressum/",
+      "existingQuestions": [
+        null
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/leistung/",
+      "existingQuestions": [
+        null
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/leistung/montage-von-sicherheitsschlösser/",
+      "existingQuestions": [
+        "Wann ist ein Zylinder- oder Schlosswechsel sinnvoll?",
+        "Wird Material ohne Zustimmung eingebaut?",
+        "Was gehört zu wirksamem Einbruchschutz an der Tür?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/",
+      "existingQuestions": [
+        "Wann ist ein Zylinder- oder Schlosswechsel sinnvoll?",
+        "Wird Material ohne Zustimmung eingebaut?",
+        "Was gehört zu wirksamem Einbruchschutz an der Tür?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": [
+        {
+          "question": "Was kostet ein Schlosswechsel inklusive Montage in Berlin?",
+          "answer": "Bei einem Schlosswechsel hängen die Kosten vom vorhandenen Schloss, der passenden Ersatzkomponente und dem Montageaufwand ab. Der veröffentlichte Arbeitsbetrag für einen Zylinderwechsel liegt je nach Zeitfenster bei 89 €, 109 € oder 129 €. Der Profilzylinder selbst ist nicht darin enthalten. Schloss und Zylinder sind unterschiedliche Bauteile; das konkrete Angebot einschließlich Anfahrt und Material klären wir vor dem Einbau."
+        },
+        {
+          "question": "Muss ich nach einem Schlüsselverlust den Schließzylinder wechseln?",
+          "answer": "Nicht bei jedem Schlüsselverlust ist ein Wechsel nötig. Entscheidend ist, ob jemand den Schlüssel Ihrer Wohnung zuordnen kann, etwa weil er zusammen mit einem Ausweis oder Adressunterlagen verloren ging. Bei einer Schließanlage sollten Sie außerdem die Verwaltung informieren. Nach der Einschätzung besprechen wir ein gegebenenfalls geeignetes Ersatzmodell und den Preis, bevor Material eingebaut wird."
+        },
+        {
+          "question": "Wie lange dauert ein Schließzylinderwechsel?",
+          "answer": "Die Dauer hängt von Tür, Beschlag, Zylinder und dem Zugang zur Befestigung ab. Bei einer offenen, technisch intakten Tür ist der Austausch anders zu planen als bei einer verriegelten Tür mit defektem Zylinder. Wir nennen deshalb keine pauschale Minutengarantie. Vor dem Einbau prüfen wir die Maße und erklären den benötigten Arbeitsumfang."
+        },
+        {
+          "question": "Kann ich einen defekten Schließzylinder sofort austauschen lassen?",
+          "answer": "Sie können uns bei einem defekten Zylinder auch über den 24/7-Notdienst erreichen. Ob ein Austausch direkt möglich ist, hängt von den benötigten Maßen, dem Schließsystem und der Verfügbarkeit einer passenden Komponente ab. Wir prüfen zuerst die Ursache, denn auch Schloss oder Türspannung können Probleme verursachen. Material, Montage und Preis stimmen wir vor der Arbeit ab."
+        }
+      ]
+    },
+    {
+      "url": "/leistung/schlüsselnotdienst/",
+      "existingQuestions": [
+        "Wann hilft der Schlüsselnotdienst in Berlin?",
+        "Was ist der Unterschied zwischen zugefallener und abgeschlossener Tür?",
+        "Wie werden Preis und mögliche Zusatzkosten vereinbart?",
+        "Welche Berechtigung ist für die Öffnung erforderlich?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": [
+        {
+          "question": "Ist der Schlüsselnotdienst jetzt auch nachts, sonntags und an Feiertagen erreichbar?",
+          "answer": "Ja. Sie erreichen den Schlüsselnotdienst telefonisch 24 Stunden täglich, auch am Wochenende und an Feiertagen. Nennen Sie die Einsatzadresse und das Problem an Tür oder Schloss. Wir klären, welche Hilfe benötigt wird, wie die Anfahrt für Ihre Adresse aussieht und welcher Preis für die beschriebene Leistung vereinbart wird, bevor der Auftrag beginnt."
+        },
+        {
+          "question": "Was kostet der Schlüsselnotdienst nachts oder am Wochenende?",
+          "answer": "Für eine nur zugefallene Tür gelten die veröffentlichten Zeitfenster: von 07 bis 20 Uhr ab 59 €, von 20 bis 00 Uhr 79 € und von 00 bis 07 Uhr 99 €, jeweils inklusive Mehrwertsteuer. Bei abgeschlossenen Türen gelten andere Tabellenpreise. Anfahrt, Besonderheiten und zusätzliches Material werden vor der Beauftragung ausdrücklich geklärt."
+        },
+        {
+          "question": "Wie schnell kommt der Schlüsselnotdienst bei einer Aussperrung?",
+          "answer": "Üblicherweise beträgt die Anfahrt in Berlin 10 bis 30 Minuten. Das ist keine garantierte Ankunftsfrist: Einsatzadresse, Verkehr, Zugang zum Gebäude und aktuelle Auftragslage beeinflussen die Zeit. Geben Sie beim Anruf die vollständige Anschrift sowie Aufgang oder Hinterhaus an. Sie erhalten dann eine Einschätzung für Ihren konkreten Einsatzort."
+        }
+      ]
+    },
+    {
+      "url": "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/",
+      "existingQuestions": [
+        "Wann ist ein Zylinder- oder Schlosswechsel sinnvoll?",
+        "Wird Material ohne Zustimmung eingebaut?",
+        "Was gehört zu wirksamem Einbruchschutz an der Tür?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/leistung/öffnung-bei-abgeschlossenen-türen/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/leistung/öffnung-bei-zugefallenen-türen/",
+      "existingQuestions": [
+        "Lässt sich eine nur zugefallene Tür meist ohne Schaden öffnen?",
+        "Was darf ich bei einer zugefallenen Tür selbst versuchen?",
+        "Welche Angaben helfen bei der telefonischen Preiseinschätzung?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/pt/chaveiro-berlim/",
+      "existingQuestions": [
+        "Quanto custa abrir uma porta em Berlim?",
+        "A porta pode ser aberta sem danos?",
+        "Em quanto tempo vocês chegam?",
+        "O atendimento funciona 24 horas?",
+        "Fica mais caro quando a chave está por dentro?",
+        "O que acontece se a chave sumiu ou quebrou?",
+        "O cilindro está incluído na abertura?",
+        "Qual comprovante é necessário para abrir a porta?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/ratgeber/",
+      "existingQuestions": [
+        null
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/ratgeber/schluessel-verloren-berlin/",
+      "existingQuestions": [
+        "Muss nach einem verlorenen Schlüssel immer der Zylinder gewechselt werden?",
+        "Was sollte ich nach einem Schlüsselverlust zuerst tun?",
+        "Wie wird vor einer Türöffnung die Berechtigung geprüft?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/ratgeber/schluesseldienst-kosten-berlin/",
+      "existingQuestions": [
+        "Wovon hängen die Kosten einer Türöffnung ab?",
+        "Werden mögliche Zuschläge vor Beginn genannt?",
+        "Ist Material im Preis der Türöffnung enthalten?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/ratgeber/tuer-zugefallen-berlin/",
+      "existingQuestions": [
+        "Lässt sich eine nur zugefallene Tür meist ohne Schaden öffnen?",
+        "Was darf ich bei einer zugefallenen Tür selbst versuchen?",
+        "Welche Angaben helfen bei der telefonischen Preiseinschätzung?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüssel-steckt-innen-tür-zu/",
+      "existingQuestions": [
+        "Muss nach einem verlorenen Schlüssel immer der Zylinder gewechselt werden?",
+        "Was sollte ich nach einem Schlüsselverlust zuerst tun?",
+        "Wie wird vor einer Türöffnung die Berechtigung geprüft?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [
+        {
+          "question": "Muss nach einem verlorenen Schlüssel immer der Zylinder gewechselt werden?",
+          "answer": "Nicht automatisch. Entscheidend ist, ob der Schlüssel einer konkreten Adresse zugeordnet werden kann und ein Sicherheitsrisiko besteht. Im Zweifel sollte die Situation fachlich geprüft werden."
+        },
+        {
+          "question": "Was sollte ich nach einem Schlüsselverlust zuerst tun?",
+          "answer": "Prüfen Sie mögliche Fundorte, informieren Sie bei Mietobjekten gegebenenfalls Vermieter oder Hausverwaltung und lassen Sie sich beraten, bevor Material ausgetauscht wird."
+        },
+        {
+          "question": "Wie wird vor einer Türöffnung die Berechtigung geprüft?",
+          "answer": "Vor der Öffnung wird die Zugangsberechtigung nachvollziehbar geprüft. Liegt der Ausweis in der Wohnung, kann die Prüfung unmittelbar nach der Öffnung ergänzt werden."
+        }
+      ],
+      "addedQuestions": [
+        {
+          "question": "Kann die Tür geöffnet werden, wenn der Schlüssel innen steckt?",
+          "answer": "Ja, wir helfen auch bei einer geschlossenen Tür mit innen steckendem Schlüssel. Teilen Sie beim Anruf mit, ob die Tür nur zugefallen oder zusätzlich abgeschlossen ist und ob außen ein Schlüsselloch vorhanden ist. Diese Angaben helfen bei der Vorbereitung. Vor Ort prüfen wir Tür und Schließsystem und erklären das passende Vorgehen."
+        },
+        {
+          "question": "Kostet die Türöffnung mehr, wenn der Schlüssel innen steckt?",
+          "answer": "Ein innen steckender Schlüssel erhöht den Preis der Türöffnung bei Trust nicht. Entscheidend bleiben der Türzustand und das geltende Zeitfenster. Für eine nur zugefallene Tür beginnt der veröffentlichte Preis tagsüber bei 59 €. Anfahrt und Festpreis vereinbaren wir vor dem Auftrag. Ein neuer Zylinder wird nur nach zusätzlicher Absprache eingebaut."
+        },
+        {
+          "question": "Hilft ein Ersatzschlüssel, wenn auf der Innenseite ein Schlüssel steckt?",
+          "answer": "Das hängt vom Schließzylinder ab. Manche Zylinder lassen sich auch dann von außen mit einem passenden Schlüssel betätigen, andere nicht. Versuchen Sie nicht, den Schlüssel mit Gewalt zu drehen. Wenn sich die Tür nicht normal öffnen lässt, schildern Sie uns die Situation. Wir prüfen, welche Öffnung zur vorhandenen Technik passt."
+        },
+        {
+          "question": "Wie weise ich meine Berechtigung nach, wenn der Ausweis in der Wohnung liegt?",
+          "answer": "Sagen Sie beim Anruf, dass der Ausweis nicht zugänglich ist. Die Berechtigung muss trotzdem nachvollziehbar geprüft werden. Je nach Situation hilft zunächst eine andere geeignete Bestätigung; den Ausweis zeigen Sie unmittelbar nach der Öffnung. Eine Türöffnung ohne nachvollziehbare Zugangsberechtigung führen wir nicht aus."
+        }
+      ]
+    },
+    {
+      "url": "/schlüsseldienst-adlershof/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-baumschulenweg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-berlin-preise/",
+      "existingQuestions": [
+        "Wovon hängen die Kosten einer Türöffnung ab?",
+        "Werden mögliche Zuschläge vor Beginn genannt?",
+        "Ist Material im Preis der Türöffnung enthalten?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": [
+        {
+          "question": "Was kostet eine Türöffnung inklusive Anfahrt?",
+          "answer": "Der Einstiegspreis ab 59 € gilt von 07 bis 20 Uhr für eine nur zugefallene, nicht abgeschlossene Tür. Die Anfahrt wird vor der Beauftragung für Ihre Adresse ausdrücklich besprochen. Aus dem Einstiegspreis allein lässt sich deshalb kein Gesamtpreis für jede Adresse und Türsituation ableiten. Lassen Sie sich am Telefon den vereinbarten Gesamtbetrag für den beschriebenen Auftrag nennen."
+        }
+      ]
+    },
+    {
+      "url": "/schlüsseldienst-biesdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-britz/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-buch/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-buckow/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-charlottenburg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-dahlem/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-fennpfuhl/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-franzoesisch-buchholz/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-friedenau/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Berlin Friedenau?",
+        "Wie schnell ist der Schlüsseldienst in Friedenau?",
+        "Öffnen Sie eine nur zugefallene Altbautür ohne Beschädigung?",
+        "Was muss ich bei einem innen steckenden Schlüssel angeben?",
+        "Wird in Friedenau automatisch ein neuer Zylinder eingebaut?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-friedrichsfelde/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-friedrichshagen/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-friedrichshain/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-frohnau/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-gesundbrunnen/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Gesundbrunnen?",
+        "Wie schnell ist der Schlüsseldienst in Gesundbrunnen?",
+        "Wird eine nur zugefallene Tür beschädigt?",
+        "Muss ich mich vor der Türöffnung ausweisen?",
+        "Wird bei Schlüsselverlust automatisch der Zylinder gewechselt?",
+        "Ist Trust Schlüsseldienst Berlin nachts in Gesundbrunnen erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-grunewald/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-haselhorst/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-heiligensee/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-hellersdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-hermsdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-hohenschoenhausen/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-in-der-nähe/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-johannisthal/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-karlshorst/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-karow/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-kaulsdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-kladow/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-koepenick/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-kreuzberg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-lankwitz/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Berlin Lankwitz?",
+        "Wie lange dauert die Anfahrt nach Lankwitz?",
+        "Öffnen Sie auch Haus- und Nebentüren in Lankwitz?",
+        "Was passiert bei einem klemmenden Schloss oder Zylinder?",
+        "Ist der Schlüsselnotdienst in Lankwitz nachts erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-lichtenberg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-lichtenrade/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-lichterfelde/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-mahlsdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-mariendorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-marienfelde/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-marzahn/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-mitte/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Berlin-Mitte?",
+        "Wie schnell kommen Sie zum Alexanderplatz oder Hackeschen Markt?",
+        "Öffnen Sie auch Büros und Gewerberäume?",
+        "Was gilt, wenn der Ausweis hinter der Wohnungstür liegt?",
+        "Ist ein neues Schloss im Preis enthalten?",
+        "Kann eine zugefallene Wohnungstür ohne Beschädigung geöffnet werden?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-moabit/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-mueggelheim/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-neukölln/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-niederschoenhausen/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-pankow/",
+      "existingQuestions": [
+        "Wie hoch ist der Einstiegspreis für eine Türöffnung in Pankow?",
+        "Sind Sie auch in Niederschönhausen und an der Wollankstraße im Einsatz?",
+        "Was ist bei einer Türzusatzsicherung wichtig?",
+        "Wie weisen Eigentümer oder Mieter ihre Berechtigung nach?",
+        "Öffnen Sie zugefallene Türen ohne Beschädigung?",
+        "Kann ich einen Zylinderwechsel direkt mitbeauftragen?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-prenzlauerberg/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Prenzlauer Berg?",
+        "Öffnen Sie auch Altbautüren ohne Beschädigung?",
+        "Wann ist der Schlüsseldienst an der Schönhauser Allee?",
+        "Was passiert, wenn mein Ausweis in der Wohnung liegt?",
+        "Tauschen Sie nach einer Öffnung automatisch das Schloss?",
+        "Kann ich Trust Schlüsseldienst Berlin per WhatsApp erreichen?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-rahnsdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-reinickendorf/",
+      "existingQuestions": [
+        "Was kostet eine Türöffnung in Reinickendorf?",
+        "Wie schnell erreichen Sie Tegel oder Wittenau?",
+        "Ist der Schlüsseldienst am Wochenende und nachts erreichbar?",
+        "Was geschieht bei einem klemmenden Schließzylinder?",
+        "Wie funktioniert die Berechtigungsprüfung?",
+        "Wird eine nur zugefallene Tür beschädigt?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-rosenthal/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-rudow/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-rummelsburg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-schmargendorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-schoeneberg/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-siemensstadt/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-spandau/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-staaken/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-steglitz/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-tegel/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-tempelhof/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-tiergarten/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-treptow/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-wannsee/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-wedding/",
+      "existingQuestions": [
+        "Was kostet der Schlüsseldienst in Wedding bei einer zugefallenen Tür?",
+        "Kommt der Schlüsselnotdienst auch nachts nach Wedding?",
+        "Wie lange dauert die Anfahrt zum Leopoldplatz oder zur Müllerstraße?",
+        "Kann eine zugefallene Tür ohne Schaden geöffnet werden?",
+        "Welche Nachweise brauche ich für meine Wohnung?",
+        "Sind Zylinder und Material im Preis der Türöffnung enthalten?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-weißensee/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-westend/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-wilhelmsruh/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-wilmersdorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-wittenau/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/schlüsseldienst-zehlendorf/",
+      "existingQuestions": [
+        "Kann eine zugefallene Tür schonend geöffnet werden?",
+        "Welche Legitimation ist für die Türöffnung nötig?",
+        "Ist Trust Schlüsseldienst Berlin rund um die Uhr erreichbar?"
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/sitemap/",
+      "existingQuestions": [
+        null
+      ],
+      "improvedAnswers": [],
+      "removedQuestions": [],
+      "addedQuestions": []
+    },
+    {
+      "url": "/türöffnung-berlin-24h-notdienst/",
+      "existingQuestions": [
+        "Welche Türen öffnet Trust Schlüsseldienst Berlin?",
+        "Kann eine zugefallene Tür ohne Beschädigung geöffnet werden?",
+        "Was kostet eine Türöffnung in Berlin?",
+        "Warum wird vor der Öffnung die Berechtigung geprüft?"
+      ],
+      "improvedAnswers": [
+        {
+          "question": "Kann eine zugefallene Tür ohne Beschädigung geöffnet werden?",
+          "answer": "Ja. Eine nur zugefallene und nicht abgeschlossene Tür öffnen wir ohne Beschädigung. Sagen Sie beim Anruf, ob ein Schlüssel innen steckt oder eine zusätzliche Sicherung vorhanden ist. Bei einer verriegelten, bereits beschädigten oder technisch defekten Tür gilt diese Zusage nicht pauschal. Dann prüfen wir vor Ort, welche Methode zur Tür passt."
+        },
+        {
+          "question": "Was kostet eine Türöffnung in Berlin?",
+          "answer": "Eine nur zugefallene Tür kostet von 07 bis 20 Uhr ab 59 €, von 20 bis 00 Uhr 79 € und von 00 bis 07 Uhr 99 €, jeweils inklusive Mehrwertsteuer. Für abgeschlossene Türen gelten die gesonderten Tabellenpreise. Den Gesamtpreis für Ihre Türsituation einschließlich Anfahrt und möglicher Zusatzarbeiten besprechen wir vor der Beauftragung."
+        }
+      ],
+      "removedQuestions": [],
+      "addedQuestions": [
+        {
+          "question": "Muss bei einer Türöffnung das Schloss aufgebohrt werden?",
+          "answer": "Nein. Eine nur zugefallene, nicht abgeschlossene Tür öffnen wir ohne Beschädigung. Bei verriegelten Türen oder einem Defekt prüfen wir zuerst Schloss, Zylinder und Beschlag. Ob ein Eingriff in den Zylinder erforderlich ist, lässt sich erst anhand dieser Prüfung entscheiden. Methode, Folgen und gegebenenfalls zusätzlich benötigtes Material werden vor der Ausführung besprochen."
+        },
+        {
+          "question": "Wie lange dauert eine professionelle Türöffnung?",
+          "answer": "Eine feste Dauer können wir vor der Prüfung nicht seriös nennen. Türart, Verriegelung, vorhandene Sicherungen und mögliche Defekte bestimmen den Aufwand. Die Anfahrtszeit ist davon zu unterscheiden. Beschreiben Sie die Situation bereits am Telefon; vor Ort erklären wir das Vorgehen. Wenn sich zusätzlicher Aufwand zeigt, wird er vor der Ausführung besprochen."
+        }
+      ]
+    }
+  ],
+  "keywordPriorities": [
+    {
+      "query": "schlüsseldienst berlin prenzlauer berg",
+      "clicks": 0,
+      "impressions": 608,
+      "position": 24.1,
+      "target": "/schlüsseldienst-prenzlauerberg/",
+      "rankingUrl": "unbekannt; GSC-Export nach Suchanfrage UND Seite erforderlich",
+      "action": "Lokale Inhalte, Meta-Daten und Preis-FAQ erhalten. Leistungsintro verdeutlicht Notdienst; serviceLinks führt gezielt zum Schlosswechsel."
+    },
+    {
+      "query": "schlüsselnotdienst berlin prenzlauer berg",
+      "clicks": 0,
+      "impressions": 165,
+      "position": null,
+      "target": "/schlüsseldienst-prenzlauerberg/"
+    },
+    {
+      "query": "schlüsseldienst in der nähe",
+      "clicks": 3,
+      "impressions": 369,
+      "position": 9.4,
+      "ctrPercent": 0.813,
+      "target": "/schlüsseldienst-in-der-nähe/",
+      "rankingUrl": "unbekannt",
+      "action": "Bestehenden Hub und Startseitenverlinkung erhalten. Keine zweite Zielseite aufgebaut. Startseiten-FAQ erklärt Einsatzgebiet; Preise/Anfahrt präzisiert."
+    },
+    {
+      "query": "schlüsseldienst berlin in der nähe",
+      "clicks": 0,
+      "impressions": 46,
+      "position": null
+    },
+    {
+      "query": "chaveiro perto de mim",
+      "clicks": 1,
+      "impressions": 37,
+      "position": null,
+      "target": "/pt/chaveiro-berlim/",
+      "action": "Bereits natürlich im lokalen Haupttext; keine Wiederholungen ergänzt."
+    },
+    {
+      "query": "schlüsseldienst in der nähe günstig",
+      "clicks": 1,
+      "impressions": 13,
+      "position": null,
+      "action": "Keine Billigwerbung; veröffentlichte Preise mit Bedingungen."
+    },
+    {
+      "query": "schlüsseldienst in der nähe preise",
+      "clicks": 1,
+      "impressions": 11,
+      "position": null,
+      "target": "/schlüsseldienst-berlin-preise/"
+    },
+    {
+      "query": "schlüsseldienst berlin near me",
+      "clicks": 1,
+      "impressions": 11,
+      "position": null,
+      "target": "/en/locksmith-berlin/"
+    },
+    {
+      "query": "24 hour locksmith near me",
+      "clicks": 0,
+      "impressions": 12,
+      "position": null,
+      "target": "/en/locksmith-berlin/",
+      "action": "Bereits im Area-Abschnitt abgedeckt. Zwei gleichartige Erreichbarkeits-FAQ zusammengeführt."
+    },
+    {
+      "query": "schlüsseldienst in der nähe jetzt geöffnet",
+      "clicks": 0,
+      "impressions": 12,
+      "position": null,
+      "action": "Bestehende 24/7-Angaben beibehalten; Notdienst-FAQ ergänzt."
+    },
+    {
+      "query": "schloss austausch in meiner nähe",
+      "clicks": 0,
+      "impressions": 10,
+      "position": null,
+      "target": "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"
+    },
+    {
+      "query": "schlüssel nachmachen berlin prenzlauer berg",
+      "clicks": 0,
+      "impressions": 13,
+      "position": null,
+      "action": "Nicht beworben; Schlüsselkopien im Projekt nicht als Leistung bestätigt."
+    },
+    {
+      "query": "fazer cópia de chaves perto de mim",
+      "clicks": 1,
+      "impressions": 3,
+      "position": null,
+      "action": "Nicht beworben; keine erfundene Dienstleistung."
+    }
+  ],
+  "technical": {
+    "fixed": [
+      "Unpassende Schlüsselverlust-FAQ auf Schlüssel-steckt-innen-Seite ersetzt",
+      "Zwei widersprüchlich formulierte Türöffnungs-FAQ präzisiert",
+      "Doppelte englische Erreichbarkeitsfrage zusammengeführt",
+      "Veraltete Bewertungsanzahl aus allen Vorlagen/HTML entfernt; keine neue feste Anzahl",
+      "FAQ-H3 ohne Layout-Neugestaltung; CSS-Cacheversion aktualisiert"
+    ],
+    "preserved": [
+      "88 URLs, 67 Ortsseiten, alle Titles, Meta-Descriptions, H1, Canonicals und hreflang",
+      "robots.txt: User-agent * / Allow /; keine Sperre für Googlebot, Bingbot oder OAI-SearchBot",
+      "Serverseitig ausgeliefertes statisches HTML, kein JS für Inhalt oder interne Links erforderlich",
+      "24 bestehende Meta-Refresh-Aliase; kein Infrastrukturwechsel"
+    ],
+    "ratingEvidence": {
+      "primary": "Google-Profil wegen Consent nicht maschinenlesbar; Direktprüfung offen",
+      "secondary": "Aktueller Verzeichniseintrag listet Trust mit passender Ramlerstraße, Telefonnummer und 5,0 Google-Sternen; Anzahl nicht übernommen",
+      "source": "https://die-besten-schluesseldienste.de/verzeichnis/berlin/berlin/"
+    },
+    "open": [
+      "Tatsächlich rankende GSC-URL und Kannibalisierung nicht aus Query-Summen bestimmbar",
+      "Keine Zusage für KI-Nennung, Ranking oder FAQ-Rich-Results",
+      "31 Ortsseiten benötigen weiterhin Originalinformationen laut local-seo-open-items.md",
+      "Core Web Vitals als Felddaten nicht erhoben; Browserprüfungen sind kein CrUX-Nachweis",
+      "Google-Sterne vor Veröffentlichung im eigenen Business-Profil nochmals bestätigen"
+    ]
+  },
+  "tests": [
+    "Build und SEO-Validator: 112 HTML, 88 Canonicals, 88 Sitemap-URLs, 0 Fehler, 0 Warnungen",
+    "Schema.org extern: erster Durchlauf 88 Seiten mit 0 Fehlern und 0 Warnungen. Finale Wiederholung nach Zusammenführung einer englischen FAQ durch HTTP 405/429 am Validator-Endpunkt blockiert; kein abschließender externer Pass behauptet. Finale lokale JSON-LD- und Sichtbarkeitsprüfungen bestanden.",
+    "Randbezirksvalidator: 15 Seiten bestanden",
+    "lastmod-Tests: 3 bestanden",
+    "Browser lokal: Chrome, 18 Seiten bei 1440/390/320 px, FAQ, Menü, Sprache, Kontaktlinks und Überlauf geprüft",
+    "Keine Änderungen an Telefonnummer oder WhatsApp-Link",
+    "Kein Push oder Deployment"
+  ]
+}

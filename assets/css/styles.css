@@ -706,6 +706,13 @@ body {
 h1,
 h2,
 h3,
+.faq-item summary h3 {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
 .faq-item summary {
   font-family: "Inter", "Segoe UI", Arial, Helvetica, sans-serif;
   color: #101114;

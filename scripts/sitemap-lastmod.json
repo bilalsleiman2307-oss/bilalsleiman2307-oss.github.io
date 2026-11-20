@@ -1,388 +1,403 @@
 {
   "": {
-    "date": "2026-11-15",
-    "fingerprint": "e0393662298f0e06088136fd08a6835027c907a3ca3f56f3a61cb3f9fc896e14",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "5d625e281575a0538f8f19488992b35673a787829637067a8a81511355166df2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+  },
+  "en/locksmith-berlin": {
+    "date": "2026-11-20",
+    "fingerprint": "3ba48295f1a80303f9a970af9bfd6780194bcc093035e8237ae0cb0041a33fa6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+  },
+  "es/cerrajero-berlin": {
+    "date": "2026-11-20",
+    "fingerprint": "b562e952b764de4cd67f125d9f0faafa81df1be0fad4c25545426c188c5822b2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/montage-von-sicherheitsschlösser": {
-    "date": "2026-11-15",
-    "fingerprint": "19e02cd67c2832b356d4aa89e9c8054c89efcf554d249b885fb047ae2fd3364c",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "3ef6dfa2294210fd8b73c4ea2cf1925e7a30dab78a2cd1617f75331132a3906c",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln": {
-    "date": "2026-11-15",
-    "fingerprint": "0153812579a7359be64ec669c4afdba755c6ba5787db21b54e9528518df6f408",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "add300e116c3397547566d14f58188b030e499216e445db02c3954c4c1dd57b0",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/schlüsselnotdienst": {
-    "date": "2026-11-15",
-    "fingerprint": "abc4163b8592433f4462046708ac734895db227661f4bd24bb735c16de7d7814",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "32aaf5209ddb29d9b809859d3044dc3be413b6e2f43e6495f38b7f8696fce28a",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi": {
-    "date": "2026-11-15",
-    "fingerprint": "61b4ac045c8972dcdcb3438f3f8aecf4f60fa42ffa46d72d419750707a7e89ea",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "a74f0a1850d0acdf6b471c4255aa3c87922e1c2fc0f591e39c75161b8532a0bb",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/öffnung-bei-abgeschlossenen-türen": {
-    "date": "2026-11-15",
-    "fingerprint": "a83961287db7edefb0b601ff9818cd860db417223cd78dab3f95936c988b7026",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "f5734cd12c65ab6a831c668afcef9cb9789afb498012de75ffb636ca2024b320",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "leistung/öffnung-bei-zugefallenen-türen": {
-    "date": "2026-11-15",
-    "fingerprint": "d50067b67e2b6884f91f90cc7b606a625253d1bb0b3f2e38d99607430ec14acc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "7eb4dd2b95fa01fa7d8f7580469e28e5d102c046a8af08c84d4060d0cfd6e55a",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+  },
+  "pt/chaveiro-berlim": {
+    "date": "2026-11-20",
+    "fingerprint": "6d28f3caa20bcfd94fe0b0ec342ee9dd96cf9dac63692934d8a5f4bc7548d4bd",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüssel-steckt-innen-tür-zu": {
-    "date": "2026-11-15",
-    "fingerprint": "8bfe48dff43ce8d0f7196868fc796fb8cc8732af842438facffeba0de9e0ff3f",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "cb875a65c40287641d7aa42b22ed790feda83deb8b3a01a5e3cfdcedfa21f07f",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-adlershof": {
-    "date": "2026-11-15",
-    "fingerprint": "d17d0463ece870b1c9d44af11dd41af2db9553d16549d26926476b01688a8302",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "2b121689bf12e2078a299aa92b147ac60e0c8c25aadacdc9685899c2469de576",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-baumschulenweg": {
-    "date": "2026-11-15",
-    "fingerprint": "e4cc1b1f9c81d5231707b80235beadd51aef28bdf8132981c046797882e843d5",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "4fca70df6301b9eb9c873f1069d40b5aed99093e27206e5566ea877bf3519e8e",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-berlin-preise": {
-    "date": "2026-11-15",
-    "fingerprint": "b8217eff736edeabc5c9d9c6a278b0698a4ad0d10fbdd687daa1d24ccbee4ef2",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "9e933e486e1f57d6e7894a23c6c2ceeb629633d9e6625f429d83de8696e4b3bd",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-biesdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "0b03ecc59ddb0d8594abd0e52efa7d2d1507b3c300ead7f9d0ea2a0b01b11df0",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "35b71bab6caea84020d94b74c3af3b28b6f650b511d2beb329aedc925b30a6c3",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-britz": {
-    "date": "2026-11-15",
-    "fingerprint": "76309232b0a3ab10b6ad389aeb3b68c8e4faed7179b1a210e19ef4d3355abf58",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "59f803a841d8a67cf6dcd8352d56562d2f58790e8c6d8688116ae1118def3d42",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-buch": {
-    "date": "2026-11-15",
-    "fingerprint": "e15c7bb9cf6e420c117f219b5a3b76ef42883ab473a1ff8398252614f4665987",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "cc8bb155f2974c8fa2096f757fc16cf77a8f935f1dd044d6bee85f930eff7a5b",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-buckow": {
-    "date": "2026-11-15",
-    "fingerprint": "337deed9ce4aea4b312f01368833ae64b863905fedb1162c3053bd060c050cf7",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "1c69223b7ecd454794535799f4460bd2f5b98cbe341e1fc354da16b19d822f73",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-charlottenburg": {
-    "date": "2026-11-15",
-    "fingerprint": "00b143ff989684b826816e58c7c9ea794a4b39ac6b6b6c18037d0e6fcda3e7af",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "3ea823fb6d83f61788cb321df4bf1d3d8b7cc8320db45f824d4a762bce9908cf",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-dahlem": {
-    "date": "2026-11-15",
-    "fingerprint": "3575cc34a4f5b688bf810d38a165f19c91e16b11f25f9894394f8e7ff52e3215",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "8d5811c12720998a804b5e7e7f3c5d4a9722ecdc37122f8b5b5af38d4009ca18",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-fennpfuhl": {
-    "date": "2026-11-15",
-    "fingerprint": "f9e5194ac927bd1ac5314f805897ec72b2d09f572fe0eb34068777cac1e70948",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "318d7f900a55a195d8aee7afb84acc721ae216a63adea021f660688fcd2c48f1",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-franzoesisch-buchholz": {
-    "date": "2026-11-15",
-    "fingerprint": "56e7a95ca8ddafef188789b754ea11642e34a9de59f81edb7f233b3d5733778d",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "01511748a4f59cc15ad27daf9f37723e41664418d15dc248e695bef62871a91e",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-friedenau": {
-    "date": "2026-11-15",
-    "fingerprint": "16df9bb006277d7b402bd5776fe6a7c147bbacd8af95330efd99b6818585e485",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "b2e576976a552b6ca55f3f8d4195ffee8b6bc29635a3d8082c82d4899946580a",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-friedrichsfelde": {
-    "date": "2026-11-15",
-    "fingerprint": "4f904dba5f3383cddf2b03f5ceba4a4f1ed0c7425a8a2b831865eae0520cb6cc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "64a8a2f180287552cf55b99090e0629d6297d381bc5de3a9a1d6ad0dd85f8605",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-friedrichshagen": {
-    "date": "2026-11-15",
-    "fingerprint": "9d178a7c8d7515bed8f6d642d532b7bc890f9b4b3f9d83c9bb1e7d2dab898563",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "9af60043a1a610a6167b2c23f32ca1bb6f0196e5218f778a3281b79499eb7ab2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-friedrichshain": {
-    "date": "2026-11-15",
-    "fingerprint": "4488a7ee37a062c3ff0316710cad7f31ce8261d875cbccb8e704da0178d98387",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "e4af906d045d1923d3cc64566894bb610155b9e533f090ebc2e3d25157c316a9",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-frohnau": {
-    "date": "2026-11-15",
-    "fingerprint": "940dafa5c88ecabbcdf8267b5f672034d3c1f57108b524b389a1833f5e740fb9",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "67fa5420ad64c8793fc5850e6226d34199ff0892d19e481c8ea30787a4a418d2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-gesundbrunnen": {
-    "date": "2026-11-15",
-    "fingerprint": "87dc1e8b393317e333357cfdcc9bc70aa1cff19266197d9e9463387c93b3308e",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "8e46e11dfbcab2bd024fafe009c50d989b26785a05cb52669fcf839d50c68dd9",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-grunewald": {
-    "date": "2026-11-15",
-    "fingerprint": "1cf67084193a6ffc3268efd230534afd574f9e3f3cacfefe5aef00769788d24a",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "c2a955b943a4cdec4328417a3793296821f0f25d980f0bf4563e04fa0c20a6f1",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-haselhorst": {
-    "date": "2026-11-15",
-    "fingerprint": "70a6d556f6176953603d0cea8ffc727bbf69dfdf48d39f0c5ec5af6063f941f1",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d53e0a61c04fe9fa8390e7761aa49c1c9ebccc331be7b1afaad9b92e7ef31a4f",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-heiligensee": {
-    "date": "2026-11-15",
-    "fingerprint": "bece8419b6c99745f331d819e076ff6ee3dbcf9d76f7e0ab22cb793dc680ca85",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "6377cbca7ea8882c034c966a50c5eab5f2cdd6b24135184c13580b6c664e5248",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-hellersdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "805aea0a4fbd678fa917f5b75049b81cdbc491f4c99c6a2e35e7deaaab79fb65",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "5ad36f4832551185bfcca19050188c984954255470f60fe93a55cfe2a0dbc200",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-hermsdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "35100ea7317bbd7163c0d770f0f08f94fa4c5088b5977e238db479ce7e0ccf82",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "29f2a0dcdda8b083d2989f5c4391519b9980d4c50dffc35e4f3867c0b2f0b0b4",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-hohenschoenhausen": {
-    "date": "2026-11-15",
-    "fingerprint": "4a81c2dad611aabcd7b8d5d7ae4dd69142c2ec1a6ed6c1d23f0d4ecfb7c605d0",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "69a7c197501c259508a552775015aa13253e1da784890aa57500dcb340fc6bc3",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-in-der-nähe": {
-    "date": "2026-11-15",
-    "fingerprint": "d5ac9008d4392f1de10ef2d7e65ef97cf6797f0e7dd65aa86470cecab5cc364f",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "867c7eb4ee97d077e254a7f5798ef3e9296182327b8fc2eb67926f93dc5a4389",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-johannisthal": {
-    "date": "2026-11-15",
-    "fingerprint": "c90675eafb19d018383622a7ce5747e745d2894dee1fba03574f2c3695d8a09d",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "87b3ca1d96cc030f265ab4a5ae5ceea082397ae152d4b2d461539a8799812d36",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-karlshorst": {
-    "date": "2026-11-15",
-    "fingerprint": "e0cb6fb1370badbf43811b111e54cf3c015fd1242bedf0170d61d8df30de651c",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "424c99661022fa1c7ae12eba6f0aa0db29717989d71ee88eaf54f20fb7f51b63",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-karow": {
-    "date": "2026-11-15",
-    "fingerprint": "d12bedfd1a64fa2b854fa954cc27111e05dd5c52aed89d85bd82fd944d82ac49",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "4acc58423ecfbfe577bfef4fae0a4e873ff1ff9fb5775abadaccd85304db6eea",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-kaulsdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "04654930bcb87331cd6fc8a938ee63a1204f78bc03308265fa763da8f6bd86eb",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "1cbf0e1787708b3c0a29f85d59e8ee624e9b5269fe9bbf93582352bc9b92ead6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-kladow": {
-    "date": "2026-11-15",
-    "fingerprint": "ba37631cf2e2dd07aa6995f2b198289ec224b5dacd83a76a3490b1cc67bfa0f0",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "74c73ef53600489fe355680af6a4184872baf8e275efa1a8aca8574f9b4a0d41",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-koepenick": {
-    "date": "2026-11-15",
-    "fingerprint": "d9f5a7e4cf76cc2230383d1a4a9e8ea76c9777274eb0950671fdf24114817180",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d186868704cfce7c6226b338e89c0ee7a4656b29a923a79bdccb5650f4d8ee41",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-kreuzberg": {
-    "date": "2026-11-15",
-    "fingerprint": "f4a2e4a8aeab7984d3a592b53f2ff46b078578c0afc0d4fe2c3518f5eb3aade8",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "2cdb01e841ed2bb14ca41f8ea03ab32e000df36479f789e68aadbe271bdc32d6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-lankwitz": {
-    "date": "2026-11-15",
-    "fingerprint": "f2adcb8aff2e67a49ea479637775e54391d5a1c7a6f53f176d0c1c1031af67ba",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "8f8e19d48ee2c608217a879c1f824874f9f714195ed4b739c28cdfdc6c9e097b",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-lichtenberg": {
-    "date": "2026-11-15",
-    "fingerprint": "2e594a50d66031b57532d6c97f3e8eb9c7c38722ad4bcce839952839e2454fb5",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d86a4bac71626dbe257d8c593c857852aed904e8253fa6930f3c33df946d04a3",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-lichtenrade": {
-    "date": "2026-11-15",
-    "fingerprint": "b149fcc22f6f18f12079c56d60d67f669d2ee4d7215dd957dfabfdc3a74e4fb1",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "b1257d461d07c0441e86c48a2b2349869d6cac49cac466a899e29fe74978d27d",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-lichterfelde": {
-    "date": "2026-11-15",
-    "fingerprint": "07e37a9c47e6a649a1265936e024c94b78b0ad345cd52a0d2caa9fae91b6eed8",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "1a5d344358d80b6564ef024bd10633c11908dfa60c226ff88006c74453c9d1d4",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-mahlsdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "ce4f283ada76c88dddc80093e263ba6f1c9fbc72284b3571be7036bbf6ffe2b4",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "3b6f7ad3a4b73ecf09d5ae3f4374792113799d8a9f5c5eef6a122fb0cfd09a05",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-mariendorf": {
-    "date": "2026-11-15",
-    "fingerprint": "8de0ac028b3ab656cfc47140575d0c48c79a5eeb8a533ad673882b63c4980722",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d91c6943ba0f8dcda022372cf624cc2e9d12fecadd03e13fa698febc965e4f80",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-marienfelde": {
-    "date": "2026-11-15",
-    "fingerprint": "4aea44ea42b6f027eaa3a73aa38a7e12b4113b45a6b9c80223cd89a26582c289",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "43ee68bdcbfb857147353c4275229ab30f4a99303f6760a26acd3af387453439",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-marzahn": {
-    "date": "2026-11-15",
-    "fingerprint": "bbcb0d1822c0f06d9cd76f95df7d0fb2806007826e91f7b0d0b151de7952205c",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "5f122a3a2e22be9d5a0737d9e9b46ce4953eb25c25ce789cecc80dea749cc0a4",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-mitte": {
-    "date": "2026-11-15",
-    "fingerprint": "da1615a9e0c31d7a115c8deaccae4db72e9737dbe83626b6eac5171ff0382b4e",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "f939feef3f18ca6280062c445e9f17a20c7e94d574ee047038dd5fe66539cc43",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-moabit": {
-    "date": "2026-11-15",
-    "fingerprint": "a0263acff26e99bd21ae9ffbebae4b7131e0a1403f982c93371cb1c68aac6a3f",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "4e3a1a347d233e176952cb5faf135c6cc33df32eb8e308516cbdb665af5ad485",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-mueggelheim": {
-    "date": "2026-11-15",
-    "fingerprint": "5d6c24296466e87764e87e787bf627192d0fd52bb7a891ea9ff81c9fce81a47b",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "a9e314aaf50f5f74076dc3703535e6b34e39c2194d0b5b02a4559d483332a3db",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-neukölln": {
-    "date": "2026-11-15",
-    "fingerprint": "bd4ddd6866b017a4c7e134f86b859fc7420715dbf08ff66763cb309d30bdb4e0",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "703f8a33e463a4c8bfb63491bc835e660ea447c4e62444e7f86e207fef51dd1c",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-niederschoenhausen": {
-    "date": "2026-11-15",
-    "fingerprint": "10c7459c70be8d1ebee89680b4266235e8d09c0eedf7590284d42b09bb7e88a1",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "0ae90596e31675f51df314a190e3bc359b35b625b2b3559793a1c1900339fa49",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-pankow": {
-    "date": "2026-11-15",
-    "fingerprint": "f5b347777580579ce2b151718c749c370213d4f95ff5378e9cf317a00b54a70b",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "b24ebdd548c85573d76459ae51b41bd6c8cfdd0bb104878b675489cd82119f72",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-prenzlauerberg": {
-    "date": "2026-11-15",
-    "fingerprint": "c55b254009644b064014769efad385fec5486ac0c841be38e5cc188403758628",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "639d98df96a52b3068b1fe0fcf0c0e450a5e7c7b916af5c694c227b6353138b2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-rahnsdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "9cb5b8466d460939d72452ca6492b9df958519af18dbff2ab93e0a0238f5b1eb",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "8636140849f379e3bb9339f3c2e9d434e26a94bc0b96c882072d1545097c977c",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-reinickendorf": {
-    "date": "2026-11-15",
-    "fingerprint": "89bc40b4e44d24818335fd928a708588131f3a6266819fe0ffb512bff5555baa",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "3a16d2038dc8537af4d4a5d8e0772447fb332fe5db80d6ea185ae337e9a88b52",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-rosenthal": {
-    "date": "2026-11-15",
-    "fingerprint": "153eebfd7c2e9d9eed2883763a0b3f5fb759781cab7afe386775c11ec43f4642",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "ff32269a19b8920b16174b05af49a2412a5a59ed80a8ab167bba87f7f16cc433",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-rudow": {
-    "date": "2026-11-15",
-    "fingerprint": "3fbedd22ebe80549dcd7876300b8d14fe5ecf572034d152635ddbd7f8417e86c",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d89cf81789dfb83ec99904bf432cf0d7afadb50dd0fde5e2165f081803fefab8",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-rummelsburg": {
-    "date": "2026-11-15",
-    "fingerprint": "43ad695da05ed437732f5bd2117f6f8a9f90f6324ec133e0b167f29a8579e6cc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d4fb63e9b7a620498bf19ffd7b7b6ef2c16484372f093babed67a8eab7702afd",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-schmargendorf": {
-    "date": "2026-11-15",
-    "fingerprint": "b32799decadc46f04b0a6af4e0d1c13955bce6cb3da1bef59c11915e713000af",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "9352a930ea422b5c736a5aa784079014c4638e680e6c0cc9d05240811ed2a9b2",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-schoeneberg": {
-    "date": "2026-11-15",
-    "fingerprint": "6b80eeea386437f01a3c894055cdfe7b613a5f095079a8ac798ba54105cd4709",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "b664d94ba194b8125ccde0a22e8e8856bddaf52c7e6b4bf82b8d02914da3adff",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-siemensstadt": {
-    "date": "2026-11-15",
-    "fingerprint": "6de53e333f6ee3d1ad3a5375f6008b2211604b1ee3b84f1977201448c70a8b57",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "b09b8eecc845c92062e39b553813881060c45b513d142a52b34720c17813cc49",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-spandau": {
-    "date": "2026-11-15",
-    "fingerprint": "84dacae8198362a091c007870b74abf0c02565e6bc0222db8277c365d3daf73a",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "e0fbc030efa6bf8bbdcc7750cc7040fc0e33a7a550199bf645891a8a9260f0e6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-staaken": {
-    "date": "2026-11-15",
-    "fingerprint": "551e5d725cd8948c9260942dfec4cd5b5bb975d12f6c19367010a7b932a5f637",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "dde1d653bd567bac01eb6548124952d7609062c718e74a407071f2198dd3ff87",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-steglitz": {
-    "date": "2026-11-15",
-    "fingerprint": "37909e10b83dc7c83e1fded0e6c772514d94a0bd4533d2d53231d5247aa9c4d1",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "cef6704ec3ebc9161eff3f482bc52fada0e27e1d1481b29e28c8d67b97aae206",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-tegel": {
-    "date": "2026-11-15",
-    "fingerprint": "382e9c3aa3ea81a3f8c2faac9363bd33c9fc7e717f7261812f06a9dd42b73ccc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "4edc140c374776a9c181a4ae94f7ce80ab5f96be479a9f19cc8f427985d9eb68",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-tempelhof": {
-    "date": "2026-11-15",
-    "fingerprint": "4fc75ec0a83bedc3497d99236c40d02a2efb071c70050a4eb9ca3c1f4d67bba3",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "7aa893ebc1319eaf2fbe7042b9c967f31563280ada1c51be7566edbf6000aea6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-tiergarten": {
-    "date": "2026-11-15",
-    "fingerprint": "d36d7ca8a7c0b154263f3e6dc48c1a5596b320bc7792123956140c996859d5ab",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "cb5d555fcbe1d1716635982685e56ad9c0b69efcaaa15438280bd8e314363cd3",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-treptow": {
-    "date": "2026-11-15",
-    "fingerprint": "c7b9bd7a4bdce8cfa8ffcc3a326ac56489ce829da98c6fcc21d1fe85b8f4fc4c",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "337092a6e22904cead374979284d949854c9c1c16710041d090ef20b9a0ecef5",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-wannsee": {
-    "date": "2026-11-15",
-    "fingerprint": "8d294338b4da86a5d2bea800348373f48ff3aefd56f4dbc6404123cf1c1bb6dc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "f5cb6effc6b144d164378276de431dcf11c0362f061a3a5141450acb511b5723",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-wedding": {
-    "date": "2026-11-15",
-    "fingerprint": "cf522fb381d2f59ba363dc1bee3aad4c1265fefb2c2d3e6248eaf184d2e1c727",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "008e310562eb90db1805dd2a1e580b79e4ffbc8898a75d2ce705573e7d8889aa",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-weißensee": {
-    "date": "2026-11-15",
-    "fingerprint": "d27b172c42c62ea97fc5094afc96ba04704b5aecbf4b0fc66efbc0b9a648897a",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "a0ef110ea5ff0b1cc0d32d55e2b21374d9bcf55bf74bcd9e24c0076cc53ed483",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-westend": {
-    "date": "2026-11-15",
-    "fingerprint": "bf07e31484c40ffd67a5e00d66f5d0ef080d493b7916b3ec5a931d32fbebeb88",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "bf26f4e1bcfb49e7bec0571de29d246cc355c9862337ee9eed10cd4e64c1dc98",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-wilhelmsruh": {
-    "date": "2026-11-15",
-    "fingerprint": "e032a0e7c076c986dd1c4052abcbcc4f879317db9b7b65c5b1d23d75a57e947d",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "d6a62eec2e67a5da599c3e32238e0f88de35b37451645981e6efb2f0fe08af81",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-wilmersdorf": {
-    "date": "2026-11-15",
-    "fingerprint": "b657e4cf4ca0f7f3d3328c3a30f3ed697d580485faf91e556dd15a66c5cbd998",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "c708dda43eb99e4db52a63ae189f71122a27149ca82adfaed87e7b0def242b15",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-wittenau": {
-    "date": "2026-11-15",
-    "fingerprint": "90878ef8ef98838cf01dd70d45d05bbfc09e823b6c3a29bec50065fd3824fbf8",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "5341ca15a6ab5c0234a7ea6589813f4868ed50db8e0220a51f299a42fe2ff63e",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-zehlendorf": {
-    "date": "2026-11-15",
-    "fingerprint": "e2b8ef68a9f48451a6f936bf381c4f3d50a91361c57842e88a8d82b17ad5a542",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "be047e57135231e59e81d4965dac404e5dc013fe8e292060bf05b3d8530523f0",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "sitemap": {
     "date": "2026-11-15",
@@ -390,8 +405,8 @@
     "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
   },
   "türöffnung-berlin-24h-notdienst": {
-    "date": "2026-11-15",
-    "fingerprint": "4e75bf9a7e538934f236c065118cffa3ffc8b4809d036acaa41f5041e53ddcdc",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-20",
+    "fingerprint": "22fa9d9140bf0e763c1a54cd9be48fbb80854155d6d8265c5b0a7cbed7ce39b6",
+    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   }
 }

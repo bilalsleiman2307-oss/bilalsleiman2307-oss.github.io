@@ -87,7 +87,8 @@ export const priorityDistrictPages = {
     arrivalTitle: "10–30 Minuten bis zur gemeldeten Adresse",
     arrival: "Kollwitzkiez, Helmholtzkiez, Bötzowviertel, Schönhauser Allee und Winsviertel erreichen wir abhängig von der konkreten Anschrift und dem Verkehr in 10–30 Minuten. In Straßen mit eingeschränkter Zufahrt, Lieferverkehr oder dichter Parkplatzsituation kann der Weg bis zur Haustür länger dauern. Teilen Sie uns deshalb neben Straße und Hausnummer auch Hinterhof, Seitenflügel, Etage und eine erreichbare Mobilnummer mit.",
     servicesTitle: "Schlüsseldienst-Leistungen in Prenzlauer Berg",
-    servicesIntro: "Vom akuten Zugang bis zur geplanten Sicherheitsverbesserung erhalten Sie eine verständliche Leistungs- und Preisabgrenzung.",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/schlüsselnotdienst/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    servicesIntro: "Der Schlüsselnotdienst in Prenzlauer Berg hilft bei einer Aussperrung, einem abgebrochenen Schlüssel oder einem blockierten Schloss. Türöffnung, Zylinderwechsel und Einbruchschutz werden als getrennte Leistungen besprochen.",
     services: [
       ["Schonende Hilfe bei zugefallener Tür", "Wenn die Tür nicht mit dem Schlüssel abgeschlossen wurde, öffnen wir sie ohne Beschädigung. Eigenversuche mit Kunststoffkarten oder Werkzeug können bei Altbautüren Lack, Dichtung und Zarge beschädigen. Warten Sie daher auf die fachliche Prüfung und beschreiben Sie vorhandene Schutzbeschläge bereits am Telefon."],
       ["Öffnung einer verriegelten Tür", "Eine abgeschlossene Tür erfordert eine andere technische Bewertung. Wir prüfen Schließzylinder, Einsteckschloss, Beschlag und mögliche Mehrfachverriegelungen. Methode und Kosten werden erklärt, bevor die Arbeit beginnt. Der Nachweis der Berechtigung schützt Bewohnerinnen, Bewohner und Eigentümer vor unbefugten Öffnungen."],
