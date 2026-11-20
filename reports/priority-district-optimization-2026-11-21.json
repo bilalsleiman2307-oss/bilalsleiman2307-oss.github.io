@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-21",
+  "baseline": "81be9e6312a23c04d254efdbc61e66515f87ac41",
+  "publication": "Am 21.11.2026 ausdrücklich freigegeben: Veröffentlichung nach bestandenen lokalen Tests. Der externe Schema.org-Dienst wird wegen HTTP 405/429 als nicht durchführbar dokumentiert, nicht als bestanden.",
+  "gscFilterStatus": "Suchanfrage, Zeitraum, Suchtyp, Gerät und Land nicht je Zeile bestätigt. Betreiberwerte dokumentiert, nicht als Kannibalisierungsbeweis verwendet.",
+  "districts": [
+    {
+      "district": "Wedding",
+      "url": "/schlüsseldienst-wedding/",
+      "homePosition": 14.8,
+      "localPosition": 41.7,
+      "impressions": 252,
+      "incomingSourcesBefore": 10,
+      "problem": "Verweis der Zylinderwechselkarte führte nur zum Einbruchschutz; ungenaue Mehr-erfahren-Links.",
+      "change": "Zylinderwechsel-/Abgeschlossene-Tür-Ziele präzisiert, innen-steckender-Schlüssel und Einbruchschutz im vorhandenen Text verlinkt. Neuer eingehender Kontextlink von Schlosswechsel.",
+      "benefit": "Kürzerer Weg zum passenden Fachinhalt; zusätzlicher sinnvoller Quellkontext.",
+      "risk": "niedrig; keine Änderung lokaler Texte, FAQ, Titles/H1."
+    },
+    {
+      "district": "Gesundbrunnen",
+      "url": "/schlüsseldienst-gesundbrunnen/",
+      "homePosition": 9.5,
+      "localPosition": 21.1,
+      "impressions": 12,
+      "incomingSourcesBefore": 10,
+      "problem": "Schloss/Zylinder-Karte verwies nur auf Einbruchschutz; verriegelte Tür ohne gezielten Fachlink.",
+      "change": "Schloss-/Zylinderwechsel direkt verlinkt; vorhandene Textstelle verriegelte Tür führt zur passenden Öffnungsleistung. Einbruchschutz bleibt erreichbar.",
+      "benefit": "Klare Leistungsunterscheidung ohne neue Ortsbehauptungen.",
+      "risk": "niedrig; mit nur 12 Impressionen keine starke Rankingdiagnose."
+    },
+    {
+      "district": "Mitte",
+      "url": "/schlüsseldienst-mitte/",
+      "homePosition": 10.8,
+      "localPosition": 33.2,
+      "impressions": 601,
+      "incomingSourcesBefore": 12,
+      "problem": "Gewerbekarte und Schlosswechselkarte hatten unpräzise generische Linkziele.",
+      "change": "Gewerbekarte führt zum vorhandenen Türöffnungsablauf/Berechtigungsprüfung, Schlosswechselkarte zum Austausch. Sicherheitsberatung bleibt inline verlinkt.",
+      "benefit": "Bessere Orientierung für Wohnungs-/Gewerbekunden.",
+      "risk": "niedrig; Einsatzgebiets- und Berechtigungstexte bleiben unverändert."
+    },
+    {
+      "district": "Pankow",
+      "url": "/schlüsseldienst-pankow/",
+      "homePosition": 22.4,
+      "localPosition": 57.6,
+      "impressions": 424,
+      "incomingSourcesBefore": 16,
+      "problem": "Karte zur Sicherheit nach Schlüsselverlust führte nur zum allgemeinen Einbruchschutz.",
+      "change": "Karte direkt zum Schloss-/Zylinderwechsel, vorhandene Schlüsselverlust-Passage zum Ratgeber verlinkt.",
+      "benefit": "Information und beauftragbare Austauschleistung verständlich getrennt.",
+      "risk": "niedrig; keine zusätzlichen Linklisten oder Ortsberichte."
+    },
+    {
+      "district": "Prenzlauer Berg",
+      "url": "/schlüsseldienst-prenzlauerberg/",
+      "homePosition": 20.7,
+      "localPosition": 51.2,
+      "impressions": 400,
+      "incomingSourcesBefore": 8,
+      "problem": "Schon bestehender passender Schlosswechsel-Link; inhaltlich klar, aber weniger Quellkontexte als andere priorisierte Ortsseiten.",
+      "change": "Bestehende serviceLinks und Notdienstbeschreibung aus 81be9e6 erhalten. Beschreibende Linklabels, Inline-Verweis zu abgeschlossener Tür/Einbruchschutz und neuer Kontextlink von Schlosswechsel.",
+      "benefit": "Weitere sachlich passende Einstiegsverbindung zur lokalen Vorbereitung; kein Title-Experiment.",
+      "risk": "niedrig; bisherige SEO-/FAQ-Optimierungen explizit regressionsgetestet."
+    },
+    {
+      "district": "Reinickendorf",
+      "url": "/schlüsseldienst-reinickendorf/",
+      "homePosition": 12.8,
+      "localPosition": 32.8,
+      "impressions": 479,
+      "incomingSourcesBefore": 13,
+      "problem": "Austauschkarte verwies nur auf Einbruchschutz; Schlüsselbruchhinweis ohne Fachziel.",
+      "change": "Austauschkarte zum Schlosswechsel, verriegelte Tür zur konkreten Öffnungsleistung und abgebrochene Schlüssel zum bestehenden Notdienst-Abschnitt.",
+      "benefit": "Präziserer Weg von geschildertem Problem zur Hilfe.",
+      "risk": "niedrig; keine zusätzlichen Zeit- oder Erfolgsversprechen."
+    }
+  ],
+  "newIncomingLinks": [
+    {
+      "source": "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/",
+      "target": "/schlüsseldienst-wedding/",
+      "anchor": "Wohnungen in Wedding"
+    },
+    {
+      "source": "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/",
+      "target": "/schlüsseldienst-prenzlauerberg/",
+      "anchor": "Altbautüren in Prenzlauer Berg"
+    }
+  ],
+  "content": "Alle vorhandenen sechs Ortsinhalte, Bilder, Leistungsbeschreibungen, FAQ und Preisbedingungen erhalten. Nur vorhandene Textstellen mit hilfreichen Fachlinks angereichert. Ein kurzer sachlicher Absatz auf der Schlosswechselseite erklärt den Unterschied Austausch bei geöffneter Tür versus Öffnungsauftrag; keine zusätzliche Ortsprosa und keine erfundenen Einsätze.",
+  "whyHomepage": "87 verlinkende Quellseiten versus 8–16 bei den sechs Ortsseiten, wobei Homepage-Links großteils aus Navigation/Breadcrumb stammen. Stärkerer siteweiter Einstieg und externe Autorität sind plausible Faktoren, keine bewiesene Rankingursache. Homepage unverändert; keine künstliche Rankingverdrängung.",
+  "open": [
+    "Keine belastbare Bestätigung identischer GSC-Filter; Query×URL×Tag×Gerät×Land mit Klicks/Impressionen/CTR/Position erforderlich.",
+    "Echte zusätzliche lokale Einsatzbelege fehlen; nicht erfunden.",
+    "Verzeichnis-Kontaktdaten aus vorigem Audit weiterhin extern zu korrigieren.",
+    "Rankings nicht garantiert; Wirkung erst nach Verarbeitung und erneutem Crawl messbar.",
+    "Externer Schema.org-Test wegen HTTP 405/429 nicht durchführbar; Veröffentlichung vom Betreiber ausdrücklich auf Basis der lokalen Tests und unveränderten JSON-LD-Daten freigegeben."
+  ],
+  "tests": {
+    "build": "bestanden",
+    "siteValidator": {
+      "pages": 112,
+      "canonical": 88,
+      "sitemapUrls": 88,
+      "errors": 0,
+      "warnings": 0
+    },
+    "sitemapLastmod": "3 Tests bestanden; nur 7 inhaltlich geänderte Seiten neu datiert",
+    "regression": "4 Tests: 81be9e6 Vorfahr, Homepage/FAQ-Modul bytegleich, alle88 Metadaten/hreflang/JSON-LD erhalten, nur sieben Hauptinhalte verändert",
+    "districtValidator": "15 Seiten bestanden",
+    "browser": "54 Prüfungen: 18 Seiten bei 1440/390/320 px; Menü, Sprache, FAQ, Kontakte, Überlauf bestanden",
+    "schemaOrg": "Nicht durchführbar: HTTP 405/429 vom externen Validator. Keine fachliche Schema-Fehlermeldung, kein externer Test-Pass behauptet. Lokale Schema-/FAQ-Prüfung bestanden und JSON-LD aller 88 URLs byteinhaltlich unverändert gegenüber 81be9e6."
+  }
+}

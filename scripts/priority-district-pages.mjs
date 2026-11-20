@@ -16,6 +16,9 @@ export const priorityDistrictPages = {
     arrivalTitle: "In 10–30 Minuten in Gesundbrunnen vor Ort",
     arrival: "Von der Ramlerstraße aus liegen viele Adressen in Gesundbrunnen auf kurzen Wegen. Abhängig von der genauen Anschrift, dem aktuellen Verkehr und der Zufahrt benötigen wir 10–30 Minuten. Nennen Sie beim Anruf Straße, Hausnummer, Etage und einen erreichbaren Treffpunkt. Rund um Pankstraße, Osloer Straße und Badstraße können Baustellen oder dichter Verkehr die Anfahrt beeinflussen; deshalb bestätigen wir die Einschätzung passend zur konkreten Adresse.",
     servicesTitle: "Türöffnung, Zylinderwechsel und Einbruchschutz in Gesundbrunnen",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/schlüsselnotdienst/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    serviceLinkLabels: ["Zugefallene Tür öffnen lassen", "Hilfe bei Schlüsselnotfällen", "Schloss und Zylinder wechseln"],
+    serviceReferences: { 1: ["verriegelten Tür", "/leistung/öffnung-bei-abgeschlossenen-türen/"], 2: ["Einbruchschutz", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/"] },
     servicesIntro: "Wir trennen den akuten Zugang zur Wohnung klar von geplanten Arbeiten an Schloss und Sicherheit. So bleibt nachvollziehbar, welche Leistung Sie beauftragen.",
     services: [
       ["Zugefallene Tür öffnen", "Ist die Wohnungstür lediglich ins Schloss gefallen und nicht verriegelt, öffnen wir sie ohne Beschädigung. Bitte verzichten Sie auf Karten, Schraubendreher oder Hebelversuche: Dadurch können Dichtung, Beschlag und Rahmen beschädigt werden, obwohl zunächst nur eine einfache Türöffnung nötig war."],
@@ -51,6 +54,9 @@ export const priorityDistrictPages = {
     arrivalTitle: "Anfahrt nach Wedding: adressbezogen statt pauschal",
     arrival: "Viele Ziele an Müllerstraße, Seestraße, Leopoldplatz und im Sprengelkiez sind vom Unternehmenssitz in Gesundbrunnen direkt erreichbar. Die tatsächliche Anfahrtszeit beträgt abhängig von genauer Adresse und Verkehr 10–30 Minuten. Halten Sie beim Anruf die vollständige Anschrift, Etage und den Namen an der Klingel bereit. So vermeiden wir Rückfragen und können auch bei Hinterhäusern oder schwer auffindbaren Eingängen gezielt anfahren.",
     servicesTitle: "Leistungen für Türen und Schlösser in Wedding",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    serviceLinkLabels: ["Hilfe bei zugefallener Tür", "Abgeschlossene Tür öffnen", "Mehr zum Zylinderwechsel"],
+    serviceReferences: { 0: ["innen steckender Schlüssel", "/schlüssel-steckt-innen-tür-zu/"], 2: ["Einbruchschutz", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/"] },
     servicesIntro: "Akute Türöffnung, technischer Defekt und vorbeugende Sicherung sind unterschiedliche Aufträge. Wir erklären die Abgrenzung, bevor Kosten entstehen.",
     services: [
       ["Tür nur zugefallen", "Eine nicht abgeschlossene Wohnungstür öffnen wir ohne Beschädigung. Sagen Sie am Telefon ausdrücklich, dass die Tür nicht verriegelt wurde. Ein innen steckender Schlüssel, ein spezieller Beschlag oder eine Mehrfachverriegelung sind zusätzliche Hinweise, die für die Vorbereitung wichtig sind."],
@@ -89,6 +95,8 @@ export const priorityDistrictPages = {
     servicesTitle: "Schlüsseldienst-Leistungen in Prenzlauer Berg",
     serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/schlüsselnotdienst/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
     servicesIntro: "Der Schlüsselnotdienst in Prenzlauer Berg hilft bei einer Aussperrung, einem abgebrochenen Schlüssel oder einem blockierten Schloss. Türöffnung, Zylinderwechsel und Einbruchschutz werden als getrennte Leistungen besprochen.",
+    serviceLinkLabels: ["Details zur zugefallenen Tür", "Zum Schlüsselnotdienst", "Schlosswechsel und Zylinderwechsel"],
+    serviceReferences: { 1: ["abgeschlossene Tür", "/leistung/öffnung-bei-abgeschlossenen-türen/"], 2: ["Einbruchschutz", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/"] },
     services: [
       ["Schonende Hilfe bei zugefallener Tür", "Wenn die Tür nicht mit dem Schlüssel abgeschlossen wurde, öffnen wir sie ohne Beschädigung. Eigenversuche mit Kunststoffkarten oder Werkzeug können bei Altbautüren Lack, Dichtung und Zarge beschädigen. Warten Sie daher auf die fachliche Prüfung und beschreiben Sie vorhandene Schutzbeschläge bereits am Telefon."],
       ["Öffnung einer verriegelten Tür", "Eine abgeschlossene Tür erfordert eine andere technische Bewertung. Wir prüfen Schließzylinder, Einsteckschloss, Beschlag und mögliche Mehrfachverriegelungen. Methode und Kosten werden erklärt, bevor die Arbeit beginnt. Der Nachweis der Berechtigung schützt Bewohnerinnen, Bewohner und Eigentümer vor unbefugten Öffnungen."],
@@ -123,6 +131,9 @@ export const priorityDistrictPages = {
     arrivalTitle: "Anfahrtszeit nach Pankow transparent einschätzen",
     arrival: "Je nach Ziel in Florakiez, Pankow Zentrum, Vinetastraße, Niederschönhausen oder Wollankstraße sind wir in 10–30 Minuten vor Ort. Maßgeblich sind die genaue Adresse, der aktuelle Verkehr und der Zugang zum Gebäude. Nennen Sie bei größeren Wohnanlagen den richtigen Eingang, die Etage und gegebenenfalls eine Hof- oder Seitenflügelbezeichnung. Dadurch kann die Anfahrt ohne unnötige Suche abgeschlossen werden.",
     servicesTitle: "Akute Türöffnung und geplante Sicherheitsarbeiten",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/schlüsselnotdienst/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    serviceLinkLabels: ["Preise und Ablauf der Türöffnung", "Hilfe bei defektem Schlüssel", "Zylinderwechsel nach Schlüsselverlust"],
+    serviceReferences: { 2: ["verlorener Schlüssel", "/ratgeber/schluessel-verloren-berlin/"] },
     servicesIntro: "Wir bearbeiten den unmittelbaren Zugang zur Wohnung getrennt von Reparaturen und Maßnahmen zum Einbruchschutz.",
     services: [
       ["Türöffnung ab 59 €", "Der Einstiegspreis von 59 € gilt von 07–20 Uhr für eine nur zugefallene Tür. Eine solche Tür öffnen wir ohne Beschädigung. Die Tabelle zeigt außerdem Preise für andere Zeitfenster und abgeschlossene Türen. Anfahrt sowie erkennbare Besonderheiten werden vor Beginn telefonisch besprochen."],
@@ -158,6 +169,9 @@ export const priorityDistrictPages = {
     arrivalTitle: "10–30 Minuten – abhängig von Adresse, Zufahrt und Verkehr",
     arrival: "In Mitte beeinflussen Verkehr, Baustellen, Fußgängerbereiche und Zufahrtsbeschränkungen die tatsächliche Ankunft. Für Alexanderplatz, Rosenthaler Platz, Hackescher Markt, Regierungsviertel und Nikolaiviertel nennen wir eine Zeitspanne von 10–30 Minuten, abhängig von der konkreten Anschrift. Geben Sie bei Büros oder größeren Objekten zusätzlich Firmenname, Eingang, Etage und eine Kontaktperson vor Ort an.",
     servicesTitle: "Türöffnung und Schlosstechnik für Wohnen und Gewerbe",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/türöffnung-berlin-24h-notdienst/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    serviceLinkLabels: ["Zugefallene Wohnungstür öffnen", "Ablauf und Berechtigungsprüfung", "Schlosswechsel planen"],
+    serviceReferences: { 2: ["Sicherheitsfragen", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/"] },
     servicesIntro: "Die Berechtigung und die konkrete Türsituation bestimmen den Ablauf – nicht eine pauschale Standardmethode.",
     services: [
       ["Wohnungs- und Haustüren", "Ist eine Wohnungstür nur ins Schloss gefallen, öffnen wir sie ohne Beschädigung. Bei Haustüren oder gemeinschaftlich genutzten Bereichen muss zusätzlich klar sein, wer zur Beauftragung berechtigt ist. Wir prüfen den Nachweis und stimmen den Zugang bei Bedarf mit Eigentümer oder Verwaltung ab."],
@@ -193,6 +207,9 @@ export const priorityDistrictPages = {
     arrivalTitle: "Anfahrt zwischen Residenzstraße, Tegel und Wittenau",
     arrival: "Für Alt-Reinickendorf, Residenzstraße, Kurt-Schumacher-Platz, Tegel und Wittenau beträgt die Anfahrtszeit abhängig von genauer Adresse und Verkehr 10–30 Minuten. Die Wege innerhalb des Bezirks sind unterschiedlich lang; deshalb gehört die vollständige Anschrift in jedes Telefongespräch. Bei Wohnanlagen helfen Eingang, Aufgang, Etage und ein Treffpunkt, bei Einfamilienhäusern ein gut lesbarer Name an Klingel oder Briefkasten.",
     servicesTitle: "Hilfe bei Türöffnung, Schlüsselverlust und Defekten",
+    serviceLinks: ["/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/"],
+    serviceLinkLabels: ["Zugefallene Tür öffnen", "Öffnung bei verriegelter Tür", "Schloss und Zylinder prüfen lassen"],
+    serviceReferences: { 1: ["abgebrochenen Schlüsseln", "/leistung/schlüsselnotdienst/#schluessel-abgebrochen"] },
     servicesIntro: "Wir erklären zuerst, ob eine Öffnung ausreicht oder eine getrennte Reparatur beziehungsweise Sicherheitsarbeit sinnvoll ist.",
     services: [
       ["Zugefallene Wohnungstür", "Wurde die Tür nicht abgeschlossen, öffnen wir sie ohne Beschädigung. Vermeiden Sie vorher Bohr-, Hebel- oder Kartenversuche, weil diese Zarge, Dichtung und Beschlag beeinträchtigen können. Teilen Sie uns mit, ob ein Knauf, ein Schutzbeschlag oder eine zusätzliche Verriegelung vorhanden ist."],

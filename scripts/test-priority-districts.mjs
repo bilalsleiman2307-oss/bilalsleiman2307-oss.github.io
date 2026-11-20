@@ -1,0 +1,61 @@
+import fs from "node:fs";
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { test } from "node:test";
+import { priorityDistrictPages } from "./priority-district-pages.mjs";
+
+const baseline = "81be9e6";
+const oldFile = (file) => execFileSync("git", ["show", baseline + ":" + file], { encoding: "utf8" });
+const oldPages = (await import("data:text/javascript;base64," + Buffer.from(oldFile("scripts/priority-district-pages.mjs")).toString("base64"))).priorityDistrictPages;
+const currentFile = (file) => fs.readFileSync(file, "utf8");
+const field = (html, pattern) => html.match(pattern)?.[1];
+const clean = (text) => text.replace(/<[^>]+>/g, "").replaceAll("&amp;", "&").replaceAll("&quot;", '"');
+
+test("81be9e6 bleibt Vorfahr; Startseite und vorherige FAQ-Ergänzungen bleiben bytegleich", () => {
+  execFileSync("git", ["merge-base", "--is-ancestor", baseline, "HEAD"]);
+  assert.equal(currentFile("index.html"), oldFile("index.html"));
+  assert.equal(currentFile("scripts/faq-updates.mjs"), oldFile("scripts/faq-updates.mjs"));
+});
+
+test("alle 88 URLs und deren Metadaten, Canonicals, Indexierbarkeit und hreflang bleiben erhalten", () => {
+  const urls = (html) => [...html.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  assert.deepEqual(urls(currentFile("sitemap.xml")), urls(oldFile("sitemap.xml")));
+  assert.equal(urls(currentFile("sitemap.xml")).length, 88);
+  for (const url of urls(currentFile("sitemap.xml"))) {
+    const file = decodeURIComponent(new URL(url).pathname).slice(1) + "index.html";
+    const before = oldFile(file), after = currentFile(file);
+    for (const pattern of [/<title>(.*?)<\/title>/, /<h1[^>]*>(.*?)<\/h1>/, /<meta name="description" content="([^"]+)"/, /<meta name="robots" content="([^"]+)"/, /<link rel="canonical" href="([^"]+)"/]) {
+      assert.equal(field(after, pattern), field(before, pattern), file);
+    }
+    assert.deepEqual([...after.matchAll(/<link rel="alternate"[^>]+>/g)].map(m=>m[0]), [...before.matchAll(/<link rel="alternate"[^>]+>/g)].map(m=>m[0]), file);
+    const graphs = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    assert.deepEqual(graphs(after), graphs(before), file + ": JSON-LD bleibt unverändert");
+  }
+});
+
+test("alle sechs Bezirksinhalte und FAQ bleiben erhalten; Links passen zu vorhandenen Textstellen", () => {
+  assert.equal(Object.keys(priorityDistrictPages).length, 6);
+  for (const [slug, page] of Object.entries(priorityDistrictPages)) {
+    const before = oldPages[slug];
+    for (const key of ["title", "description", "h1", "hero", "intro", "arrival", "areas", "services", "faqs", "image", "imageAlt", "imageCaption", "experience", "servicesIntro"]) {
+      assert.deepEqual(page[key], before[key], slug + ": " + key);
+    }
+    const html = currentFile(slug + "/index.html");
+    for (const [index, [phrase, href]] of Object.entries(page.serviceReferences || {})) {
+      assert.ok(page.services[index][1].includes(phrase), slug);
+      assert.ok(html.includes('<a href="' + href + '">' + phrase + "</a>"), slug);
+    }
+    const visible = [...html.matchAll(/<details class="faq-item"><summary><h3>(.*?)<\/h3><\/summary><p>(.*?)<\/p><\/details>/g)].map((m) => [clean(m[1]), clean(m[2])]);
+    assert.deepEqual(visible, before.faqs, slug);
+    assert.ok(!/\b105\s+(?:Google[- ]?)?Bewertungen/i.test(html), slug);
+    assert.equal(page.serviceLinks[2], "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/");
+  }
+});
+
+test("nur die sechs Bezirksseiten und die Schlosswechselseite ändern ihren Hauptinhalt", () => {
+  const permitted = new Set([...Object.keys(priorityDistrictPages), "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln"]);
+  const urls = [...currentFile("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>decodeURIComponent(new URL(m[1]).pathname).replace(/^\/|\/$/g, ""));
+  for (const slug of urls.filter(slug=>!permitted.has(slug))) {
+    assert.equal(currentFile((slug ? slug + "/" : "") + "index.html"), oldFile((slug ? slug + "/" : "") + "index.html"), slug);
+  }
+});
