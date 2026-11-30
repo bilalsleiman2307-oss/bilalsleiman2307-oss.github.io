@@ -5,25 +5,30 @@ import { test } from "node:test";
 import { priorityDistrictPages } from "./priority-district-pages.mjs";
 
 const baseline = "81be9e6";
-const oldFile = (file) => execFileSync("git", ["show", baseline + ":" + file], { encoding: "utf8" });
+const districtUpdate = "77bebed";
+const fileAt = (commit, file) => execFileSync("git", ["show", `${commit}:${file}`], { encoding: "utf8" });
+const oldFile = (file) => fileAt(baseline, file);
+const districtUpdateFile = (file) => fileAt(districtUpdate, file);
 const oldPages = (await import("data:text/javascript;base64," + Buffer.from(oldFile("scripts/priority-district-pages.mjs")).toString("base64"))).priorityDistrictPages;
 const currentFile = (file) => fs.readFileSync(file, "utf8");
 const field = (html, pattern) => html.match(pattern)?.[1];
 const clean = (text) => text.replace(/<[^>]+>/g, "").replaceAll("&amp;", "&").replaceAll("&quot;", '"');
 
-test("81be9e6 bleibt Vorfahr; Startseite und vorherige FAQ-Ergänzungen bleiben bytegleich", () => {
-  execFileSync("git", ["merge-base", "--is-ancestor", baseline, "HEAD"]);
-  assert.equal(currentFile("index.html"), oldFile("index.html"));
-  assert.equal(currentFile("scripts/faq-updates.mjs"), oldFile("scripts/faq-updates.mjs"));
+test("Das Bezirksupdate baut auf 81be9e6 auf und erhält Startseite und FAQ", () => {
+  execFileSync("git", ["merge-base", "--is-ancestor", baseline, districtUpdate]);
+  execFileSync("git", ["merge-base", "--is-ancestor", districtUpdate, "HEAD"]);
+  assert.equal(districtUpdateFile("index.html"), oldFile("index.html"));
+  assert.equal(districtUpdateFile("scripts/faq-updates.mjs"), oldFile("scripts/faq-updates.mjs"));
 });
 
-test("alle 88 URLs und deren Metadaten, Canonicals, Indexierbarkeit und hreflang bleiben erhalten", () => {
+test("Das Bezirksupdate erhält alle 88 URLs und ihre Metadaten", () => {
   const urls = (html) => [...html.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  assert.deepEqual(urls(currentFile("sitemap.xml")), urls(oldFile("sitemap.xml")));
-  assert.equal(urls(currentFile("sitemap.xml")).length, 88);
-  for (const url of urls(currentFile("sitemap.xml"))) {
+  const districtUpdateUrls = urls(districtUpdateFile("sitemap.xml"));
+  assert.deepEqual(districtUpdateUrls, urls(oldFile("sitemap.xml")));
+  assert.equal(districtUpdateUrls.length, 88);
+  for (const url of districtUpdateUrls) {
     const file = decodeURIComponent(new URL(url).pathname).slice(1) + "index.html";
-    const before = oldFile(file), after = currentFile(file);
+    const before = oldFile(file), after = districtUpdateFile(file);
     for (const pattern of [/<title>(.*?)<\/title>/, /<h1[^>]*>(.*?)<\/h1>/, /<meta name="description" content="([^"]+)"/, /<meta name="robots" content="([^"]+)"/, /<link rel="canonical" href="([^"]+)"/]) {
       assert.equal(field(after, pattern), field(before, pattern), file);
     }
@@ -52,10 +57,12 @@ test("alle sechs Bezirksinhalte und FAQ bleiben erhalten; Links passen zu vorhan
   }
 });
 
-test("nur die sechs Bezirksseiten und die Schlosswechselseite ändern ihren Hauptinhalt", () => {
-  const permitted = new Set([...Object.keys(priorityDistrictPages), "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln"]);
-  const urls = [...currentFile("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>decodeURIComponent(new URL(m[1]).pathname).replace(/^\/|\/$/g, ""));
-  for (const slug of urls.filter(slug=>!permitted.has(slug))) {
-    assert.equal(currentFile((slug ? slug + "/" : "") + "index.html"), oldFile((slug ? slug + "/" : "") + "index.html"), slug);
+test("Das Bezirksupdate ändert nur sechs Bezirksseiten und die Schlosswechselseite", () => {
+  const permitted = new Set([...Object.keys(oldPages), "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln"]);
+  const urls = [...districtUpdateFile("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/g)]
+    .map((match) => decodeURIComponent(new URL(match[1]).pathname).replace(/^\/|\/$/g, ""));
+  for (const slug of urls.filter((slug) => !permitted.has(slug))) {
+    const file = slug ? `${slug}/index.html` : "index.html";
+    assert.equal(districtUpdateFile(file), oldFile(file), slug);
   }
 });

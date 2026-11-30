@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20",
+  "generatedAt": "2026-11-30",
   "mappings": [
     {
       "primaryKeyword": "Schlüsseldienst Berlin",
@@ -9,7 +9,7 @@
       "contentStatus": "eigenständige Suchintention"
     },
     {
-      "primaryKeyword": "Locksmith Berlin – 24/7 Door Opening from €59",
+      "primaryKeyword": "Emergency Locksmith in Berlin – 24/7 Door Opening from €59",
       "intent": "lokal-transaktional: Schlüsseldienst Berlin in en",
       "preferredUrl": "/en/locksmith-berlin/",
       "pageGroup": "service",

@@ -112,7 +112,8 @@ for (const page of pages) {
   if (/Ramlerstr\. 2(?!a)/i.test(page.html)) errors.push(`${rel}: alte Hausnummer vorhanden`);
   if (templatePhrases.some((phrase) => page.html.includes(phrase))) errors.push(`${rel}: sichtbare Templateformulierung vorhanden`);
   if (!page.html.includes('class="menu-toggle"') || !page.html.includes('id="main-nav"')) errors.push(`${rel}: mobile Navigation unvollständig`);
-  if (!page.html.includes(`tel:03040563878`) || !page.html.includes(`https://wa.me/493040563878`)) errors.push(`${rel}: Telefon- oder WhatsApp-Link fehlt`);
+  const expectedPhone = /^\/(?:en|es|pt)\//.test(page.route) ? "tel:+493040563878" : "tel:03040563878";
+  if (!page.html.includes(expectedPhone) || !page.html.includes(`https://wa.me/493040563878`)) errors.push(`${rel}: Telefon- oder WhatsApp-Link fehlt`);
 }
 
 const titleGroups = Map.groupBy(canonicalPages, (page) => page.title);
@@ -216,6 +217,7 @@ const alternateSet = [
   ["en", `${site}/en/locksmith-berlin/`],
   ["es", `${site}/es/cerrajero-berlin/`],
   ["pt-BR", `${site}/pt/chaveiro-berlim/`],
+  ["pt", `${site}/pt/chaveiro-berlim/`],
   ["x-default", `${site}/`]
 ];
 const languageOptions = [
@@ -242,10 +244,11 @@ const internationalExpectations = [
     lang: "en",
     hreflang: "en",
     locale: "en_GB",
-    title: "Locksmith Berlin in English | 24/7 Door Opening from €59",
-    description: "Locksmith Berlin in English: 24/7 door opening from €59, price agreed by phone and arrival usually in 10–30 minutes, depending on traffic and address.",
-    h1: "Locksmith Berlin – 24/7 Door Opening from €59",
+    title: "Emergency Locksmith Berlin 24/7 | Door Opening from €59",
+    description: "Locked out in Berlin? Trust is a 24/7 emergency locksmith. Door opening from €59. Start your request in English on WhatsApp. Price agreed before travel.",
+    h1: "Emergency Locksmith in Berlin – 24/7 Door Opening from €59",
     metaPrice: "from €59",
+    whatsappSource: "I found the English page.",
     heroFacts: ["24/7 emergency service", "Arrival in around 10–30 minutes", "Fixed price agreed by phone", "Shut, unlocked doors opened without damage"]
   },
   {
@@ -257,6 +260,7 @@ const internationalExpectations = [
     description: "Cerrajero en Berlín disponible 24 horas. Apertura sin daños de puertas cerradas sin llave desde 59 €, llegada en 10–30 minutos y precio fijo por teléfono.",
     h1: "Cerrajero en Berlín 24 horas – Apertura desde 59 €",
     metaPrice: "desde 59 €",
+    whatsappSource: "Llegué desde la página en español.",
     heroFacts: ["Servicio urgente 24 horas", "Llegada aproximada en 10–30 minutos", "Precio fijo acordado por teléfono", "Puertas cerradas sin llave, apertura sin daños"]
   },
   {
@@ -268,6 +272,7 @@ const internationalExpectations = [
     description: "Chaveiro em Berlim disponível 24 horas. Abertura sem danos de portas apenas fechadas a partir de 59 €, chegada em 10–30 minutos e preço fixo por telefone.",
     h1: "Chaveiro em Berlim 24 horas – Abertura a partir de 59 €",
     metaPrice: "a partir de 59 €",
+    whatsappSource: "Vim pela página em português.",
     heroFacts: ["Atendimento de emergência 24 horas", "Chegada aproximada em 10–30 minutos", "Preço fixo combinado por telefone", "Porta apenas fechada, abertura sem danos"]
   }
 ];
@@ -287,6 +292,11 @@ for (const expectation of internationalExpectations) {
   if (canonical !== `${site}${expectation.route}`) errors.push(`${expectation.route}: Canonical ist nicht selbstreferenzierend`);
   if (/noindex/i.test(html)) errors.push(`${expectation.route}: darf nicht noindex sein`);
   if (!html.includes(`<h1>${expectation.h1}</h1>`)) errors.push(`${expectation.route}: vorgegebene H1 fehlt`);
+  const whatsappLinks = [...html.matchAll(/href="(https:\/\/wa\.me\/493040563878[^"]*)"/g)];
+  if (!whatsappLinks.length || whatsappLinks.some(([, href]) => !new URL(href).searchParams.get("text")?.includes(expectation.whatsappSource))) {
+    errors.push(`${expectation.route}: WhatsApp-Links müssen die passende Sprachvorlage öffnen`);
+  }
+  if (html.includes('href="tel:03040563878"')) errors.push(`${expectation.route}: international wählbare Telefonnummer fehlt`);
   if (!html.includes('<nav class="breadcrumb"') || !html.includes('aria-current="page"')) errors.push(`${expectation.route}: sichtbarer, zugänglicher Breadcrumb fehlt`);
   for (const fact of expectation.heroFacts) if (!html.includes(fact)) errors.push(`${expectation.route}: Hero-Fakt fehlt: ${fact}`);
   const priceToken = expectation.hreflang === "en" ? "€59" : "59 €";
@@ -345,6 +355,12 @@ for (const [code, href] of alternateSet) {
 if (!home.includes('property="og:locale" content="de_DE"')) errors.push("Startseite: og:locale de_DE fehlt");
 for (const href of ["/en/locksmith-berlin/", "/es/cerrajero-berlin/", "/pt/chaveiro-berlim/"]) if (!home.includes(`href="${href}"`)) errors.push(`Startseite: Sprachumschalter-Link fehlt ${href}`);
 validateLanguageDropdown(home, "de", "Startseite");
+for (const route of ["/", "/türöffnung-berlin-24h-notdienst/"]) {
+  const main = pageByRoute.get(route)?.html.match(/<main>([\s\S]*?)<\/main>/i)?.[1] || "";
+  for (const page of internationalExpectations) {
+    if (!main.includes(`href="${page.route}"`)) errors.push(`${route}: Sprachseite fehlt im Hauptinhalt: ${page.route}`);
+  }
+}
 
 const generator = fs.readFileSync(path.join(root, "scripts/build-site.mjs"), "utf8");
 if (generator.toLowerCase().includes(obsoleteEmail) || /Ramlerstr\. 2(?!a)/i.test(generator)) errors.push("Alte Kontaktdaten in zentraler Build-Quelle vorhanden");
