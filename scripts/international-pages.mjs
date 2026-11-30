@@ -3,12 +3,18 @@ export const internationalPages = {
     lang: "en",
     hreflang: "en",
     ogLocale: "en_GB",
-    title: "Locksmith Berlin in English | 24/7 Door Opening from €59",
-    description: "Locksmith Berlin in English: 24/7 door opening from €59, price agreed by phone and arrival usually in 10–30 minutes, depending on traffic and address.",
-    h1: "Locksmith Berlin – 24/7 Door Opening from €59",
-    hero: "Locked out, lost your key or facing a broken lock? Trust is available 24 hours a day for door opening throughout Berlin. This page explains the service in English. We confirm the fixed price and travel charge by phone before setting off.",
+    title: "Emergency Locksmith Berlin 24/7 | Door Opening from €59",
+    description: "Locked out in Berlin? Trust is a 24/7 emergency locksmith. Door opening from €59. Start your request in English on WhatsApp. Price agreed before travel.",
+    h1: "Emergency Locksmith in Berlin – 24/7 Door Opening from €59",
+    hero: "Locked out of your flat in Berlin? Call Trust or start your request in English on WhatsApp. We open doors across Berlin around the clock and agree the price for your situation and the travel charge by phone before setting off.",
     heroFacts: ["24/7 emergency service", "Arrival in around 10–30 minutes", "Fixed price agreed by phone", "Shut, unlocked doors opened without damage"],
     nav: { home: "Home", situations: "Lockout help", services: "Services", process: "How it works", prices: "Prices", faq: "FAQ", call: "Call now", menu: "Open menu", language: "Choose language" },
+    whatsapp: {
+      label: "Start your locksmith request in English on WhatsApp",
+      message: "Hello, I need a locksmith in Berlin. I found the English page.\nStreet and postcode: \nDoor shut or locked: \nKey problem: ",
+      title: "What to include in your WhatsApp message",
+      details: ["Your Berlin street, house number and postcode. Add the entrance or floor if needed.", "Whether the door shut behind you or is locked, and whether the key is inside, missing or broken.", "Say which language you prefer. Ask for the total for the described job, including the travel charge, before booking."]
+    },
     priceTitle: "Door opening prices from €59",
     priceIntro: "The published prices apply to doors that have shut but have not been locked with a key. We clarify the fixed price for your situation and the travel charge by phone before the journey begins.",
     pricePoints: [
@@ -29,7 +35,7 @@ export const internationalPages = {
     },
     quickTitle: "Fast door opening when you are locked out in Berlin",
     quickParagraphs: [
-      "A lockout usually starts with one detail: did the door simply close behind you, or was it locked with a key? That distinction affects the opening method and the price. When you call, give us the Berlin address, the type of door and anything unusual about the lock. We can then prepare for the actual situation instead of making assumptions at the door.",
+      "Did the door shut behind you or was it locked with a key? That determines the opening method and price. Tell us if the door has a security lock or if there is visible damage.",
       "For a shut apartment door that has not been locked, the daytime price starts at €59 including VAT. This type of door is opened without damage. A locked, damaged or defective door may require a different method, so we do not promise damage-free opening for every possible condition. The fixed price for the described job and the travel charge are agreed by phone before the technician sets off.",
       "Trust is available around the clock in Berlin. Depending on the address and traffic, arrival usually takes around 10–30 minutes. The estimate is given for your location when you contact us; congestion, roadworks and current call-outs can affect the journey."
     ],
@@ -75,10 +81,10 @@ export const internationalPages = {
       "If you need a locksmith near you in Berlin, call with the full street and postcode. The service is open 24 hours a day, including nights and weekends. We give an arrival estimate for the actual address instead of making a general citywide promise."
     ],
     areaLabel: "Berlin service areas",
-    visitorsTitle: "Locksmith information in English for Berlin residents and visitors",
+    visitorsTitle: "Locked out of a flat, student residence or holiday rental?",
     visitorsParagraphs: [
-      "This page provides booking, pricing and process information in English for international residents, students, business travellers and visitors. If you need help in English by phone, ask when you contact us so that availability can be confirmed for your call.",
-      "If your ID is inside the apartment, tell us before the opening. Authorization can be checked immediately afterwards; in an appropriate case a neighbour may first confirm that you live at the address. Hotels, holiday rentals and shared flats may require confirmation from the responsible tenant, host or property manager."
+      "For a hotel, holiday rental or student residence, contact reception, the host or the accommodation manager first if you can. Ask about a spare key or their lockout procedure. If a locksmith is needed, have the person responsible for the accommodation available to confirm that you may enter.",
+      "If your ID is inside your flat, tell us before the opening. We explain what proof is suitable for your situation. Access can be verified immediately after opening where appropriate."
     ],
     reviewsTitle: "Customer experiences published on Google",
     reviewsIntro: "The following comments are already published in the Google profile of Trust Schlüsseldienst Berlin. They are shown in their original language.",
@@ -86,11 +92,12 @@ export const internationalPages = {
     reviewLink: "View all Google reviews",
     faqTitle: "Frequently asked questions about locksmith service in Berlin",
     faqs: [
-      ["How much does a door opening cost in Berlin?", "A shut, unlocked door starts at €59 from 7 am to 8 pm, €79 from 8 pm to midnight and €99 from midnight to 7 am. All displayed prices include VAT."],
+      ["How much does an emergency locksmith cost in Berlin?", "Opening a door that has shut without being locked starts at €59 from 7 am to 8 pm, €79 from 8 pm to midnight and €99 from midnight to 7 am, including VAT. Locked doors have different prices. We agree the job price and travel charge by phone before setting off. Any extra work or materials require your approval."],
       ["Can you open a shut door without damage?", "Yes. We open a door without damage when it has only shut and has not been locked with a key. Locked or damaged doors require an individual assessment."],
       ["How quickly can you arrive?", "Depending on the Berlin address and traffic, arrival usually takes around 10–30 minutes. We give you an estimate for your location when you call."],
       ["Is the locksmith service open now?", "Yes. You can contact Trust 24 hours a day, including nights, weekends and public holidays. Call with your full Berlin address and door condition so we can confirm the price, travel charge and current arrival estimate. The travel time depends on your location, traffic and current availability."],
-      ["Can I receive locksmith information in English?", "Yes. This page explains the service, prices and process in English. If you need to speak in English by phone, ask when you contact us so availability can be confirmed for your call."],
+      ["Can I contact a locksmith in Berlin if I don’t speak German?", "Yes. You can start your request in English on WhatsApp. Send your street and postcode, tell us whether the door is shut or locked, and describe where the key is. If you prefer to speak in English by phone, ask when you contact us so we can confirm availability."],
+      ["Can you help if I’m locked out of an Airbnb or student residence?", "Contact your host or accommodation manager first if possible. They may have a spare key. If a locksmith is needed, we can assess your lockout once someone responsible for the accommodation can confirm your access."],
       ["Does a key left inside cost more?", "No. A key left or inserted on the inside does not increase our door-opening price. Tell us where the key is when you call."],
       ["What if my key is lost or broken?", "We can open the door and inspect the lock. A cylinder or lock is changed only when necessary and after you approve the work and price."],
       ["Do you provide a lock changing service?", "Yes. We inspect the lock and explain the suitable replacement, material cost and fitting price before carrying out the work. A new lock is not automatically required for every door opening."],
@@ -109,9 +116,15 @@ export const internationalPages = {
     title: "Cerrajero en Berlín 24 horas desde 59 € | Trust",
     description: "Cerrajero en Berlín disponible 24 horas. Apertura sin daños de puertas cerradas sin llave desde 59 €, llegada en 10–30 minutos y precio fijo por teléfono.",
     h1: "Cerrajero en Berlín 24 horas – Apertura desde 59 €",
-    hero: "¿Te has quedado fuera, has perdido la llave o la cerradura no funciona? Trust realiza aperturas de puertas en todo Berlín las 24 horas. El precio fijo y el desplazamiento se acuerdan por teléfono antes de salir.",
+    hero: "¿Te has quedado fuera de casa en Berlín? Llama a Trust o escribe por WhatsApp en español para pedir un cerrajero de urgencia. Abrimos puertas en todo Berlín las 24 horas. Acordamos por teléfono el precio y el desplazamiento antes de salir.",
     heroFacts: ["Servicio urgente 24 horas", "Llegada aproximada en 10–30 minutos", "Precio fijo acordado por teléfono", "Puertas cerradas sin llave, apertura sin daños"],
     nav: { home: "Inicio", situations: "Urgencias", services: "Servicios", process: "Cómo funciona", prices: "Precios", faq: "Preguntas", call: "Llamar ahora", menu: "Abrir menú", language: "Elegir idioma" },
+    whatsapp: {
+      label: "Solicitar un cerrajero por WhatsApp en español",
+      message: "Hola, necesito un cerrajero en Berlín. Llegué desde la página en español.\nCalle y código postal: \nPuerta cerrada o bloqueada con llave: \nProblema con la llave: ",
+      title: "Qué enviar al cerrajero por WhatsApp",
+      details: ["La calle, el número y el código postal de Berlín. Añade el portal o piso si hace falta.", "Si la puerta se ha cerrado sola o está bloqueada con llave. Indica si la llave está dentro, se perdió o se rompió.", "Indica el idioma que prefieres y pregunta por el precio del servicio y del desplazamiento antes de contratar."]
+    },
     priceTitle: "Precios de apertura de puertas desde 59 €",
     priceIntro: "Las tarifas publicadas corresponden a una puerta que se ha cerrado, pero no ha sido bloqueada con llave. Antes del desplazamiento acordamos por teléfono el precio fijo para tu caso y el coste de la salida.",
     pricePoints: [
@@ -178,10 +191,10 @@ export const internationalPages = {
       "Si buscas un cerrajero cerca de mí o un cerrajero urgente en Berlín, facilita calle y código postal. De este modo la previsión de llegada se calcula para tu ubicación real y no como una promesa general para toda la ciudad."
     ],
     areaLabel: "Zonas de servicio en Berlín",
-    visitorsTitle: "Información para residentes internacionales y visitantes",
+    visitorsTitle: "Si no puedes entrar en tu piso o alojamiento en Berlín",
     visitorsParagraphs: [
-      "Esta página reúne en español la información necesaria para residentes internacionales, estudiantes, viajeros y visitantes que se encuentren ante una puerta cerrada. Explica precios, autorización y datos útiles para el contacto. No afirma, sin pruebas, que cada técnico atienda verbalmente en español.",
-      "Si el documento de identidad está dentro del piso, avísalo antes de la apertura. La autorización puede comprobarse inmediatamente después; en un caso adecuado, un vecino puede confirmar primero que resides allí. En hoteles, apartamentos turísticos o pisos compartidos también puede ser necesaria la confirmación del titular, anfitrión o responsable."
+      "Si te alojas en un hotel, un apartamento turístico o una residencia, pregunta primero en recepción o al anfitrión si hay una llave de repuesto. Si hace falta un cerrajero, ten a mano el contacto de la persona responsable para que pueda confirmar tu derecho a entrar.",
+      "Si tu documento está dentro del piso, avisa antes de la apertura. Te indicaremos qué comprobante sirve en tu caso. Cuando proceda, podemos verificar la autorización justo después de abrir."
     ],
     reviewsTitle: "Experiencias de clientes publicadas en Google",
     reviewsIntro: "Estos comentarios ya aparecen en el perfil de Google de Trust Schlüsseldienst Berlin y se muestran en su idioma original.",
@@ -189,7 +202,8 @@ export const internationalPages = {
     reviewLink: "Ver todas las reseñas en Google",
     faqTitle: "Preguntas frecuentes sobre el cerrajero en Berlín",
     faqs: [
-      ["¿Cuánto cuesta abrir una puerta en Berlín?", "Una puerta cerrada sin llave cuesta 59 € de 07 a 20 h, 79 € de 20 a 00 h y 99 € de 00 a 07 h. Todos los precios visibles incluyen IVA."],
+      ["¿Cuánto cuesta un cerrajero de urgencia en Berlín?", "Abrir una puerta que se ha cerrado sin llave cuesta desde 59 € de 07 a 20 h, 79 € de 20 a 00 h y 99 € de 00 a 07 h, con IVA. Una puerta bloqueada con llave tiene otra tarifa. Antes de salir acordamos por teléfono el precio del trabajo y el desplazamiento. El material y los extras requieren tu aprobación."],
+      ["¿Puedo escribir por WhatsApp en español si no hablo alemán?", "Sí. Puedes iniciar la solicitud en español por WhatsApp. Envía la calle y el código postal, indica si la puerta está bloqueada con llave y explica qué pasó con la llave. Si prefieres una llamada en español, pregunta primero por la disponibilidad."],
       ["¿Se puede abrir la puerta sin causar daños?", "Sí, cuando solo se ha cerrado y no está bloqueada con llave. Una puerta bloqueada, averiada o dañada necesita una valoración individual."],
       ["¿Cuánto tardáis en llegar?", "Según la dirección de Berlín y el tráfico, la llegada suele tardar unos 10–30 minutos. Al llamar damos una previsión para tu ubicación."],
       ["¿El servicio funciona las 24 horas?", "Sí. El servicio urgente está disponible 24 horas al día, siete días a la semana, incluidos fines de semana y festivos."],
@@ -210,9 +224,15 @@ export const internationalPages = {
     title: "Chaveiro em Berlim 24 horas a partir de 59 € | Trust",
     description: "Chaveiro em Berlim disponível 24 horas. Abertura sem danos de portas apenas fechadas a partir de 59 €, chegada em 10–30 minutos e preço fixo por telefone.",
     h1: "Chaveiro em Berlim 24 horas – Abertura a partir de 59 €",
-    hero: "Ficou do lado de fora, perdeu a chave ou a fechadura parou de funcionar? A Trust faz abertura de portas em toda Berlim 24 horas. O preço fixo e o deslocamento são combinados por telefone antes da saída.",
+    hero: "Ficou do lado de fora do apartamento em Berlim? Ligue para a Trust ou envie uma mensagem em português pelo WhatsApp. Nosso serviço de chaveiro 24 horas faz abertura de portas em toda Berlim. Combinamos o preço e o deslocamento por telefone antes de sair.",
     heroFacts: ["Atendimento de emergência 24 horas", "Chegada aproximada em 10–30 minutos", "Preço fixo combinado por telefone", "Porta apenas fechada, abertura sem danos"],
     nav: { home: "Início", situations: "Emergências", services: "Serviços", process: "Como funciona", prices: "Preços", faq: "Dúvidas", call: "Ligar agora", menu: "Abrir menu", language: "Escolher idioma" },
+    whatsapp: {
+      label: "Solicitar um chaveiro pelo WhatsApp em português",
+      message: "Olá, preciso de um chaveiro em Berlim. Vim pela página em português.\nRua e código postal: \nA porta só fechou ou está trancada: \nProblema com a chave: ",
+      title: "O que enviar pelo WhatsApp",
+      details: ["Rua, número e código postal em Berlim. Se precisar, informe também a entrada e o andar.", "Diga se a porta só bateu ou se está trancada com a chave. Informe se a chave ficou dentro, sumiu ou quebrou.", "Indique o idioma que prefere e pergunte o valor do serviço e do deslocamento antes de confirmar."]
+    },
     priceTitle: "Preços de abertura de porta a partir de 59 €",
     priceIntro: "Os valores publicados valem para uma porta que apenas fechou, sem ter sido trancada com a chave. Antes do deslocamento, combinamos por telefone o preço fixo para a situação descrita e a taxa de saída.",
     pricePoints: [
@@ -279,10 +299,10 @@ export const internationalPages = {
       "Ao procurar chaveiro perto de mim ou chaveiro de emergência em Berlim, informe rua e código postal. Assim, a previsão de chegada considera o local real, em vez de usar uma promessa genérica para toda a cidade."
     ],
     areaLabel: "Áreas atendidas em Berlim",
-    visitorsTitle: "Informações para moradores internacionais e visitantes",
+    visitorsTitle: "Ficou do lado de fora de um apartamento, hotel ou alojamento?",
     visitorsParagraphs: [
-      "Esta página reúne em português as informações úteis para moradores internacionais, estudantes, viajantes e visitantes que ficaram sem acesso ao imóvel. Ela explica preços, autorização e dados necessários para o contato. Não afirma, sem comprovação, que todos os técnicos atendem verbalmente em português.",
-      "Se o documento estiver dentro do apartamento, avise antes da abertura. A autorização pode ser conferida logo depois; em uma situação adequada, um vizinho pode confirmar primeiro que você mora no endereço. Em hotel, imóvel de temporada ou apartamento compartilhado, também pode ser necessária a confirmação do titular, anfitrião ou responsável."
+      "Se estiver em um hotel, imóvel de temporada ou alojamento estudantil, pergunte à recepção ou ao anfitrião se há uma chave reserva. Se precisar chamar um chaveiro, tenha à mão o contato do responsável para confirmar sua autorização de acesso.",
+      "Se seu documento ficou dentro do apartamento, avise antes da abertura. Orientamos sobre o comprovante adequado para o seu caso. Quando for possível, a autorização pode ser conferida logo depois de abrir."
     ],
     reviewsTitle: "Experiências de clientes publicadas no Google",
     reviewsIntro: "Os comentários abaixo já estão publicados no perfil do Google da Trust Schlüsseldienst Berlin e aparecem no idioma original.",
@@ -290,12 +310,15 @@ export const internationalPages = {
     reviewLink: "Ver todas as avaliações no Google",
     faqTitle: "Dúvidas frequentes sobre chaveiro em Berlim",
     faqs: [
-      ["Quanto custa abrir uma porta em Berlim?", "Uma porta apenas fechada custa 59 € das 07h às 20h, 79 € das 20h à meia-noite e 99 € da meia-noite às 07h. Os valores incluem IVA."],
+      ["Quanto custa chamar um chaveiro de emergência em Berlim?", "A abertura de uma porta que só bateu custa a partir de 59 € das 07h às 20h, 79 € das 20h à meia-noite e 99 € da meia-noite às 07h, com IVA. Porta trancada com a chave tem outra tarifa. Combinamos o valor do serviço e do deslocamento por telefone antes da saída. Materiais ou serviços extras precisam da sua aprovação."],
+      ["Posso chamar um chaveiro pelo WhatsApp sem falar alemão?", "Sim. Você pode iniciar a solicitação em português pelo WhatsApp. Envie a rua, o código postal e explique se a porta está trancada e onde ficou a chave. Se preferir falar por telefone em português, consulte a disponibilidade antes."],
       ["A porta pode ser aberta sem danos?", "Sim, quando apenas fechou e não foi trancada com a chave. Porta trancada, danificada ou defeituosa precisa de avaliação individual."],
       ["Em quanto tempo vocês chegam?", "Conforme o endereço em Berlim e o trânsito, a chegada costuma levar cerca de 10–30 minutos. Ao ligar, damos uma previsão para o local."],
       ["O atendimento funciona 24 horas?", "Sim. O serviço de emergência está disponível 24 horas por dia, sete dias por semana, inclusive em fins de semana e feriados."],
       ["Fica mais caro quando a chave está por dentro?", "Não. Uma chave deixada ou inserida por dentro não aumenta nosso preço de abertura. Informe a posição da chave ao ligar."],
       ["O que acontece se a chave sumiu ou quebrou?", "Podemos abrir e verificar a fechadura. Cilindro ou fechadura só são trocados quando necessário e após sua aprovação."],
+      ["A chave não gira na fechadura. O que devo informar?", "Evite forçar a chave. Informe se ela entra por completo, se há outra chave do lado de dentro e se a porta chegou a ser trancada. Assim podemos avaliar o problema antes de explicar a abertura ou um eventual reparo."],
+      ["Onde fazer uma cópia de chave em Berlim?", "Para uma cópia de chave comum, procure uma loja de chaves, chamada Schlüsselladen em alemão. A Trust atende emergências como porta fechada e chave perdida. Se você perdeu a chave e ficou do lado de fora, envie o endereço pelo WhatsApp."],
       ["O cilindro está incluído na abertura?", "Não. Cilindros e outros materiais são cobrados separadamente e só são instalados depois de autorização expressa."],
       ["Qual comprovante é necessário para abrir a porta?", "A autorização é verificada antes ou logo após a abertura por documento, contrato ou outra confirmação adequada."]
     ],

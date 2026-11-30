@@ -1,18 +1,18 @@
 {
   "": {
-    "date": "2026-11-20",
-    "fingerprint": "5d625e281575a0538f8f19488992b35673a787829637067a8a81511355166df2",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "1ea92591a0f0b119cd42ec445a8e7ec77bfad1d9b4e17b3e4549a10f2376be25",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "en/locksmith-berlin": {
-    "date": "2026-11-20",
-    "fingerprint": "3ba48295f1a80303f9a970af9bfd6780194bcc093035e8237ae0cb0041a33fa6",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "97efd4ca1373042a23e08b59d04b545745de7e903c0eb06cde45d0ed8a0e6923",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "es/cerrajero-berlin": {
-    "date": "2026-11-20",
-    "fingerprint": "b562e952b764de4cd67f125d9f0faafa81df1be0fad4c25545426c188c5822b2",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "c75c42163731d5bc9233ef22e8f1bf1420c9582202e90df4266fd7b978daa869",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "leistung/montage-von-sicherheitsschlösser": {
     "date": "2026-11-20",
@@ -45,9 +45,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "pt/chaveiro-berlim": {
-    "date": "2026-11-20",
-    "fingerprint": "6d28f3caa20bcfd94fe0b0ec342ee9dd96cf9dac63692934d8a5f4bc7548d4bd",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "3079a219b05276606f9448a1c06040bb7aee3ba8bd1f246d262fe77e292e93fb",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "schlüssel-steckt-innen-tür-zu": {
     "date": "2026-11-20",
@@ -400,13 +400,13 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "sitemap": {
-    "date": "2026-11-15",
-    "fingerprint": "bf8c0c99e81a2d39118bbf19aac28424d13840ece1d72dfc356de13265e8e04d",
-    "baseline": "7bdb53a512dc4c2b7afb5cf7f5a2420b8ece7fff"
+    "date": "2026-11-30",
+    "fingerprint": "6a1fbf48a83aa639369ad1b205450af541c91c757ef3dc380458e9a813740ee8",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "türöffnung-berlin-24h-notdienst": {
-    "date": "2026-11-20",
-    "fingerprint": "22fa9d9140bf0e763c1a54cd9be48fbb80854155d6d8265c5b0a7cbed7ce39b6",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "cbf6e8fec9eff3fbfc4ea82de72ebedbe64a8802b465f2388a95e50aabe449b2",
+    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   }
 }
