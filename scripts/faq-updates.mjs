@@ -20,6 +20,25 @@ export const faqAdditions = {
     ["Wie lange dauert ein Schließzylinderwechsel?", "Die Dauer hängt von Tür, Beschlag, Zylinder und dem Zugang zur Befestigung ab. Bei einer offenen, technisch intakten Tür ist der Austausch anders zu planen als bei einer verriegelten Tür mit defektem Zylinder. Wir nennen deshalb keine pauschale Minutengarantie. Vor dem Einbau prüfen wir die Maße und erklären den benötigten Arbeitsumfang."],
     ["Kann ich einen defekten Schließzylinder sofort austauschen lassen?", "Sie können uns bei einem defekten Zylinder auch über den 24/7-Notdienst erreichen. Ob ein Austausch direkt möglich ist, hängt von den benötigten Maßen, dem Schließsystem und der Verfügbarkeit einer passenden Komponente ab. Wir prüfen zuerst die Ursache, denn auch Schloss oder Türspannung können Probleme verursachen. Material, Montage und Preis stimmen wir vor der Arbeit ab."]
   ],
+  "schlüsseldienst-friedenau": [
+    ["Was soll ich angeben, wenn ich in einem Friedenauer Hinterhaus ausgesperrt bin?", "Nennen Sie Straße, Hausnummer, Aufgang und Etage. Sagen Sie auch, ob Sie durch die Haustür in den Hof kommen oder bereits dort ausgesperrt sind. Wenn zwei Türen betroffen sind, klären wir am Telefon, welche Öffnung Sie brauchen und was der Auftrag insgesamt kostet."]
+  ],
+  "schlüsseldienst-friedrichshagen": [
+    ["Was kostet eine Türöffnung in Friedrichshagen?", "Für eine nur zugefallene Wohnungstür beginnt die Öffnung von 07 bis 20 Uhr bei 59 € inklusive Mehrwertsteuer. Eine mit dem Schlüssel verriegelte Tür hat einen eigenen Tarif. Nennen Sie Ihre Adresse in Friedrichshagen und den Türzustand, damit wir den Gesamtpreis einschließlich Anfahrt vor der Beauftragung abstimmen können."],
+    ["Was brauche ich für eine Türöffnung in einer Ferienwohnung in Friedrichshagen?", "Fragen Sie den Gastgeber zuerst nach einem Ersatzschlüssel. Ist eine Türöffnung nötig, brauchen wir eine nachvollziehbare Bestätigung der Zugangsberechtigung. Halten Sie den Gastgeber oder die zuständige Kontaktperson erreichbar und sagen Sie uns vorab, falls Ihr Ausweis in der Wohnung liegt."]
+  ],
+  "schlüsseldienst-kladow": [
+    ["Was kostet der Schlüsselnotdienst in Kladow mit Anfahrt?", "Eine nur zugefallene Tür öffnen wir tagsüber von 07 bis 20 Uhr ab 59 € inklusive Mehrwertsteuer. Für eine abgeschlossene Tür oder einen Nachteinsatz gelten die jeweiligen Tabellenpreise. Den Gesamtpreis einschließlich Anfahrt nennen wir für Ihre konkrete Adresse in Kladow vor der Beauftragung."],
+    ["Welche Angaben brauchen Sie für die Anfahrt nach Kladow?", "Nennen Sie Straße, Hausnummer und Postleitzahl. Bei einer Zufahrt über einen Privatweg oder einem Eingang abseits der Straße hilft ein genauer Treffpunkt. Ob Haus- oder Nebentür betroffen ist, klären wir ebenfalls beim Anruf."]
+  ],
+  "schlüsseldienst-rosenthal": [
+    ["Was kostet eine Türöffnung in Berlin-Rosenthal?", "Bei einer nur zugefallenen Tür beginnt die Öffnung von 07 bis 20 Uhr bei 59 € inklusive Mehrwertsteuer. Bei verriegelter Tür gilt eine andere Tarifzeile. Vor dem Einsatz stimmen wir anhand Ihrer Adresse und Türsituation den Gesamtpreis einschließlich Anfahrt ab."],
+    ["Die Haustür in Rosenthal geht trotz Schlüssel nicht auf. Muss der Zylinder gewechselt werden?", "Ein Wechsel hängt von der Ursache ab. Sagen Sie uns, ob der Schlüssel gar nicht dreht oder dreht, ohne die Tür zu öffnen. Wir prüfen Schloss, Zylinder und Beschlag. Falls ein Austausch sinnvoll ist, besprechen wir Material und Montage vorab mit Ihnen."]
+  ],
+  "schlüsseldienst-franzoesisch-buchholz": [
+    ["Was kostet der Schlüsseldienst in Französisch Buchholz?", "Die Öffnung einer nur zugefallenen Tür beginnt von 07 bis 20 Uhr bei 59 € inklusive Mehrwertsteuer. Für abgeschlossene Türen und Nachtzeiten gelten die ausgewiesenen Preise. Am Telefon vereinbaren wir anhand Ihrer Adresse in Französisch Buchholz und des Türzustands den Gesamtpreis einschließlich Anfahrt."],
+    ["Kann der Schlüsselnotdienst in Französisch Buchholz helfen, wenn der Schlüssel innen steckt?", "Ja. Sagen Sie uns, ob die Tür nur zugefallen oder abgeschlossen ist und ob der Schlüssel auf der Innenseite im Schloss steckt. Der innen steckende Schlüssel allein erhöht bei Trust den Preis der Öffnung nicht. Maßgeblich sind der Türzustand und das Zeitfenster."]
+  ],
   "schlüsseldienst-berlin-preise": [
     ["Was kostet eine Türöffnung inklusive Anfahrt?", "Der Einstiegspreis ab 59 € gilt von 07 bis 20 Uhr für eine nur zugefallene, nicht abgeschlossene Tür. Die Anfahrt wird vor der Beauftragung für Ihre Adresse ausdrücklich besprochen. Aus dem Einstiegspreis allein lässt sich deshalb kein Gesamtpreis für jede Adresse und Türsituation ableiten. Lassen Sie sich am Telefon den vereinbarten Gesamtbetrag für den beschriebenen Auftrag nennen."]
   ]
