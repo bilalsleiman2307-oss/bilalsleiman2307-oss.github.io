@@ -25,9 +25,9 @@
     "baseline": "81be9e6312a23c04d254efdbc61e66515f87ac41"
   },
   "leistung/schlüsselnotdienst": {
-    "date": "2026-11-20",
-    "fingerprint": "32aaf5209ddb29d9b809859d3044dc3be413b6e2f43e6495f38b7f8696fce28a",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "517d8e8b6b15eb5c51f525567319f85a9a4f1e65998fd9ee43b0568da055fa9b",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi": {
     "date": "2026-11-20",
@@ -105,14 +105,14 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-franzoesisch-buchholz": {
-    "date": "2026-11-20",
-    "fingerprint": "01511748a4f59cc15ad27daf9f37723e41664418d15dc248e695bef62871a91e",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "49da50f10b61a2a4e47b37d7dbfce3632e3af30457f0a170b99df1885062c067",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "schlüsseldienst-friedenau": {
-    "date": "2026-11-20",
-    "fingerprint": "b2e576976a552b6ca55f3f8d4195ffee8b6bc29635a3d8082c82d4899946580a",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "def948165297ff25df5ba1030b8c155aa68603ca33577a05610e01ca3bff9a21",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "schlüsseldienst-friedrichsfelde": {
     "date": "2026-11-20",
@@ -120,9 +120,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-friedrichshagen": {
-    "date": "2026-11-20",
-    "fingerprint": "9af60043a1a610a6167b2c23f32ca1bb6f0196e5218f778a3281b79499eb7ab2",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "9cdf31b90905cf1644a559b862af41b2a780ef4e782c7b681f842a4321e9d2b4",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "schlüsseldienst-friedrichshain": {
     "date": "2026-11-20",
@@ -195,9 +195,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-kladow": {
-    "date": "2026-11-20",
-    "fingerprint": "74c73ef53600489fe355680af6a4184872baf8e275efa1a8aca8574f9b4a0d41",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "10d73d81109ff808157b25dc592c5dc07a357bce33713aa8775250bc553476ec",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "schlüsseldienst-koepenick": {
     "date": "2026-11-20",
@@ -295,9 +295,9 @@
     "baseline": "81be9e6312a23c04d254efdbc61e66515f87ac41"
   },
   "schlüsseldienst-rosenthal": {
-    "date": "2026-11-20",
-    "fingerprint": "ff32269a19b8920b16174b05af49a2412a5a59ed80a8ab167bba87f7f16cc433",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-11-30",
+    "fingerprint": "ee720a89443c53cb5b719da73712215d8bdde2144c6420a566f7fc588162532c",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   },
   "schlüsseldienst-rudow": {
     "date": "2026-11-20",
@@ -406,7 +406,7 @@
   },
   "türöffnung-berlin-24h-notdienst": {
     "date": "2026-11-30",
-    "fingerprint": "cbf6e8fec9eff3fbfc4ea82de72ebedbe64a8802b465f2388a95e50aabe449b2",
-    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
+    "fingerprint": "0e6ba820acf09c19fbdb1cd34bad25b55c3954bf9820d55b177756e180bac332",
+    "baseline": "d74eb0dced814f33c4c0cc6a9317b2f9a9ad56ce"
   }
 }
