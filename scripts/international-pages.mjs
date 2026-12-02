@@ -84,7 +84,8 @@ export const internationalPages = {
     visitorsTitle: "Locked out of a flat, student residence or holiday rental?",
     visitorsParagraphs: [
       "For a hotel, holiday rental or student residence, contact reception, the host or the accommodation manager first if you can. Ask about a spare key or their lockout procedure. If a locksmith is needed, have the person responsible for the accommodation available to confirm that you may enter.",
-      "If your ID is inside your flat, tell us before the opening. We explain what proof is suitable for your situation. Access can be verified immediately after opening where appropriate."
+      "If your ID is inside your flat, tell us before the opening. We explain what proof is suitable for your situation. Access can be verified immediately after opening where appropriate.",
+      "In Prenzlauer Berg, we opened a shut student residence door without damage."
     ],
     reviewsTitle: "Customer experiences published on Google",
     reviewsIntro: "The following comments are already published in the Google profile of Trust Schlüsseldienst Berlin. They are shown in their original language.",
