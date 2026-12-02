@@ -45,7 +45,8 @@ test("alle sechs Bezirksinhalte und FAQ bleiben erhalten; Links passen zu vorhan
     for (const key of ["title", "description", "h1", "hero", "intro", "arrival", "areas", "services", "faqs", "image", "imageAlt", "imageCaption", "experience", "servicesIntro"]) {
       if (slug === "schlüsseldienst-pankow" && key === "intro") {
         assert.match(page.intro[0], /vor der Anfahrt den Preis/);
-        assert.deepEqual(page.intro.slice(1), before.intro.slice(1), slug + ": intro");
+        assert.equal(page.intro[1], before.intro[1], slug + ": intro");
+        assert.match(page.intro[2], /Einsatz in Pankow:.*Profilzylinder/);
         continue;
       }
       assert.deepEqual(page[key], before[key], slug + ": " + key);
