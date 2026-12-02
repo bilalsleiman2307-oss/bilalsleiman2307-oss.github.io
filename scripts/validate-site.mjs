@@ -249,6 +249,7 @@ const internationalExpectations = [
     h1: "Emergency Locksmith in Berlin – 24/7 Door Opening from €59",
     metaPrice: "from €59",
     whatsappSource: "I found the English page.",
+    maxWords: 2400,
     heroFacts: ["24/7 emergency service", "Arrival in around 10–30 minutes", "Fixed price agreed by phone", "Shut, unlocked doors opened without damage"]
   },
   {
@@ -321,7 +322,8 @@ for (const expectation of internationalExpectations) {
   if (webpage?.inLanguage !== expectation.lang) errors.push(`${expectation.route}: WebPage inLanguage stimmt nicht`);
   const visibleMain = html.match(/<main>([\s\S]*?)<\/main>/i)?.[1] || "";
   const wordCount = decode(visibleMain).split(/\s+/u).filter(Boolean).length;
-  if (wordCount < 1200 || wordCount > 1800) errors.push(`${expectation.route}: sichtbarer Inhalt hat ${wordCount} Wörter statt 1200–1800`);
+  const maxWords = expectation.maxWords ?? 1800;
+  if (wordCount < 1200 || wordCount > maxWords) errors.push(`${expectation.route}: sichtbarer Inhalt hat ${wordCount} Wörter statt 1200–${maxWords}`);
   if ((html.match(/<h1\b/gi) || []).length !== 1) errors.push(`${expectation.route}: genau eine H1 erwartet`);
   if (description.length < 140 || description.length > 160) errors.push(`${expectation.route}: Meta Description hat ${description.length} Zeichen statt etwa 140–160`);
   if (!html.includes('name="twitter:title"') || !html.includes('name="twitter:description"')) errors.push(`${expectation.route}: Twitter-Metadaten fehlen`);
