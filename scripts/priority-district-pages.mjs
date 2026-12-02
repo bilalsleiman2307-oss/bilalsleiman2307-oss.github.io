@@ -125,7 +125,7 @@ export const priorityDistrictPages = {
     imageCaption: "Türzusatzsicherungen und vorhandene Beschläge werden bei der Einschätzung der Tür berücksichtigt.",
     introTitle: "Schlüsseldienst für Pankower Wohnungen und Häuser",
     intro: [
-      "In Pankow unterscheiden sich die Türsituationen zwischen Mehrfamilienhäusern im Florakiez, Altbauten an der Wollankstraße und Wohnhäusern in Niederschönhausen deutlich. Ein Schlüsselnotfall lässt sich deshalb nicht allein anhand des Bezirks beurteilen. Für die Vorbereitung benötigen wir Angaben dazu, ob die Tür nur ins Schloss gefallen oder verriegelt ist, welche Sicherungen sichtbar sind und ob ein Schlüssel innen steckt.",
+      "Wenn Sie sich in Pankow ausgesperrt haben, nennen Sie uns am Telefon Straße, Hausnummer und bei mehreren Eingängen auch den Aufgang oder Hinterhof. Sagen Sie uns, ob die Tür zugefallen oder abgeschlossen ist, ob der Schlüssel innen steckt und ob die Tür ein Zusatzschloss hat. So können wir vor der Anfahrt den Preis für die beschriebene Situation und die voraussichtliche Ankunftszeit mit Ihnen klären.",
       "Ist eine Wohnungstür nur zugefallen und nicht abgeschlossen, öffnen wir sie ohne Beschädigung. Bei einer abgeschlossenen Tür, einer Zusatzsicherung oder einem technischen Defekt prüfen wir vor Ort die Bauteile und erläutern die geeignete Methode. Ein neuer Zylinder, ein Schloss oder weiteres Material gehört nicht automatisch zur Öffnung. Einbau und Preis werden separat angeboten und nur nach ausdrücklicher Zustimmung ausgeführt."
     ],
     arrivalTitle: "Anfahrtszeit nach Pankow transparent einschätzen",
