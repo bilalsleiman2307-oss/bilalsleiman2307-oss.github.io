@@ -1,7 +1,7 @@
 // Targeted additions only; existing equivalent questions stay in the original sources.
 export const faqAdditions = {
   "": [
-    ["Wie erkenne ich einen seriösen Schlüsseldienst in Berlin?", "Prüfen Sie die Unternehmensanschrift und fragen Sie vor der Beauftragung nach dem Gesamtpreis für die beschriebene Türsituation einschließlich Anfahrt. Lassen Sie sich erklären, wann zusätzliche Kosten entstehen können. Bei Trust werden Leistung und Preis vorab besprochen. Material oder weitere Arbeiten führen wir nur mit Ihrer Zustimmung aus; Sie erhalten eine nachvollziehbare Rechnung."],
+    ["Woran erkenne ich einen zuverlässigen Schlüsseldienst in Berlin?", "Achten Sie auf eine nachvollziehbare Geschäftsanschrift, Kundenbewertungen und einen Gesamtpreis inklusive Anfahrt. Bei Trust vereinbaren wir den Festpreis am Telefon. Material oder Zusatzarbeiten berechnen wir nur mit Ihrer vorherigen Zustimmung. Sie erhalten eine Rechnung."],
     ["Was mache ich, wenn meine Wohnungstür zugefallen ist?", "Prüfen Sie zuerst, ob eine Vertrauensperson einen Ersatzschlüssel hat. Vermeiden Sie Hebelversuche oder Werkzeug am Türrahmen. Wenn Sie Hilfe benötigen, nennen Sie beim Anruf die Adresse und sagen Sie, ob die Tür nur zugefallen oder abgeschlossen ist und ob ein Schlüssel innen steckt. Für eine nur zugefallene Tür gilt tagsüber der veröffentlichte Preis ab 59 €."],
     ["Welche Berliner Bezirke deckt Trust Schlüsseldienst ab?", "Unser Einsatzgebiet ist Berlin. Auf der Einsatzgebietsseite finden Sie die vorhandenen Informationen zu Bezirken und Ortsteilen, darunter Wedding, Gesundbrunnen, Mitte, Prenzlauer Berg, Pankow und Reinickendorf. Der Unternehmenssitz liegt in der Ramlerstr. 2a, 13355 Berlin. Die Ortsseiten beschreiben Einsatzgebiete, keine weiteren Filialen. Anfahrt und voraussichtliche Ankunft klären wir für Ihre konkrete Adresse."]
   ],
@@ -39,8 +39,11 @@ export const faqAdditions = {
     ["Was kostet der Schlüsseldienst in Französisch Buchholz?", "Die Öffnung einer nur zugefallenen Tür beginnt von 07 bis 20 Uhr bei 59 € inklusive Mehrwertsteuer. Für abgeschlossene Türen und Nachtzeiten gelten die ausgewiesenen Preise. Am Telefon vereinbaren wir anhand Ihrer Adresse in Französisch Buchholz und des Türzustands den Gesamtpreis einschließlich Anfahrt."],
     ["Kann der Schlüsselnotdienst in Französisch Buchholz helfen, wenn der Schlüssel innen steckt?", "Ja. Sagen Sie uns, ob die Tür nur zugefallen oder abgeschlossen ist und ob der Schlüssel auf der Innenseite im Schloss steckt. Der innen steckende Schlüssel allein erhöht bei Trust den Preis der Öffnung nicht. Maßgeblich sind der Türzustand und das Zeitfenster."]
   ],
+  "schlüsseldienst-in-der-nähe": [
+    ["Ist ein Schlüsseldienst in meiner Nähe verfügbar?", "Trust ist als mobiler Schlüsseldienst rund um die Uhr in Berlin im Einsatz. Rufen Sie an und nennen Sie Straße, Hausnummer und Postleitzahl. Wir sagen Ihnen, ob wir aktuell zu Ihnen kommen können und wie lange die Anfahrt ungefähr dauert. Meist sind es 10 bis 30 Minuten, abhängig von Adresse, Verkehr und laufenden Einsätzen."]
+  ],
   "schlüsseldienst-berlin-preise": [
-    ["Was kostet eine Türöffnung inklusive Anfahrt?", "Der Einstiegspreis ab 59 € gilt von 07 bis 20 Uhr für eine nur zugefallene, nicht abgeschlossene Tür. Die Anfahrt wird vor der Beauftragung für Ihre Adresse ausdrücklich besprochen. Aus dem Einstiegspreis allein lässt sich deshalb kein Gesamtpreis für jede Adresse und Türsituation ableiten. Lassen Sie sich am Telefon den vereinbarten Gesamtbetrag für den beschriebenen Auftrag nennen."]
+    ["Was kostet ein Schlüsseldienst in meiner Nähe?", "Bei Trust kostet die Öffnung einer nur zugefallenen Tür in Berlin tagsüber ab 59 €, ab 20 Uhr 79 € und ab Mitternacht bis 07 Uhr 99 €. Für eine abgeschlossene Tür liegen die Tabellenpreise je nach Uhrzeit bei 89 bis 129 €. Alle Beträge enthalten die Mehrwertsteuer. Am Telefon vereinbaren wir den Gesamtpreis für Ihre Türsituation inklusive Anfahrt. Fragen zur Zahlungsart können Sie bei der Preisabsprache klären."]
   ]
 };
 
