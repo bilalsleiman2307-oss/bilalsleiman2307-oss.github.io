@@ -1,8 +1,8 @@
 {
   "": {
-    "date": "2026-11-30",
-    "fingerprint": "1ea92591a0f0b119cd42ec445a8e7ec77bfad1d9b4e17b3e4549a10f2376be25",
-    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
+    "date": "2026-12-02",
+    "fingerprint": "c2ceec48e640d6edb438340eebb195b560f07829d1afde2bfc85c0bdd4f440f7",
+    "baseline": "ef3c0b0b7eed1876c9d0d82e3fbb4c686ff1eff1"
   },
   "en/locksmith-berlin": {
     "date": "2026-12-02",
@@ -13,6 +13,11 @@
     "date": "2026-11-30",
     "fingerprint": "c75c42163731d5bc9233ef22e8f1bf1420c9582202e90df4266fd7b978daa869",
     "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
+  },
+  "leistung": {
+    "date": "2026-12-02",
+    "fingerprint": "31d6d837534c62963bc0be9c28a34dae003349bad9884de0d6b5afbaeb3fbada",
+    "baseline": "ef3c0b0b7eed1876c9d0d82e3fbb4c686ff1eff1"
   },
   "leistung/montage-von-sicherheitsschlösser": {
     "date": "2026-11-20",
@@ -65,9 +70,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-berlin-preise": {
-    "date": "2026-11-20",
-    "fingerprint": "9e933e486e1f57d6e7894a23c6c2ceeb629633d9e6625f429d83de8696e4b3bd",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-12-02",
+    "fingerprint": "11f1f8138e1313c24778e9a1fd0c8b55cefed961afb773b911a3c641d6428f8e",
+    "baseline": "ef3c0b0b7eed1876c9d0d82e3fbb4c686ff1eff1"
   },
   "schlüsseldienst-biesdorf": {
     "date": "2026-11-20",
@@ -170,9 +175,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-in-der-nähe": {
-    "date": "2026-11-20",
-    "fingerprint": "867c7eb4ee97d077e254a7f5798ef3e9296182327b8fc2eb67926f93dc5a4389",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-12-02",
+    "fingerprint": "eb6f68086fe362b55ba86b083f01db041f28f8f63a3046cf3f5571c46300f326",
+    "baseline": "ef3c0b0b7eed1876c9d0d82e3fbb4c686ff1eff1"
   },
   "schlüsseldienst-johannisthal": {
     "date": "2026-11-20",
