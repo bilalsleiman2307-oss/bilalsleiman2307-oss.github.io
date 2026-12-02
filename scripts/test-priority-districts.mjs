@@ -49,6 +49,11 @@ test("alle sechs Bezirksinhalte und FAQ bleiben erhalten; Links passen zu vorhan
         assert.match(page.intro[2], /Einsatz in Pankow:.*Profilzylinder/);
         continue;
       }
+      if (key === "intro" && ["gesundbrunnen", "wedding", "prenzlauerberg", "mitte"].some((district) => slug === "schlüsseldienst-" + district)) {
+        assert.deepEqual(page.intro.slice(0, -1), before.intro, slug + ": intro");
+        assert.match(page.intro.at(-1), /^Einsatz in /);
+        continue;
+      }
       assert.deepEqual(page[key], before[key], slug + ": " + key);
     }
     const html = currentFile(slug + "/index.html");
