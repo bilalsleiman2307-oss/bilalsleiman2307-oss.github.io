@@ -723,7 +723,7 @@ const guideArticles = {
     sections: [
       ["Diese Angaben beeinflussen den Preis", "Teilen Sie mit, ob die Tür nur zugefallen oder abgeschlossen ist, ob ein Schlüssel innen steckt, welche Türart vorliegt und in welchem Berliner Bezirk Sie Hilfe benötigen."],
       ["Vor Beginn vollständig nachfragen", "Lassen Sie sich Anfahrt, Grundpreis, zeitabhängige Zuschläge und mögliche Materialkosten erklären. Ein neuer Zylinder oder Beschlag sollte nur nach ausdrücklicher Zustimmung eingebaut werden."],
-      ["Preisübersicht statt Überraschungen", "Unsere Preisübersicht nennt die veröffentlichten Beträge für typische Türsituationen und Zeitfenster. Besondere Arbeiten werden vor der Ausführung separat vereinbart."]
+      ["Preisübersicht statt Überraschungen", "Bei Trust beginnt die Türöffnung einer nur zugefallenen, nicht abgeschlossenen Tür zwischen 7 und 20 Uhr bei 59 € inklusive Mehrwertsteuer. Von 20 bis 24 Uhr sind 79 € und von 0 bis 7 Uhr 99 € veröffentlicht. Anfahrt und konkreten Gesamtpreis klären wir vor der Beauftragung am Telefon.", "Beispiel: Wenn Ihre Tür tagsüber nur zugefallen ist, fragen Sie nach dem Gesamtpreis für die Öffnung einschließlich Anfahrt. Ist sie abgeschlossen oder das Schloss defekt, kann eine andere Leistung erforderlich sein. Ein Zylinderwechsel oder weiteres Material wird nur nach Ihrer Zustimmung berechnet."]
     ],
     link: ["/schlüsseldienst-berlin-preise/", "Zur Preisübersicht"]
   },
@@ -784,7 +784,7 @@ function serviceIndexContent() {
 function guideArticleContent(slug, faqs) {
   const article = guideArticles[slug];
   if (!article) return guideIndexContent();
-  return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, text]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2><p>${esc(text)}</p></section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
+  return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
 }
 
 const commercialHero = (h1, intro, priceHref = "/#preise") => `<section class="page-hero page-hero-image"><div class="container"><div class="hero-copy"><h1>${esc(h1)}</h1><p>${esc(intro)}</p>${googleReviewBadge}<div class="hero-actions"><a class="button button-primary" href="tel:${phone}">Jetzt anrufen</a><a class="button button-whatsapp" href="https://wa.me/493040563878">WhatsApp</a><a class="button button-secondary" href="${priceHref}">Preise ansehen</a></div><ul class="hero-points"><li>Festpreis am Telefon</li><li>24/7 Türöffnung</li><li>Einbruchschutz</li></ul></div></div></section>`;
@@ -991,7 +991,7 @@ function render(slug) {
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titleFor(slug))}</title><meta name="description" content="${esc(descriptionFor(slug))}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="${routeUrl(canonicalSlugFor(slug))}">${languageHead}<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/css/styles.css?v=${stylesheetVersion}">${schema(slug,keyword,faqs)}</head><body${bodyClass ? ` class="${bodyClass}"` : ""}>${header}<main>${slug?`<div class="breadcrumb"><div class="container"><a href="/">Startseite</a><span>›</span><span>${esc(keyword)}</span></div></div>`:""}${main}</main>${pageFooter}<script src="/assets/js/main.js?v=${version}" defer></script></body></html>`;
 }
 
-fs.writeFileSync(path.join(root, "index.html"), render(""), "utf8");
+// The redesigned German homepage is maintained directly in index.html.
 for (const slug of allIndexes) {
   fs.mkdirSync(path.join(root, slug), { recursive: true });
   fs.writeFileSync(path.join(root, slug, "index.html"), render(slug), "utf8");
