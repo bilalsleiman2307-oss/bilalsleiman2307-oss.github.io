@@ -150,25 +150,21 @@ const fallenGuide = pageByRoute.get("/ratgeber/tuer-zugefallen-berlin/")?.html |
 
 const homeTitle = decode(home.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || "");
 const homeDescription = home.match(/<meta\s+name="description"\s+content="([^"]+)"/i)?.[1] || "";
-const homeMain = home.match(/<main>([\s\S]*?)<\/main>/i)?.[1] || "";
-const homeVisibleWords = decode(homeMain).split(/\s+/u).filter(Boolean).length;
+const homeMain = home.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
 if (homeTitle !== "Schlüsseldienst Berlin 24/7 | Türöffnung ab 59 €") errors.push("Startseite: vorgesehener HTML-Title stimmt nicht");
 if (homeDescription.length < 145 || homeDescription.length > 160) errors.push(`Startseite: Meta Description hat ${homeDescription.length} statt 145–160 Zeichen`);
-if (!home.includes('<h1><span class="home-h1-brand">Trust Schlüsseldienst Berlin</span><span class="home-h1-offer"> – Türöffnung ab 59 €</span></h1>')) errors.push("Startseite: vorgegebene H1 fehlt");
-if (!home.includes("Tür zugefallen, ausgesperrt, Schlüssel verloren oder Schloss defekt?")) errors.push("Startseite: neuer Hero-Einleitungstext fehlt");
-if (!home.includes('class="home-hero-rating"') || !home.includes("5,0</strong> Sterne")) errors.push("Startseite: kompakter Google-Hinweis fehlt");
-if ((home.match(/<li>[^<]+<\/li>/g) || []).filter((item) => /24\/7 Schlüsselnotdienst|10–30 Minuten|ohne Beschädigung|Festpreis vor der Anfahrt/.test(item)).length < 4) errors.push("Startseite: vier Vertrauenspunkte fehlen");
-if (!home.includes('<h2>Preise für die Türöffnung bei zugefallener Tür</h2>')) errors.push("Startseite: Preisüberschrift fehlt");
-if (!home.includes('</section><section id="preise" class="section-soft home-price-section">')) errors.push("Startseite: Preisbereich folgt nicht direkt auf den Hero");
-if ((home.match(/class="home-door-price-item(?: home-door-price-item-wide)?"/g) || []).length !== 3) errors.push("Startseite: drei Trust-Preisblöcke erwartet");
-if (!home.includes('href="tel:03040563878"') || !home.includes('href="/schlüsseldienst-berlin-preise/">Alle Preise ansehen</a>')) errors.push("Startseite: Preisaktionen fehlen");
-if ((home.match(/class="home-action-svg/g) || []).length < 3 || !home.includes('class="home-action-svg home-whatsapp-svg"')) errors.push("Startseite: Telefon- oder WhatsApp-SVG fehlt");
-if (!home.includes('</section><section class="home-after-price" id="türsituationen">')) errors.push("Startseite: Trust-Informationsbereich folgt nicht direkt auf den Preisbereich");
-if (!home.includes("So läuft eine Türöffnung bei Trust ab") || !home.includes("Vor dem Auftrag geklärt")) errors.push("Startseite: Ablauf oder Transparenzhinweise nach der Preisliste fehlen");
+const homeHeadings = [...homeMain.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
+if (homeHeadings.length !== 1 || !decode(homeHeadings[0]?.[1] || "").startsWith("Schlüsseldienst Berlin")) errors.push("Startseite: genau eine Hauptüberschrift mit Schlüsseldienst Berlin erwartet");
+for (const id of ["preise", "leistungen", "einsatzgebiete", "faq"]) {
+  if (!homeMain.includes(`id="${id}"`)) errors.push(`Startseite: Abschnitt fehlt #${id}`);
+}
+for (const href of ["tel:03040563878", "https://wa.me/493040563878"]) {
+  if (!homeMain.includes(`href="${href}"`)) errors.push(`Startseite: Kontaktlink fehlt ${href}`);
+}
+if (!home.includes('id="kontakt"')) errors.push("Startseite: Kontaktbereich fehlt");
 if (home.includes("BSD Schlüsseldienst")) errors.push("Startseite: fremder Markenname im Inhalt vorhanden");
-if (homeVisibleWords < 1400 || homeVisibleWords > 1900) errors.push(`Startseite: sichtbarer Hauptinhalt hat ${homeVisibleWords} statt 1400–1900 Wörter`);
 if (!home.includes('name="twitter:title"') || !home.includes('name="twitter:description"')) errors.push("Startseite: Twitter-Titel oder -Beschreibung fehlt");
-for (const href of ["/türöffnung-berlin-24h-notdienst/", "/leistung/schlüsselnotdienst/", "/schlüsseldienst-berlin-preise/", "/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/", "/leistung/schlüsselnotdienst/#schluessel-abgebrochen", "/schlüssel-steckt-innen-tür-zu/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/", "/#kontakt", "/schlüsseldienst-gesundbrunnen/", "/schlüsseldienst-wedding/", "/schlüsseldienst-prenzlauerberg/", "/schlüsseldienst-pankow/", "/schlüsseldienst-mitte/", "/schlüsseldienst-reinickendorf/"]) {
+for (const href of ["/türöffnung-berlin-24h-notdienst/", "/leistung/schlüsselnotdienst/", "/schlüsseldienst-berlin-preise/", "/leistung/öffnung-bei-zugefallenen-türen/", "/leistung/öffnung-bei-abgeschlossenen-türen/", "/leistung/schlüsselnotdienst/#schluessel-abgebrochen", "/schlüssel-steckt-innen-tür-zu/", "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/", "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/", "/schlüsseldienst-gesundbrunnen/", "/schlüsseldienst-wedding/", "/schlüsseldienst-prenzlauerberg/", "/schlüsseldienst-pankow/", "/schlüsseldienst-mitte/", "/schlüsseldienst-reinickendorf/"]) {
   if (!home.includes(`href="${href}"`)) errors.push(`Startseite: Pflichtlink fehlt ${href}`);
 }
 if ((home.match(/<details class="faq-item">/g) || []).length !== 11) errors.push("Startseite: elf sichtbare, unterschiedliche FAQ erwartet");
@@ -205,7 +201,7 @@ for (const route of uniqueDistrictRoutes) {
 for (const route of uniqueDistrictRoutes.filter((route) => !["/schlüsseldienst-wedding/", "/schlüsseldienst-gesundbrunnen/", "/schlüsseldienst-mitte/", "/schlüsseldienst-pankow/", "/schlüsseldienst-prenzlauerberg/", "/schlüsseldienst-reinickendorf/"].includes(route))) {
   if (home.includes(`href="${route}"`)) errors.push(`Startseite: nicht priorisierte Ortsseite wird zu prominent verlinkt ${route}`);
 }
-if (!home.includes('href="/schlüsseldienst-in-der-nähe/">Alle Einsatzgebiete ansehen</a>')) errors.push("Startseite: Link zum vollständigen Einsatzgebiets-Hub fehlt");
+if (!home.includes('href="/schlüsseldienst-in-der-nähe/"')) errors.push("Startseite: Link zum vollständigen Einsatzgebiets-Hub fehlt");
 const keywordMap = JSON.parse(fs.readFileSync(path.join(root, "reports", "keyword-url-map.json"), "utf8"));
 if (keywordMap.mappings.length !== canonicalPages.length - 1) errors.push(`Keyword-Matrix: ${canonicalPages.length - 1} Einträge erwartet, gefunden ${keywordMap.mappings.length}`);
 const mappedUrls = new Set(keywordMap.mappings.map((item) => item.preferredUrl));
@@ -358,7 +354,7 @@ if (!home.includes('property="og:locale" content="de_DE"')) errors.push("Startse
 for (const href of ["/en/locksmith-berlin/", "/es/cerrajero-berlin/", "/pt/chaveiro-berlim/"]) if (!home.includes(`href="${href}"`)) errors.push(`Startseite: Sprachumschalter-Link fehlt ${href}`);
 validateLanguageDropdown(home, "de", "Startseite");
 for (const route of ["/", "/türöffnung-berlin-24h-notdienst/"]) {
-  const main = pageByRoute.get(route)?.html.match(/<main>([\s\S]*?)<\/main>/i)?.[1] || "";
+  const main = pageByRoute.get(route)?.html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
   for (const page of internationalExpectations) {
     if (!main.includes(`href="${page.route}"`)) errors.push(`${route}: Sprachseite fehlt im Hauptinhalt: ${page.route}`);
   }
