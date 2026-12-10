@@ -139,3 +139,94 @@ p+p{margin-top:15px}
 @media(max-width:860px){.wrap{width:calc(100% - 40px)}.header-inner{min-height:68px;gap:12px}.brand{flex:0 0 150px;margin-right:auto}.brand img{width:150px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:8px 20px 16px;border-bottom:1px solid var(--line);margin:0}.main-nav.is-open{display:grid;gap:0}.main-nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}.hero-layout{gap:30px;grid-template-columns:1fr}.hero{padding:34px 0}.hero-copy{max-width:690px}.price-panel{max-width:690px}.split,.faq-layout{grid-template-columns:1fr;gap:28px}.closing .actions{justify-content:flex-start}.facts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.facts-grid>div:nth-child(odd){border:0;padding-left:0}.facts strong{font-size:21px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.section{padding-block:40px}.band{padding-block:40px}}
 @media(max-width:560px){body{font-size:16px;padding-bottom:calc(65px + env(safe-area-inset-bottom))}.wrap{width:calc(100% - 32px)}.topline{font-size:12px}.topline .wrap{justify-content:center}.topline a{display:none}.hero h1{font-size:clamp(33px,8.7vw,46px);margin-bottom:16px}.hero-lead{font-size:17px}.location-line{font-size:14px;margin-bottom:10px}.actions{display:grid;grid-template-columns:1.15fr 1fr;gap:8px;margin-top:19px}.actions .button{font-size:15px;padding:10px 8px;min-width:0}.price-panel{padding:19px 16px}.price-heading h2{font-size:23px}.price-list dd{font-size:27px}.hero-layout{gap:24px}.facts{padding:15px 0}.facts-grid{gap:12px}.facts-grid>div{padding-left:12px}.facts span{font-size:12px}.section-title{gap:9px;margin-bottom:18px}.service-row{grid-template-columns:26px minmax(0,1fr);gap:7px 10px;padding:17px 0}.service-row .textlink{grid-column:2;justify-self:start;text-align:left;font-size:15px}.service-row h3{font-size:20px}.cases,.reviews,.footer-grid{grid-template-columns:1fr;gap:24px}.footer-grid>div:first-child{grid-column:auto}.mobile-callbar{display:grid;grid-template-columns:.7fr 1fr 1fr;align-items:center;gap:6px;position:fixed;bottom:0;left:0;right:0;background:white;z-index:10;border-top:1px solid var(--line);padding:7px 9px calc(7px + env(safe-area-inset-bottom));text-align:center;font-size:14px;font-weight:700}.mobile-callbar .button{min-height:48px;padding:8px 5px}.language-suggestion{bottom:calc(75px + env(safe-area-inset-bottom))}.closing{padding:30px 0}}
 @media(max-width:345px){.actions{grid-template-columns:1fr}.header-inner{gap:7px}.brand{flex-basis:128px}}
+
+/* Shared visual direction with the Trust Entrümpelung website. */
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin-400-800.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  --navy: #06264e;
+  --ink: #1d1d1f;
+  --muted: #545a65;
+  --paper: #f5f6f9;
+  --line: #e0e5ed;
+  --green: #177a42;
+  --green-dark: #125f33;
+  --card-radius: 20px;
+}
+
+body { font-family: "Source Sans 3", system-ui, sans-serif; }
+.topline { background: #edf2f8; color: var(--navy); }
+.status-dot { background: var(--green); }
+.header-inner { min-height: 72px; }
+.button, .language-toggle, .menu-toggle { border-radius: 10px; }
+.hero {
+  background: #edf2f8;
+  padding: clamp(32px, 5vw, 72px) 0;
+}
+.hero-layout { align-items: start; }
+.hero-copy { padding-top: clamp(0px, 1.4vw, 20px); }
+.hero h1, .hero h1 span { color: var(--navy); }
+.hero h1 span { font-weight: 650; }
+.price-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  box-shadow: 0 10px 24px rgb(6 38 78 / 8%);
+}
+.hero-photo { margin-top: clamp(20px, 4vw, 48px); }
+.hero-photo img {
+  width: 100%;
+  height: clamp(152px, 24vw, 300px);
+  object-fit: cover;
+  object-position: 50% 42%;
+  border-radius: var(--card-radius);
+}
+.facts { margin-top: clamp(20px, 4vw, 48px); color: var(--navy); background: white; }
+.facts span { color: var(--muted); }
+.facts-grid {
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  padding: clamp(14px, 2vw, 24px);
+}
+.facts-grid > div { border-color: var(--line); }
+.section { padding-block: clamp(44px, 6vw, 88px); }
+.band { background: #e8eef6; color: var(--navy); }
+.band .location-line, .steps span { color: var(--muted); }
+.steps li, .steps li:last-child { border-color: #bac9dc; }
+.band .button-whatsapp { background: white; border-color: var(--green); color: var(--green); }
+.band .button-primary { background: var(--green); border-color: var(--green); color: white; }
+.service-list { border: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.service-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--paper);
+}
+.service-number { display: none; }
+.service-row .textlink { text-align: left; margin-top: auto; }
+.cases article, .review-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  padding: clamp(16px, 2vw, 26px);
+}
+.site-footer { background: var(--paper); }
+@media (max-width: 860px) {
+  .hero-copy { padding-top: 0; }
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .header-inner { min-height: 64px; }
+}
+@media (max-width: 560px) {
+  .hero-photo { margin-top: 16px; }
+  .service-list { grid-template-columns: 1fr; gap: 12px; }
+  .service-row { padding: 17px; }
+}
