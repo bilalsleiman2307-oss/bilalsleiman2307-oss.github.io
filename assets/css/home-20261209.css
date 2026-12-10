@@ -181,9 +181,10 @@ body { font-family: "Source Sans 3", system-ui, sans-serif; }
 .hero-photo { margin-top: clamp(20px, 4vw, 48px); }
 .hero-photo img {
   width: 100%;
-  height: clamp(152px, 24vw, 300px);
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: 50% 42%;
+  object-position: center;
   border-radius: var(--card-radius);
 }
 .facts { margin-top: clamp(20px, 4vw, 48px); color: var(--navy); background: white; }
@@ -211,6 +212,7 @@ body { font-family: "Source Sans 3", system-ui, sans-serif; }
   border-radius: var(--card-radius);
   background: var(--paper);
 }
+.service-photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 42%; border-radius: 12px; }
 .service-number { display: none; }
 .service-row .textlink { text-align: left; margin-top: auto; }
 .cases article, .review-card {
