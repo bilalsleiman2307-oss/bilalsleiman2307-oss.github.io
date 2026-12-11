@@ -95,7 +95,7 @@ export const internationalPages = {
     faqTitle: "Frequently asked questions about locksmith service in Berlin",
     faqs: [
       ["Can I book a locksmith in Berlin in English?", "Yes. Message Trust in English on WhatsApp. If you prefer to speak English on the phone, ask us to confirm availability when you call."],
-      ["What should I send the locksmith on WhatsApp?", "Send your Berlin street, house number and postcode. Tell us if the door shut behind you or was locked with a key, and whether your key is inside, lost or broken."],
+      ["What should I send the locksmith on WhatsApp?", "Send your street, house number and postcode, plus the floor and entrance if needed. Tell us whether the door shut behind you or was locked with a key. You can copy this message: “Hi, I’m locked out at [street, number, postcode]. The door shut behind me and my key is inside. Can you tell me the total price including travel and when you can arrive?”"],
       ["How much does an emergency locksmith cost in Berlin?", "Opening a door that has shut without being locked starts at €59 from 7 am to 8 pm, €79 from 8 pm to midnight and €99 from midnight to 7 am, including VAT. We confirm the price and travel charge before setting off."],
       ["Does the €59 price include travel and VAT?", "VAT is included in the published price. We confirm the travel charge by phone before setting off. Ask for the total, including travel, before booking."],
       ["How much does it cost to open a locked door?", "The listed opening prices are €89 during the day, €109 in the evening and €129 overnight, including VAT. We assess the lock and agree your price and travel charge before setting off."],
