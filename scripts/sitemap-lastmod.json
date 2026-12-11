@@ -1,8 +1,8 @@
 {
   "": {
-    "date": "2026-12-10",
-    "fingerprint": "ff957e9992f8d9d9e33b261a9e01b956860a07db77483a5fd2bf9cfde9faa879",
-    "baseline": "898c753425987968d80922c9f61084f154523a6f"
+    "date": "2026-12-11",
+    "fingerprint": "43a8996c0289985ac0c083cad14bc8782b2a9f9c0d3159b7f3262a49fbbb089c",
+    "baseline": "c7ae55b6d008046e1b68ffd51b4030168a5a1f91"
   },
   "en/locksmith-berlin": {
     "date": "2026-12-03",
@@ -53,6 +53,11 @@
     "date": "2026-11-30",
     "fingerprint": "3079a219b05276606f9448a1c06040bb7aee3ba8bd1f246d262fe77e292e93fb",
     "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
+  },
+  "ratgeber/tuer-zugefallen-berlin": {
+    "date": "2026-12-11",
+    "fingerprint": "e73d366cf88bb5dfeaa163a403f9da67b13d30f52946997dbfe83854df5e5763",
+    "baseline": "c7ae55b6d008046e1b68ffd51b4030168a5a1f91"
   },
   "schlüssel-steckt-innen-tür-zu": {
     "date": "2026-11-20",
@@ -280,9 +285,9 @@
     "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
   },
   "schlüsseldienst-pankow": {
-    "date": "2026-12-02",
-    "fingerprint": "83d2814f99068fe81f69ff4e082791390ddb1be631caf9e36d963d0b64d9136d",
-    "baseline": "c7856ea0095817e7f8eead75cdab20554287ad1f"
+    "date": "2026-12-11",
+    "fingerprint": "da2cdef95a8d5dfa0fd6b1b5de9bc897da4b3b0442bb4c9ab44dfea2e656d120",
+    "baseline": "c7ae55b6d008046e1b68ffd51b4030168a5a1f91"
   },
   "schlüsseldienst-prenzlauerberg": {
     "date": "2026-12-02",

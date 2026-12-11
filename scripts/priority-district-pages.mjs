@@ -132,6 +132,7 @@ export const priorityDistrictPages = {
       "Ist eine Wohnungstür nur zugefallen und nicht abgeschlossen, öffnen wir sie ohne Beschädigung. Bei einer abgeschlossenen Tür, einer Zusatzsicherung oder einem technischen Defekt prüfen wir vor Ort die Bauteile und erläutern die geeignete Methode. Ein neuer Zylinder, ein Schloss oder weiteres Material gehört nicht automatisch zur Öffnung. Einbau und Preis werden separat angeboten und nur nach ausdrücklicher Zustimmung ausgeführt.",
       "Einsatz in Pankow: Ein schwergängiger Schließzylinder erschwerte das Öffnen der Tür. Nach der Prüfung ließ sich der Schlüssel wieder drehen. Weil das Problem schon mehrfach aufgetreten war, tauschten wir den alten Zylinder gegen einen passenden Profilzylinder aus."
     ],
+    introReferences: [["in Pankow ausgesperrt", "/ratgeber/tuer-zugefallen-berlin/"]],
     arrivalTitle: "Anfahrtszeit nach Pankow transparent einschätzen",
     arrival: "Je nach Ziel in Florakiez, Pankow Zentrum, Vinetastraße, Niederschönhausen oder Wollankstraße sind wir in 10–30 Minuten vor Ort. Maßgeblich sind die genaue Adresse, der aktuelle Verkehr und der Zugang zum Gebäude. Nennen Sie bei größeren Wohnanlagen den richtigen Eingang, die Etage und gegebenenfalls eine Hof- oder Seitenflügelbezeichnung. Dadurch kann die Anfahrt ohne unnötige Suche abgeschlossen werden.",
     servicesTitle: "Akute Türöffnung und geplante Sicherheitsarbeiten",
