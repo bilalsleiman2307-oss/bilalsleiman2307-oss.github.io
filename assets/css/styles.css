@@ -6008,7 +6008,7 @@ body :is(.breadcrumb, .page-hero.compact, .section-soft) {
 body .section-blue { background: var(--brand-soft) !important; }
 
 body main .page-hero.page-hero-image {
-  --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin.webp");
+  --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin.webp?v=2");
   margin: 0 !important;
   padding: clamp(54px, 6vw, 86px) 0 !important;
   background:
@@ -6085,7 +6085,7 @@ body .language-suggestion {
     box-shadow: none !important;
   }
   body main .page-hero.page-hero-image {
-    --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin-720.webp");
+    --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin-720.webp?v=2");
     padding: 38px 0 clamp(152px, 44vw, 300px) !important;
     background:
       linear-gradient(180deg, #06264e 0%, rgb(6 38 78 / 97%) 46%, rgb(6 38 78 / 45%) 69%, transparent 90%),
@@ -6103,4 +6103,10 @@ body .language-suggestion {
 @media (max-width: 360px) {
   body .site-header .brand { flex-basis: 118px !important; }
   body .site-header .brand img { width: 118px !important; }
+}
+
+/* Skip off-screen layout on the longer subpages, while keeping all content in the HTML. */
+main > section:not(.page-hero) {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 480px;
 }
