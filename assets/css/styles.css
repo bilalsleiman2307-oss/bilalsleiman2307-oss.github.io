@@ -5886,3 +5886,221 @@ main section.district-case-section .district-case-photo img {
 @media (max-width: 340px) {
   .home-page .home-hero .home-hero-actions { grid-template-columns: 1fr !important; }
 }
+
+/* Extend the live homepage design to the existing subpage layouts. */
+:root {
+  --brand-navy: #06264e;
+  --brand-ink: #1d1d1f;
+  --brand-muted: #545a65;
+  --brand-paper: #f5f6f9;
+  --brand-soft: #edf2f8;
+  --brand-line: #e0e5ed;
+  --brand-green: #177a42;
+  --brand-green-dark: #125f33;
+  --brand-radius: 20px;
+  --trust-line: var(--brand-line);
+  --trust-navy: var(--brand-navy);
+  --text-main: var(--brand-ink);
+  --text-muted: var(--brand-muted);
+}
+
+body {
+  background: #fff;
+  color: var(--brand-ink);
+  font: 17px/1.6 "Source Sans 3", system-ui, sans-serif;
+}
+
+body :is(h1, h2, h3, button, .button, .faq-item summary, .card-link) {
+  font-family: inherit !important;
+}
+
+main h1 {
+  font-size: clamp(36px, 5.1vw, 67px) !important;
+  line-height: 1.13 !important;
+  letter-spacing: -.025em !important;
+}
+
+body main :is(h2, .section-intro h2) {
+  color: var(--brand-navy) !important;
+  font-size: clamp(28px, 3vw, 40px) !important;
+  line-height: 1.13 !important;
+  letter-spacing: -.025em !important;
+}
+
+main :is(h3, .card h3) { color: var(--brand-navy); }
+main :is(a, summary) { text-underline-offset: 3px; }
+
+body .site-header {
+  position: relative;
+  z-index: 20;
+  overflow: visible !important;
+  background: #fff !important;
+  border-bottom-color: var(--brand-line) !important;
+}
+
+body .site-header .header-inner {
+  min-height: 72px !important;
+  gap: 20px !important;
+  max-width: 1200px;
+}
+
+body .site-header .brand { min-width: 0 !important; flex: 0 0 174px !important; }
+body .site-header .brand img { width: 174px !important; height: auto !important; }
+body .site-header .main-nav { margin-left: auto !important; gap: clamp(10px, 1.3vw, 22px); }
+body .site-header .main-nav a {
+  color: var(--brand-navy) !important;
+  font-size: 15px !important;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+body .site-header .header-actions .button-whatsapp { display: none; }
+body .site-header :is(.language-toggle, .menu-toggle) {
+  border-radius: 10px !important;
+  border: 1px solid var(--brand-line) !important;
+  color: var(--brand-navy) !important;
+  background: #fff !important;
+}
+
+body .button {
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font-weight: 700;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+}
+
+body .button.button-primary,
+body .district-page .home-call-button,
+body .site-header .button.button-primary {
+  background: var(--brand-green) !important;
+  border-color: var(--brand-green) !important;
+  color: #fff !important;
+}
+
+body .button.button-whatsapp,
+body .district-page .home-whatsapp-button {
+  background: #fff !important;
+  border-color: var(--brand-green) !important;
+  color: var(--brand-green) !important;
+}
+
+body .button.button-secondary {
+  background: #fff !important;
+  border-color: var(--brand-line) !important;
+  color: var(--brand-navy) !important;
+}
+
+body .button.button-primary:hover,
+body .district-page :is(.home-call-button, .home-whatsapp-button):hover,
+body .site-header .button.button-primary:hover,
+body .button.button-whatsapp:hover {
+  background: var(--brand-green-dark) !important;
+  border-color: var(--brand-green-dark) !important;
+  color: #fff !important;
+}
+
+body :is(.breadcrumb, .page-hero.compact, .section-soft) {
+  background: var(--brand-paper) !important;
+  color: var(--brand-navy);
+}
+
+body .section-blue { background: var(--brand-soft) !important; }
+
+body main .page-hero.page-hero-image {
+  --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin.webp");
+  margin: 0 !important;
+  padding: clamp(54px, 6vw, 86px) 0 !important;
+  background:
+    linear-gradient(90deg, rgb(6 38 78 / 96%) 0%, rgb(6 38 78 / 84%) 36%, rgb(6 38 78 / 30%) 68%, rgb(6 38 78 / 4%) 100%),
+    var(--hero-vehicle) center 68% / cover no-repeat,
+    var(--brand-navy) !important;
+  color: #fff !important;
+}
+
+body main .page-hero.page-hero-image .hero-copy { max-width: min(660px, 58%); }
+body main .page-hero.page-hero-image :is(h1, h1 span, .hero-phone, .review-link) {
+  color: #fff !important;
+  font-style: normal;
+}
+body main .page-hero.page-hero-image :is(.hero-points, .home-hero-checks, .international-hero-facts) {
+  color: #fff;
+}
+body main .page-hero.compact { padding: clamp(36px, 5vw, 66px) 0 !important; }
+body main .page-hero.compact h1 { color: var(--brand-navy) !important; }
+body main .page-hero.compact p { color: var(--brand-muted) !important; }
+
+body main :is(.card, .service-card-clean, .process-step, .review-card, .faq-item, .price-table-wrap, .mobile-price-list article) {
+  border: 1px solid var(--brand-line) !important;
+  border-radius: var(--brand-radius) !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+body main .service-card-clean { background: var(--brand-paper) !important; }
+body main .section-blue :is(h2, h3, p) { color: var(--brand-navy) !important; }
+
+body main .cta-panel {
+  background: var(--brand-navy) !important;
+  border-radius: var(--brand-radius);
+  box-shadow: none;
+}
+
+body main .cta-panel :is(h2, p) { color: #fff !important; }
+body .site-footer {
+  background: var(--brand-paper) !important;
+  border-top: 1px solid var(--brand-line);
+}
+body .site-footer :is(.footer-title, a, p, .footer-bottom) { color: var(--brand-navy) !important; }
+body .site-footer .footer-logo { width: 174px !important; height: auto !important; max-height: none !important; }
+body .mobile-callbar { background: #fff; border-top: 1px solid var(--brand-line); box-shadow: none; }
+body .language-suggestion {
+  top: auto;
+  bottom: 15px;
+  inset-inline: 15px;
+  width: auto;
+  max-width: 480px;
+  border-color: var(--brand-line);
+  font-family: inherit;
+}
+
+@media (max-width: 1100px) {
+  body .site-header .header-actions { display: none; }
+}
+
+@media (max-width: 860px) {
+  body .site-header .header-inner { min-height: 64px !important; gap: 10px !important; }
+  body .site-header .brand { flex-basis: 150px !important; margin-right: auto !important; }
+  body .site-header .brand img { width: 150px !important; }
+  body .site-header .menu-toggle {
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 44px !important;
+    margin-left: 0 !important;
+    font-size: 24px !important;
+  }
+  body .site-header .main-nav.is-open {
+    top: 100% !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+  body main .page-hero.page-hero-image {
+    --hero-vehicle: url("/assets/images/trust-servicefahrzeug-berlin-720.webp");
+    padding: 38px 0 clamp(152px, 44vw, 300px) !important;
+    background:
+      linear-gradient(180deg, #06264e 0%, rgb(6 38 78 / 97%) 46%, rgb(6 38 78 / 45%) 69%, transparent 90%),
+      var(--hero-vehicle) 61% bottom / 100% auto no-repeat,
+      var(--brand-navy) !important;
+  }
+  body main .page-hero.page-hero-image .hero-copy { max-width: 660px; }
+  body main h1 { font-size: clamp(32px, 8.7vw, 49px) !important; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 768px) {
+  body .language-suggestion { bottom: calc(75px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 360px) {
+  body .site-header .brand { flex-basis: 118px !important; }
+  body .site-header .brand img { width: 118px !important; }
+}
