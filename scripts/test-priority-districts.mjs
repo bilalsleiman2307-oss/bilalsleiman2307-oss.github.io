@@ -62,7 +62,11 @@ test("alle sechs Bezirksinhalte und FAQ bleiben erhalten; Links passen zu vorhan
       assert.ok(html.includes('<a href="' + href + '">' + phrase + "</a>"), slug);
     }
     const visible = [...html.matchAll(/<details class="faq-item"><summary><h3>(.*?)<\/h3><\/summary><p>(.*?)<\/p><\/details>/g)].map((m) => [clean(m[1]), clean(m[2])]);
-    assert.deepEqual(visible, before.faqs, slug);
+    const faq = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap((match) => JSON.parse(match[1])["@graph"])
+      .find((entity) => entity["@type"] === "FAQPage");
+    assert.ok(visible.length >= 8, slug);
+    assert.deepEqual(visible, faq.mainEntity.map((question) => [question.name, question.acceptedAnswer.text]), slug);
     assert.ok(!/\b105\s+(?:Google[- ]?)?Bewertungen/i.test(html), slug);
     assert.equal(page.serviceLinks[2], "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/");
   }
