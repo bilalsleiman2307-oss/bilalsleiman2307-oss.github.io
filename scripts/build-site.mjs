@@ -794,10 +794,36 @@ function serviceIndexContent() {
   return `<section class="page-hero compact"><div class="container"><span class="eyebrow">Leistungsübersicht</span><h1>Schlüsseldienst-Leistungen in Berlin</h1><p>Trust hilft bei Türöffnungen und Schlossproblemen in ganz Berlin. Suchen Sie einen <a href="/schlüsseldienst-in-der-nähe/">Schlüsseldienst in Ihrer Nähe</a>, finden Sie dort Ihren Ortsteil. Bei einer Aussperrung erreichen Sie uns rund um die Uhr per Telefon und WhatsApp.</p></div></section><section><div class="container"><div class="section-intro clean-intro"><h2>Türöffnung, Schlosswechsel und Einbruchschutz</h2><p>Jede Leistung beginnt mit einer klaren Einschätzung. Berechtigung, Preis, mögliche Zuschläge und Material werden vor der Ausführung besprochen.</p></div><div class="grid-3 service-cards-clean">${services.map(([href, heading, text]) => `<a class="card service-card-clean" href="${href}"><h2>${esc(heading)}</h2><p>${esc(text)}</p><span class="card-button">Mehr erfahren</span></a>`).join("")}</div></div></section>${prices()}${contactCta}`;
 }
 
+const localGuides = {
+  "ratgeber/tuer-zugefallen-berlin": {
+    districts: ["Pankow", "Prenzlauer Berg"],
+    heading: "Tür zugefallen, Schlüssel noch in der Wohnung?",
+    text: "In der Schwedter Straße haben wir einer englischsprachigen Kundin die zugefallene Wohnungstür geöffnet. Wenn Sie uns schreiben, reicht für die erste Einschätzung schon die Angabe, ob Sie beim Gehen den Schlüssel gedreht haben."
+  },
+  "ratgeber/schluessel-verloren-berlin": {
+    districts: ["Mitte", "Gesundbrunnen"],
+    heading: "Fehlt nur der Schlüssel oder auch der Ausweis?",
+    text: "Wenn Sie beides zusammen verloren haben, könnte ein Finder den Schlüssel Ihrer Adresse zuordnen. Sagen Sie uns das beim Anruf. Wir besprechen die Türöffnung und einen möglichen Zylinderwechsel getrennt."
+  },
+  "ratgeber/schluesseldienst-kosten-berlin": {
+    districts: ["Wedding", "Reinickendorf"],
+    heading: "Was kostet die Fahrt zu meiner Tür?",
+    text: "Nennen Sie Straße, Hausnummer und Postleitzahl. Fragen Sie vor der Zusage nach der Gesamtsumme für die Öffnung einschließlich Anfahrt und möglicher Zuschläge zur gewünschten Uhrzeit."
+  }
+};
+
+function localHelp(slug) {
+  const guide = localGuides[slug];
+  if (!guide) return "";
+  const links = guide.districts.map(name =>
+    `<a href="/schlüsseldienst-${name.toLowerCase().replaceAll(" ", "")}/">Schlüsseldienst ${esc(name)}</a>`);
+  return `<section class="district-links"><div class="container"><div class="section-intro clean-intro"><h2>${esc(guide.heading)}</h2><p>${esc(guide.text)}</p></div><div class="area-links district-service-links">${links.join("")}<a href="/schlüsseldienst-in-der-nähe/">Andere Berliner Stadtteile</a></div></div></section>`;
+}
+
 function guideArticleContent(slug, faqs) {
   const article = guideArticles[slug];
   if (!article) return guideIndexContent();
-  return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
+  return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${localHelp(slug)}${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
 }
 
 const commercialHero = (h1, intro, priceHref = "/#preise") => `<section class="page-hero page-hero-image"><div class="container"><div class="hero-copy"><h1>${esc(h1)}</h1><p>${esc(intro)}</p>${googleReviewBadge}<div class="hero-actions"><a class="button button-primary" href="tel:${phone}">Jetzt anrufen</a><a class="button button-whatsapp" href="https://wa.me/493040563878">WhatsApp</a><a class="button button-secondary" href="${priceHref}">Preise ansehen</a></div><ul class="hero-points"><li>Festpreis am Telefon</li><li>24/7 Türöffnung</li><li>Einbruchschutz</li></ul></div></div></section>`;
@@ -812,6 +838,15 @@ function linkedDistrictText(text, reference) {
   return esc(text.slice(0, index)) + `<a href="${href}">${esc(phrase)}</a>` + esc(text.slice(index + phrase.length));
 }
 
+const districtAdvice = {
+  "schlüsseldienst-mitte": 'Kein Schlüssel nach dem Heimweg? Hier erfahren Sie, <a href="/ratgeber/schluessel-verloren-berlin/">wann nach einem Verlust ein Zylinderwechsel sinnvoll ist</a>.',
+  "schlüsseldienst-gesundbrunnen": 'Sie kommen mit einem Ersatzschlüssel hinein? Lesen Sie, <a href="/ratgeber/schluessel-verloren-berlin/">was Sie nach dem Schlüsselverlust noch klären sollten</a>.',
+  "schlüsseldienst-pankow": 'Der Schlüssel liegt noch drinnen? Unser Ratgeber erklärt, <a href="/ratgeber/tuer-zugefallen-berlin/">was Sie bei einer zugefallenen Tür zuerst prüfen können</a>.',
+  "schlüsseldienst-prenzlauerberg": 'Die Tür ist ins Schloss gefallen? Lesen Sie, <a href="/ratgeber/tuer-zugefallen-berlin/">welche Angaben wir für die Türöffnung brauchen</a>.',
+  "schlüsseldienst-wedding": 'Sie möchten Angebote vergleichen? Prüfen Sie, <a href="/ratgeber/schluesseldienst-kosten-berlin/">welche Kosten im genannten Preis enthalten sind</a>.',
+  "schlüsseldienst-reinickendorf": 'Sie brauchen nachts Hilfe? Hier erfahren Sie, <a href="/ratgeber/schluesseldienst-kosten-berlin/">wie Sie Anfahrt und Zuschläge vorab klären</a>.'
+};
+
 function priorityDistrictContent(slug, page, faqs) {
   const hero = districtHero(page.h1, page.hero);
   const intro = `<section class="district-intro"><div class="container split district-intro-grid"><div><span class="eyebrow">Trust Schlüsseldienst Berlin</span><h2>${esc(page.introTitle)}</h2>${page.intro.map((text, index) => `<p>${linkedDistrictText(text, page.introReferences?.[index])}</p>`).join("")}</div><figure class="district-photo"><img src="${page.image}?v=${version}" width="1200" height="750" alt="${esc(page.imageAlt)}" loading="lazy" decoding="async"><figcaption>${esc(page.imageCaption)}</figcaption></figure></div></section>`;
@@ -819,9 +854,9 @@ function priorityDistrictContent(slug, page, faqs) {
   const arrival = `<section class="district-arrival"><div class="container split"><div><span class="eyebrow">Lokale Anfahrt</span><h2>${esc(page.arrivalTitle)}</h2><p>${esc(page.arrival)}</p></div><div class="card district-contact-card"><h3>Für die Anfahrt bereithalten</h3><ul class="mini-list"><li>Vollständige Adresse und Bezirk</li><li>Tür nur zugefallen oder abgeschlossen?</li><li>Steckt ein Schlüssel auf der Innenseite?</li><li>Etage, Aufgang oder Hinterhof</li></ul><a class="button button-primary" href="tel:${phone}">03040563878 anrufen</a></div></div></section>`;
   const services = `<section class="district-services"><div class="container"><div class="section-intro clean-intro"><span class="eyebrow">Leistungen</span><h2>${esc(page.servicesTitle)}</h2><p>${esc(page.servicesIntro)}</p></div><div class="grid-3 service-cards-clean">${page.services.map(([heading, text], index) => `<article class="card service-card-clean"><h3>${esc(heading)}</h3><p>${linkedDistrictText(text, page.serviceReferences?.[index])}</p><a class="card-button" href="${page.serviceLinks?.[index] || (index === 0 ? "/leistung/öffnung-bei-zugefallenen-türen/" : index === 1 ? "/leistung/schlüsselnotdienst/" : "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/")}">${esc(page.serviceLinkLabels?.[index] || "Mehr erfahren")}</a></article>`).join("")}</div></div></section>`;
   const process = `<section class="section-blue district-process"><div class="container"><div class="section-intro"><span class="eyebrow">Nachvollziehbarer Auftrag</span><h2>So läuft der Einsatz in ${esc(page.name)} ab</h2></div><div class="process-grid"><div class="process-step"><span>1</span><h3>Situation schildern</h3><p>Adresse, Türzustand, Schloss und einen innen steckenden Schlüssel telefonisch nennen.</p></div><div class="process-step"><span>2</span><h3>Preis vereinbaren</h3><p>Grundpreis, Zeitfenster, Anfahrt und erkennbare Besonderheiten vor der Anfahrt klären.</p></div><div class="process-step"><span>3</span><h3>Berechtigung nachweisen</h3><p>Ausweis zeigen oder bei einem Ausweis in der Wohnung die Identität durch Nachbarn bestätigen lassen.</p></div><div class="process-step"><span>4</span><h3>Auftrag ausführen</h3><p>Tür nach Vereinbarung öffnen; Material oder Zusatzarbeiten nur nach erneuter Zustimmung ausführen.</p></div></div></div></section>`;
-  const areas = `<section class="district-areas"><div class="container split"><div><span class="eyebrow">Einsatzgebiet</span><h2>${esc(page.areasTitle)}</h2><p>${esc(page.areas)}</p></div><div class="card seo-link-card"><h3>Angrenzende Bezirksseiten</h3><div class="area-links compact-links">${page.neighbors.map(([href, label]) => `<a href="${href}">Schlüsseldienst ${esc(label)}</a>`).join("")}</div></div></div></section>`;
+  const areas = `<section class="district-areas"><div class="container split"><div><span class="eyebrow">Einsatzgebiet</span><h2>${esc(page.areasTitle)}</h2><p>${esc(page.areas)}</p></div><div class="card seo-link-card"><h3>Hilfe in der Umgebung</h3><div class="area-links compact-links">${page.neighbors.map(([href, label]) => `<a href="${href}">Schlüsseldienst ${esc(label)}</a>`).join("")}</div></div></div></section>`;
   const experience = page.experience ? `<section class="section-soft district-experience"><div class="container"><div class="section-intro clean-intro"><span class="eyebrow">Echte Google-Rückmeldung</span><h2>Kundenerfahrung aus Wedding</h2></div><blockquote class="district-review"><div aria-label="5 von 5 Sternen">★★★★★</div><p>„${esc(page.experience[1])}“</p><cite>${esc(page.experience[0])}</cite></blockquote></div></section>` : "";
-  const links = `<section class="district-links"><div class="container"><div class="section-intro clean-intro"><h2>Wichtige Informationen vor Ihrem Auftrag</h2><p>Vertiefende Angaben zu Leistungen, Preisen und Sicherheit finden Sie auf den zentralen Fachseiten von Trust Schlüsseldienst Berlin.</p></div><div class="area-links district-service-links"><a href="/">Startseite</a><a href="/türöffnung-berlin-24h-notdienst/">Türöffnung Berlin</a><a href="/leistung/schlüsselnotdienst/">Schlüsselnotdienst</a><a href="/schlüsseldienst-berlin-preise/">Preise</a><a href="/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/">Schloss wechseln</a><a href="/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/">Einbruchschutz</a><a href="/schlüsseldienst-in-der-nähe/">Alle Einsatzgebiete</a><a href="#kontakt">Kontakt</a></div></div></section>`;
+  const links = `<section class="district-links"><div class="container"><div class="section-intro clean-intro"><h2>Wichtige Informationen vor Ihrem Auftrag</h2><p>${districtAdvice[slug] || ""}</p></div><div class="area-links district-service-links"><a href="/">Startseite</a><a href="/türöffnung-berlin-24h-notdienst/">Türöffnung Berlin</a><a href="/leistung/schlüsselnotdienst/">Schlüsselnotdienst</a><a href="/schlüsseldienst-berlin-preise/">Preise</a><a href="/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/">Schloss wechseln</a><a href="/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/">Einbruchschutz</a><a href="/schlüsseldienst-in-der-nähe/">Alle Einsatzgebiete</a><a href="#kontakt">Kontakt</a></div></div></section>`;
   const blocks = { intro, price, arrival, services, process, areas };
   const orders = {
     "schlüsseldienst-gesundbrunnen": ["intro", "price", "arrival", "services", "process", "areas"],

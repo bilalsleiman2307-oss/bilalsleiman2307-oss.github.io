@@ -5,9 +5,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "en/locksmith-berlin": {
-    "date": "2026-12-12",
-    "fingerprint": "5a1a8eb41cba13c28c1e58d80237adefb815688e5c78ed7a98080adb79390a33",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "d343c6eeef63e385fcc2c13877fe299a8e451f428f5fa3ad0522a30d9ca976bd",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "es/cerrajero-berlin": {
     "date": "2026-12-12",
@@ -60,19 +60,19 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "ratgeber/schluessel-verloren-berlin": {
-    "date": "2026-12-12",
-    "fingerprint": "c44f73c153664f05001768f2e0eb7eddcc14a47dd27830231f53dcaec56b94bc",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "b3e5fce2f7aa907ab42b1f2e239c81fee27ffc16742a7aafe1c96106cb207290",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "ratgeber/schluesseldienst-kosten-berlin": {
-    "date": "2026-12-12",
-    "fingerprint": "34671ec416bf20abb103f46e377bd75f0c874de9df05fa4cc478ec3a4ba72fcd",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "64f6870138327f8c2fc206117d254e97104645198dadfa1efe5597101062df49",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "ratgeber/tuer-zugefallen-berlin": {
-    "date": "2026-12-12",
-    "fingerprint": "4352529667273b705ece24f142377b61ad8f714ddfe25487d94e3b4de8c4b4d9",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "f8aced94c20813e7690753c9265932e17ca9294223b0d494ec543898bbfc34a9",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüssel-steckt-innen-tür-zu": {
     "date": "2026-12-12",
@@ -160,9 +160,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-gesundbrunnen": {
-    "date": "2026-12-12",
-    "fingerprint": "ca8f4d2897d844c83f3be7d89310aca56a8b188f73d66ce8d5a2d59738678506",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "1ac14e346c1545d2cbb3afd73763a2f484abda41c1dff582b54bceed2d2dc43e",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-grunewald": {
     "date": "2026-12-12",
@@ -275,9 +275,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-mitte": {
-    "date": "2026-12-12",
-    "fingerprint": "62dd42369b5669c97ce1795034404130d9d6a42a72a9b5ba41cad12c0444b6cc",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "b73c0d78c2194c94933d3511f23b8b79740b95b89cd8c411d259c2280cabf6e7",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-moabit": {
     "date": "2026-12-12",
@@ -300,14 +300,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-pankow": {
-    "date": "2026-12-12",
-    "fingerprint": "30ac4ec5a84a07abd50a3fcb172c22ef3c0b415be64b8de0998451be08e07f6e",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "be8e5825f3b16ee06043f9e1ea0edb5ad706d2f0f32fdcb8e9b5d22aea56ca9c",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-prenzlauerberg": {
-    "date": "2026-12-12",
-    "fingerprint": "45200b8dab59ca53347e41961a46543e6f0b63fc4a426b9e6944b147e732ac25",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "ae5b3cdc0127921c6303c1e9b4c3493e8ab6d58c3b774d407083e628692d0bcd",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-rahnsdorf": {
     "date": "2026-12-12",
@@ -315,9 +315,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-reinickendorf": {
-    "date": "2026-12-12",
-    "fingerprint": "e34c670fbd5be682923d32a0c00cb31ab5586e4b1720a7ece1ad804d72b41619",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "ae81429aadf13e29a4b434e48612098d39764003a29d7289e96835d14758de33",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-rosenthal": {
     "date": "2026-12-12",
@@ -390,9 +390,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-wedding": {
-    "date": "2026-12-12",
-    "fingerprint": "c77b4d759d392062fc36bb643d20aef5e671240715d15e593b8d99606bb393e2",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-15",
+    "fingerprint": "cbce3cf456ea9d46bf6b7f464197a27b97eaf1ef66353d01187a7a713f98f5c8",
+    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-weißensee": {
     "date": "2026-12-12",

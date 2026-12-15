@@ -12,7 +12,7 @@ export const internationalPages = {
     whatsapp: {
       buttonText: "WhatsApp in English",
       label: "WhatsApp in English – start your locksmith request",
-      message: "Hello, I need a locksmith in Berlin. I found the English page.\nStreet and postcode: \nDoor shut or locked: \nKey problem: ",
+      message: "Hello, I need a locksmith in Berlin. I found the English page.\nCould you confirm your arrival time and the total price including travel and any surcharges?\nStreet, house number and postcode: \nEntrance or floor: \nDoor (pulled shut, locked with a key or unsure): \nKey (inside, lost or broken): ",
       title: "What to include in your WhatsApp message",
       details: ["Your Berlin street, house number and postcode. Add the entrance or floor if needed.", "Whether the door shut behind you or is locked, and whether the key is inside, missing or broken.", "Say which language you prefer. Ask for the total for the described job, including the travel charge, before booking."]
     },
@@ -72,7 +72,7 @@ export const internationalPages = {
     servicesIntro: "Door opening and replacement work are separate services. A new component is not added automatically when all you need is access to the property.",
     services: [
       ["Lock changing service", "A defective lock is replaced only after its condition, the required part and the price have been explained."],
-      ["Profile cylinder replacement", "A cylinder may be sensible after key loss or a defect, but material and fitting require your prior approval."],
+      ["Profile cylinder replacement", "Lost your keys but still have a spare? Tell us if you lost anything showing your address along with them. We can quote for a new cylinder and fitting separately. You may only need the cylinder changed to stop the old key working."],
       ["Broken-key removal", "The remaining key can often be removed after checking whether the cylinder has also been damaged."],
       ["Security after key loss", "If a missing key can be connected to your address, we discuss practical security options before fitting anything."]
     ],
@@ -86,7 +86,7 @@ export const internationalPages = {
     visitorsParagraphs: [
       "For a hotel, holiday rental or student residence, contact reception, the host or the accommodation manager first if you can. Ask about a spare key or their lockout procedure. If a locksmith is needed, have the person responsible for the accommodation available to confirm that you may enter.",
       "If your ID is inside your flat, tell us before the opening. We explain what proof is suitable for your situation. Access can be verified immediately after opening where appropriate.",
-      "On Schwedter Straße, we helped a customer in English after her flat door shut."
+      "On Schwedter Straße in Pankow, we helped a customer in English and opened her flat door after it shut behind her. If that happens to you, just say “The door shut behind me. I didn’t turn the key.” In German, that’s “Die Tür ist zugefallen.”"
     ],
     reviewsTitle: "Customer experiences published on Google",
     reviewsIntro: "The following comments are already published in the Google profile of Trust Schlüsseldienst Berlin. They are shown in their original language.",
