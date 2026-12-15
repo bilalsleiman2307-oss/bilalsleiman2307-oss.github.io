@@ -68,7 +68,7 @@ export const priorityDistrictPages = {
     areasTitle: "Unterwegs rund um Müllerstraße, Seestraße und Leopoldplatz",
     areas: "Wir bedienen im Wedding unter anderem die Müllerstraße, den Leopoldplatz, den Sprengelkiez, die Seestraße und das Afrikanische Viertel. Die Anfahrt erfolgt vom ausgewiesenen Unternehmenssitz in der Ramlerstr. 2a. Dabei berücksichtigen wir dichten Innenstadtverkehr, Innenhöfe und Zufahrten; die Zeitangabe wird deshalb immer zur gemeldeten Adresse eingeordnet.",
     experience: ["Simon Mayer", "Ich hatte mich Samstag Abend in Berlin Wedding ausgesperrt. Der Schlüsseldienst war schnell da, die Tür war offen und der Preis fair."],
-    neighbors: [["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-mitte/", "Berlin-Mitte"], ["/schlüsseldienst-reinickendorf/", "Reinickendorf"]],
+    neighbors: [["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-mitte/", "Berlin-Mitte"], ["/schlüsseldienst-reinickendorf/", "Reinickendorf"], ["/schlüsseldienst-moabit/", "Moabit"]],
     faqs: [
       ["Was kostet der Schlüsseldienst in Wedding bei einer zugefallenen Tür?", "Von 07–20 Uhr beginnt die Öffnung einer nur zugefallenen Tür bei 59 €. Weitere Zeitfenster stehen in der Preistabelle. Anfahrt und mögliche Zusatzarbeiten werden telefonisch genannt."],
       ["Kommt der Schlüsselnotdienst auch nachts nach Wedding?", "Ja, wir sind 24 Stunden täglich erreichbar. Die Preise unterscheiden sich nach Zeitfenster und Türzustand; die konkrete Vereinbarung erfolgt vor der Anfahrt."],
@@ -107,7 +107,7 @@ export const priorityDistrictPages = {
     ],
     areasTitle: "Vom Kollwitzkiez bis zum Bötzowviertel",
     areas: "Zum Einsatzgebiet gehören der Kollwitzkiez, der Helmholtzkiez, das Bötzowviertel, die Schönhauser Allee und das Winsviertel. Die Anfahrt erfolgt vom ausgewiesenen Sitz in der Ramlerstr. 2a. Diese transparente Angabe ist Teil eines seriösen Ablaufs: Sie wissen, welches Unternehmen den Auftrag übernimmt und unter welchen Kontaktdaten es erreichbar ist.",
-    neighbors: [["/schlüsseldienst-pankow/", "Pankow"], ["/schlüsseldienst-mitte/", "Berlin-Mitte"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"]],
+    neighbors: [["/schlüsseldienst-pankow/", "Pankow"], ["/schlüsseldienst-mitte/", "Berlin-Mitte"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-fennpfuhl/", "Fennpfuhl"]],
     faqs: [
       ["Was kostet eine Türöffnung in Prenzlauer Berg?", "Die Öffnung einer nur zugefallenen Tür beginnt von 07–20 Uhr bei 59 €. Für andere Zeitfenster und abgeschlossene Türen gelten die ausgewiesenen Tabellenpreise. Anfahrt und Zusatzarbeiten werden telefonisch genannt."],
       ["Öffnen Sie auch Altbautüren ohne Beschädigung?", "Ist eine Altbautür nur zugefallen und nicht verriegelt, öffnen wir sie ohne Beschädigung. Bei alten Schlössern, Verriegelungen oder Defekten prüfen wir die Konstruktion und erklären das Vorgehen."],
@@ -147,7 +147,7 @@ export const priorityDistrictPages = {
     ],
     areasTitle: "Einsatzorte im Florakiez, Zentrum und Niederschönhausen",
     areas: "Trust Schlüsseldienst Berlin fährt unter anderem in den Florakiez, nach Pankow Zentrum, zur Vinetastraße, nach Niederschönhausen und an die Wollankstraße. Der Betriebssitz ist transparent mit Ramlerstr. 2a in 13355 Berlin angegeben. Für Kundinnen und Kunden bedeutet das eine nachvollziehbare Unternehmenszuordnung und eine Anfahrtsprognose, die an die reale Strecke gebunden ist.",
-    neighbors: [["/schlüsseldienst-prenzlauerberg/", "Prenzlauer Berg"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-reinickendorf/", "Reinickendorf"]],
+    neighbors: [["/schlüsseldienst-prenzlauerberg/", "Prenzlauer Berg"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-reinickendorf/", "Reinickendorf"], ["/schlüsseldienst-niederschoenhausen/", "Niederschönhausen"], ["/schlüsseldienst-karow/", "Karow"], ["/schlüsseldienst-buch/", "Buch"]],
     faqs: [
       ["Wie hoch ist der Einstiegspreis für eine Türöffnung in Pankow?", "Eine nur zugefallene Tür kostet von 07–20 Uhr ab 59 €. Die vollständige Tabelle nennt weitere Zeitfenster. Anfahrt, Besonderheiten und Zusatzarbeiten werden vor Beginn besprochen."],
       ["Sind Sie auch in Niederschönhausen und an der Wollankstraße im Einsatz?", "Ja. Diese Bereiche gehören zum Einsatzgebiet. Abhängig von genauer Adresse und Verkehr beträgt die Anfahrtszeit 10–30 Minuten."],
@@ -186,7 +186,7 @@ export const priorityDistrictPages = {
     ],
     areasTitle: "Vom Alexanderplatz bis ins Regierungsviertel",
     areas: "Das Einsatzgebiet umfasst unter anderem Alexanderplatz, Rosenthaler Platz, Hackescher Markt, Regierungsviertel und Nikolaiviertel. Der ausgewiesene Unternehmenssitz ist Ramlerstr. 2a, 13355 Berlin. Die Anfahrt wird anhand der gemeldeten Adresse geplant; gerade in zentralen Bereichen ist diese transparente Angabe aussagekräftiger als eine pauschale Zeit ohne Bezug zur Verkehrslage.",
-    neighbors: [["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-wedding/", "Wedding"], ["/schlüsseldienst-prenzlauerberg/", "Prenzlauer Berg"]],
+    neighbors: [["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-wedding/", "Wedding"], ["/schlüsseldienst-prenzlauerberg/", "Prenzlauer Berg"], ["/schlüsseldienst-tiergarten/", "Tiergarten"], ["/schlüsseldienst-moabit/", "Moabit"]],
     faqs: [
       ["Was kostet eine Türöffnung in Berlin-Mitte?", "Eine nur zugefallene Tür beginnt von 07–20 Uhr bei 59 €. Weitere Zeitfenster und eine abgeschlossene Tür sind in der Tabelle aufgeführt. Anfahrt und Zusatzarbeiten werden telefonisch genannt."],
       ["Wie schnell kommen Sie zum Alexanderplatz oder Hackeschen Markt?", "Abhängig von genauer Anschrift, Verkehr und Zufahrtsmöglichkeit sind wir in 10–30 Minuten vor Ort. Fußgängerbereiche oder Baustellen können den Zugang beeinflussen."],
@@ -224,7 +224,7 @@ export const priorityDistrictPages = {
     ],
     areasTitle: "Lokaler Einsatz in fünf Reinickendorfer Bereichen",
     areas: "Wir fahren nach Alt-Reinickendorf, zur Residenzstraße und zum Kurt-Schumacher-Platz sowie nach Tegel und Wittenau. Als Unternehmensanschrift gilt Ramlerstr. 2a, 13355 Berlin. Die Ausweisung des tatsächlichen Sitzes, der einheitlichen Telefonnummer und der vollständigen E-Mail-Adresse schafft eine überprüfbare Grundlage für die Beauftragung.",
-    neighbors: [["/schlüsseldienst-wedding/", "Wedding"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-pankow/", "Pankow"]],
+    neighbors: [["/schlüsseldienst-wedding/", "Wedding"], ["/schlüsseldienst-gesundbrunnen/", "Gesundbrunnen"], ["/schlüsseldienst-pankow/", "Pankow"], ["/schlüsseldienst-wittenau/", "Wittenau"], ["/schlüsseldienst-frohnau/", "Frohnau"], ["/schlüsseldienst-hermsdorf/", "Hermsdorf"]],
     faqs: [
       ["Was kostet eine Türöffnung in Reinickendorf?", "Eine nur zugefallene Tür kostet im Zeitraum 07–20 Uhr ab 59 €. Die Tabelle enthält weitere Zeitfenster und Türzustände. Anfahrt und mögliche Zusatzleistungen nennen wir vor Beginn."],
       ["Wie schnell erreichen Sie Tegel oder Wittenau?", "Je nach genauer Adresse und Verkehr benötigen wir 10–30 Minuten. Da Reinickendorf räumlich groß ist, wird die Zeit für den konkreten Einsatzort eingeschätzt."],
