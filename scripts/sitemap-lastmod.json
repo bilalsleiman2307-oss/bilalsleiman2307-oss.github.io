@@ -30,9 +30,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "leistung/schlüsselnotdienst": {
-    "date": "2026-12-12",
-    "fingerprint": "9d9a557b0e17812ec326be0fa9ad0333e091046c9db86363d263122baf04d9d7",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-16",
+    "fingerprint": "6eac25e0c836447a7b6fa12ec925810676f8a56ba38b834afe9f85254427d965",
+    "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
   "leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi": {
     "date": "2026-12-12",
@@ -115,9 +115,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-charlottenburg": {
-    "date": "2026-12-12",
-    "fingerprint": "15e18081a5f0c447180ffb855e9f6622702011207f243a5de8e728a5e5b16bab",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-16",
+    "fingerprint": "52c058daab6c731ea8a7c3602fa9911a1ea919c80e36a0a21333a3659fb3c152",
+    "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
   "schlüsseldienst-dahlem": {
     "date": "2026-12-12",
@@ -135,9 +135,9 @@
     "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
   },
   "schlüsseldienst-friedenau": {
-    "date": "2026-12-12",
-    "fingerprint": "b366a3f7dbb13abe7d58e99a483e78d46cbc8293a2242294df40cc951c902208",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-16",
+    "fingerprint": "24b340fb7e78b1ca1c2f17a246f5674f56705bbec9ee4233b0148b56ddc1da44",
+    "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
   "schlüsseldienst-friedrichsfelde": {
     "date": "2026-12-12",
@@ -145,9 +145,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-friedrichshagen": {
-    "date": "2026-12-12",
-    "fingerprint": "24d09f9bd5b70982a43c88307b9cfa31b6d204165c6d89fdd06a8e3c040d7752",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-16",
+    "fingerprint": "e5d7f4601044888ecc205d72562b39adb134695628b065eb0c5c788afb26358e",
+    "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
   "schlüsseldienst-friedrichshain": {
     "date": "2026-12-15",
@@ -430,8 +430,8 @@
     "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
   },
   "türöffnung-berlin-24h-notdienst": {
-    "date": "2026-12-12",
-    "fingerprint": "ae61930d8e1bce243154dd5b10d1d981fd35c91fba596678e55a977993b6dcc0",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-16",
+    "fingerprint": "a3356dd35c349bf6dab2ad822d9131825d5f0304d93fc8b962a5abc5d30ea238",
+    "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   }
 }

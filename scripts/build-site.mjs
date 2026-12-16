@@ -119,7 +119,7 @@ const districtDescriptions = {
   "schlüsseldienst-biesdorf": "Schlüsseldienst Berlin Biesdorf: Türöffnung ab 59 €, 24/7 erreichbar. Für Haus-, Wohnungs- und Nebentüren klären wir Anfahrt und Festpreis vorher.",
   "schlüsseldienst-buckow": "Schlüsseldienst Berlin Buckow: Türöffnung ab 59 €, 24/7 erreichbar. Ob Wohnanlage oder Reihenhaus, Türzustand und Kosten besprechen wir vorab.",
   "schlüsseldienst-buch": "Schlüsseldienst Berlin Buch: Türöffnung ab 59 €, 24/7 erreichbar. Für Wohnhäuser und Türen nahe dem Klinikum klären wir Anfahrt und Preis vorab.",
-  "schlüsseldienst-charlottenburg": "Schlüsseldienst Berlin Charlottenburg: Türöffnung ab 59 €, 24/7 erreichbar. Türzustand, Anfahrt und Preis klären wir verbindlich vor Beginn.",
+  "schlüsseldienst-charlottenburg": "In Charlottenburg ausgesperrt? Zugefallene Tür ab 59 € öffnen lassen. Wir klären Anfahrt, mögliche Zuschläge und Gesamtpreis vorab. Rund um die Uhr erreichbar.",
   "schlüsseldienst-dahlem": "Schlüsseldienst Berlin Dahlem: Türöffnung ab 59 €, 24/7 erreichbar. Bei Wohnhaus, Villa oder Institut klären wir Berechtigung, Zufahrt und Preis vorher.",
   "schlüsseldienst-franzoesisch-buchholz": "Schlüsseldienst Berlin Französisch Buchholz: Türöffnung ab 59 €, 24/7 erreichbar. Vor der Anfahrt besprechen wir Schloss, Anfahrtsweg und Kosten.",
   "schlüsseldienst-friedrichshain": "Schlüsseldienst Berlin Friedrichshain: Türöffnung ab 59 €, 24/7 erreichbar. Bei zugefallener oder verriegelter Tür klären wir den Preis vorab.",
@@ -174,7 +174,7 @@ const districtDescriptions = {
   ,"schlüsseldienst-baumschulenweg": "Schlüsseldienst Berlin Baumschulenweg: Türöffnung ab 59 €, 24/7 erreichbar. Eingang, Aufgang und Preis klären wir passend zur Adresse vorab."
   ,"schlüsseldienst-fennpfuhl": "Schlüsseldienst Berlin Fennpfuhl: Türöffnung ab 59 €, 24/7 erreichbar. In großen Wohnanlagen stimmen wir Aufgang, Etage und Kosten vorher ab."
   ,"schlüsseldienst-friedrichsfelde": "Schlüsseldienst Berlin Friedrichsfelde: Türöffnung ab 59 €, 24/7 erreichbar. Türzustand, Gebäudeteil und Festpreis besprechen wir vor der Anfahrt."
-  ,"schlüsseldienst-friedrichshagen": "Schlüsseldienst Berlin Friedrichshagen: Türöffnung ab 59 €, 24/7 erreichbar. Für Wohnungen und Häuser klären wir Anfahrtsweg und Kosten vorab."
+  ,"schlüsseldienst-friedrichshagen": "Tür zugefallen in Friedrichshagen? Türöffnung ab 59 €. Rufen Sie uns rund um die Uhr an oder fragen Sie per WhatsApp nach dem Gesamtpreis inklusive Anfahrt."
   ,"schlüsseldienst-johannisthal": "Schlüsseldienst Berlin Johannisthal: Türöffnung ab 59 €, 24/7 erreichbar. Bei Wohnung, Haus oder Gewerbe werden Zugang und Preis vorher geklärt."
   ,"schlüsseldienst-karlshorst": "Schlüsseldienst Berlin Karlshorst: Türöffnung ab 59 €, 24/7 erreichbar. Für Altbau, Neubau oder Haus stimmen wir Türzustand und Kosten vorab ab."
   ,"schlüsseldienst-niederschoenhausen": "Schlüsseldienst Berlin Niederschönhausen: Türöffnung ab 59 €, 24/7 erreichbar. Für Wohnhaus und Altbau klären wir Anfahrt und Preis telefonisch."
@@ -275,6 +275,9 @@ const routeUrl = (slug) => `${site}/${slug ? `${slug}/` : ""}`;
 const canonicalSlugFor = (slug) => canonicalRoutes.get(slug) ?? slug;
 const leaf = (slug) => slug.split("/").at(-1);
 const titleFor = (slug) => {
+  if (["schlüsseldienst-charlottenburg", "schlüsseldienst-friedrichshagen"].includes(slug)) {
+    return `Schlüsseldienst ${districtNames[slug.slice(16)]} | Türöffnung ab 59 €`;
+  }
   if (districtRoutes.includes(slug)) {
     const district = districtNames[slug.slice(16)];
     return `Schlüsseldienst ${district} | ${district.length > 12 ? "Ab 59 €" : "Türöffnung ab 59 €"}`;
@@ -590,7 +593,7 @@ function serviceAreaHubContent(faqs) {
 }
 
 function priorityDistrictLinks() {
-  const districtLinks = [...priorityDistrictSlugs, "schlüsseldienst-friedenau", "schlüsseldienst-friedrichshagen", "schlüsseldienst-kladow", "schlüsseldienst-rosenthal", "schlüsseldienst-franzoesisch-buchholz"];
+  const districtLinks = [...priorityDistrictSlugs, "schlüsseldienst-charlottenburg", "schlüsseldienst-friedenau", "schlüsseldienst-friedrichshagen", "schlüsseldienst-kladow", "schlüsseldienst-rosenthal", "schlüsseldienst-franzoesisch-buchholz"];
   return `<section class="section-soft local-priority-links"><div class="container"><div class="section-intro clean-intro"><span class="eyebrow">Lokale Einsatzinformationen</span><h2>Weitere Informationen zur Anfahrt in Berlin</h2><p>Wählen Sie Ihren Ortsteil für Hinweise zu Anfahrt, Türöffnung und Preisabsprache.</p></div><div class="area-links priority-area-links">${districtLinks.map((slug) => `<a href="/${slug}/">Schlüsseldienst ${esc(districtNames[slug.slice(16)])}</a>`).join("")}</div><p><a href="/schlüsseldienst-in-der-nähe/">Alle Berliner Einsatzgebiete</a></p></div></section>`;
 }
 
@@ -612,6 +615,11 @@ function internalLinkList(slug) {
 }
 
 const pageDetails = {
+  "schlüsseldienst-charlottenburg": [
+    "Ausgesperrt in Charlottenburg – welche Tür ist zu?",
+    "Sie stehen vor dem Haus und der Wohnungsschlüssel liegt drinnen? Prüfen Sie zuerst, ob Ihnen jemand im Haus die Haustür öffnen kann. Dann können wir am Telefon gleich die Öffnung der Wohnungstür besprechen. Falls auch der Hauseingang verschlossen bleibt, klären wir vor der Anfahrt, wie Sie ins Haus kommen und welche Kosten dafür anfallen.",
+    "Rund um den Savignyplatz und die Kantstraße gibt es oft mehrere Eingänge unter derselben Hausnummer. Sagen Sie uns zum Beispiel „Seitenflügel links, zweiter Hof“ und nennen Sie den Namen an der Klingel. Bei einer Ferienwohnung hilft es, wenn der Gastgeber erreichbar ist und Ihren Aufenthalt bestätigen kann."
+  ],
   "schlüsseldienst-baumschulenweg": ["Türöffnung zwischen Spree und Baumschulenstraße", "Rund um Baumschulenstraße, Kiefholzstraße und die Wohngebiete am Plänterwald liegen Altbauten, neuere Wohnhäuser und unterschiedliche Hofzugänge dicht beieinander.", "Nennen Sie Hausnummer, Aufgang und Etage sowie den Zustand der Tür. So können Anfahrt, Öffnung und Preis vor dem Auftrag konkret eingeordnet werden."],
   "schlüsseldienst-fennpfuhl": ["Schlüsselhilfe in den Wohnanlagen am Fennpfuhl", "Die großen Wohnhäuser rund um Anton-Saefkow-Platz, Landsberger Allee und den Fennpfuhl besitzen häufig mehrere Aufgänge und ähnlich angelegte Eingänge.", "Für eine direkte Anfahrt benötigen wir Aufgang, Etage und Klingelname. Ist die Tür abgeschlossen oder steckt innen ein Schlüssel, sollte das bereits am Telefon genannt werden."],
   "schlüsseldienst-friedrichsfelde": ["Tür- und Schlossservice in Friedrichsfelde", "Zwischen Tierpark, Alt-Friedrichsfelde und den Wohnanlagen an der Sewanstraße wechseln sich Häuser, Wohnblöcke und Gewerberäume mit verschiedenen Schließsystemen ab.", "Teilen Sie mit, welcher Gebäudeteil und welche Tür betroffen sind. Ein Schloss- oder Zylinderwechsel wird getrennt von der Türöffnung geprüft und nur nach Absprache ausgeführt."],
@@ -624,7 +632,7 @@ const pageDetails = {
   "schlüsseldienst-rosenthal": ["Hilfe bei verschlossenen Türen rund um den Rosenthaler Anger", "Rund um die Hauptstraße und den Rosenthaler Anger nennen Sie uns am besten gleich die betroffene Tür. Bei einem Haus mit Vor- oder Nebeneingang ist für die Anfahrt wichtig, welcher Zugang erreichbar ist und an welcher Tür das Schloss klemmt.", "Wenn der Schlüssel noch da ist, beschreiben Sie, ob er sich drehen lässt. So können wir die Öffnung von einem möglichen Schloss- oder Zylinderwechsel unterscheiden und den Auftrag vorab mit Ihnen besprechen."],
   "schlüsseldienst-rummelsburg": ["Türöffnung im Weitlingkiez und an der Rummelsburger Bucht", "Altbauten im Weitlingkiez, moderne Häuser am Wasser und größere Wohnanlagen rund um die Hauptstraße bringen verschiedene Eingangs- und Türsituationen mit sich.", "Geben Sie Gebäudeteil, Aufgang, Etage und Türzustand an. Damit lassen sich Anfahrt, benötigte Leistung und Festpreis vor Beginn nachvollziehbar abstimmen."],
   "schlüsseldienst-wilhelmsruh": ["Schlüsselhilfe zwischen Wilhelmsruh und Nordend", "Wohnhäuser an der Hauptstraße, kleinere Siedlungen und Gewerbeflächen nahe dem Bahnhof Wilhelmsruh unterscheiden sich bei Zufahrt, Eingang und Schließtechnik.", "Sagen Sie uns, ob Haus-, Wohnungs- oder Gewerbetür betroffen ist und ob ein Schlüssel innen steckt. Preis und Anfahrtsweg werden vor dem Auftrag geklärt."],
-  "schlüsseldienst-friedenau": ["Türöffnung in Friedenauer Altbauten", "Wir haben bereits Aufträge in Friedenau ausgeführt. Rund um Breslauer Platz, Bundesallee und Rheinstraße helfen Angaben zu Vorderhaus, Seitenflügel oder Hinterhaus, damit wir den richtigen Eingang finden.", "Nennen Sie Aufgang, Etage und Klingelnamen. Sagen Sie auch, ob Sie durch die Haustür kommen oder schon davor stehen. Dann können wir die benötigte Türöffnung und den Gesamtpreis einschließlich Anfahrt am Telefon klären."],
+  "schlüsseldienst-friedenau": ["Türöffnung in Friedenauer Altbauten", "Sie haben sich in Friedenau ausgesperrt und jemand ist schon mit dem Ersatzschlüssel unterwegs? Wenn innen noch ein Schlüssel steckt, lässt sich die Tür je nach Zylinder trotzdem von außen aufschließen. Probieren Sie es ohne Kraft. Wenn der Schlüssel klemmt, hören Sie auf, bevor er abbricht.", "Für die Anfahrt rund um den Breslauer Platz, die Bundesallee und die Rheinstraße brauchen wir Hausnummer und Aufgang. Sagen Sie uns bitte auch, ob der Ersatzschlüssel ins Schloss passt und sich drehen lässt. So können wir die Türöffnung und den Gesamtpreis einschließlich Anfahrt vorab mit Ihnen klären."],
   "schlüsseldienst-dahlem": ["Schlüsselhilfe für Wohnhäuser und Einrichtungen in Dahlem", "Dahlem verbindet Villenstraßen mit Universitäts-, Museums- und Institutsgebäuden. Bei nicht privaten Objekten muss eine berechtigte Kontaktperson den Auftrag nachvollziehbar bestätigen.", "Bei Grundstücken ist wichtig, welche Tür tatsächlich betroffen ist. Gartentor, Haustür und Wohnungstür besitzen häufig getrennte Schließungen und erfordern unterschiedliche Arbeiten."],
   "schlüsseldienst-grunewald": ["Tür- und Schlossservice für Grunewalder Wohnlagen", "Zwischen Hagenplatz, Koenigsallee und den Wohnstraßen am Forst stehen viele freistehende Häuser mit Grundstückstoren, Nebeneingängen und zusätzlicher Sicherungstechnik.", "Beschreiben Sie die betroffene Tür und vorhandene Beschläge möglichst genau. Material, Schlosswechsel oder Arbeiten an einer weiteren Schließung sind separate Leistungen."],
   "schlüsseldienst-schmargendorf": ["Schlüsseldienst rund um den Ortskern Schmargendorf", "Altbauwohnungen am Hohenzollerndamm, kleinere Wohnstraßen und Häuser nahe dem Messelpark bringen verschiedene Tür- und Zylinderarten mit sich.", "Ob die Tür zugefallen, abgeschlossen oder durch ein klemmendes Schloss blockiert ist, wird am Telefon getrennt erfasst. Daraus ergeben sich Vorgehen und Preisabsprache."],
