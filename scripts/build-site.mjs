@@ -184,6 +184,7 @@ const districtDescriptions = {
 };
 
 const labels = {
+  "schluesseldienst-preis-vor-ort": "Schlüsseldienst: Preis vor Ort",
   "leistung":"Leistungen", "ratgeber":"Ratgeber", "impressum":"Impressum", "sitemap":"Sitemap", "startseite":"Startseite",
   "schlüsseldienst-berlin-preise":"Schlüsseldienst Berlin Preise", "schlüsseldienst-in-der-nähe":"Schlüsseldienst in der Nähe",
   "schlüssel-steckt-innen-tür-zu":"Schlüssel steckt innen – Tür zu", "tür-zugefallen-was-tun":"Tür zugefallen – was tun?",
@@ -200,6 +201,7 @@ const labels = {
 };
 
 const titleOverrides = {
+  "ratgeber/schluesseldienst-preis-vor-ort": "Schlüsseldienst verlangt mehr als vereinbart – was tun?",
   "": "Schlüsseldienst Berlin 24/7 | Türöffnung ab 59 €",
   "sitemap": "Sitemap | Trust Schlüsseldienst Berlin",
   "startseite": "Schlüsseldienst Berlin | 24/7 Notdienst & Türöffnung",
@@ -229,6 +231,7 @@ const titleOverrides = {
 };
 
 const descriptionOverrides = {
+  "ratgeber/schluesseldienst-preis-vor-ort": "Was tun, wenn der Schlüsseldienst vor Ort mehr verlangt als am Telefon vereinbart? Festpreis, Zusatzarbeiten und Rechnung richtig prüfen.",
   "": `Schlüsseldienst Berlin: Türöffnung ab 59 €, 24/7 erreichbar und in 10–30 Minuten vor Ort. Festpreis vor der Anfahrt am Telefon klären. Jetzt anrufen.`,
   "sitemap": `Sitemap von Trust Schlüsseldienst Berlin mit allen Leistungen, Bezirksseiten, Ratgebern und den englischen, spanischen und portugiesischen Seiten.`,
   "schlüsseldienst-in-der-nähe": `Schlüsseldienst in der Nähe für Berlin, 24/7 erreichbar. Türöffnung ab 59 €. Finden Sie schnelle Hilfe mit klarer Preisabsprache in Ihrem Bezirk.`,
@@ -499,6 +502,7 @@ function faq(slug) {
 }
 
 function baseFaq(slug) {
+  if (slug === "ratgeber/schluesseldienst-preis-vor-ort") return [];
   if (slug === "ratgeber" || slug === "leistung" || slug === "impressum" || canonicalRoutes.has(slug)) return [];
   if (priorityDistrictPages[slug]) return priorityDistrictPages[slug].faqs;
   if (districtEnhancements[slug]?.faqs) return districtEnhancements[slug].faqs;
@@ -737,6 +741,36 @@ function headingHtml(keyword) {
 }
 
 const guideArticles = {
+  "ratgeber/schluesseldienst-preis-vor-ort": {
+  "h1": "Schlüsseldienst verlangt mehr als vereinbart – was tun?",
+  "intro": "Ein am Telefon verbindlich vereinbarter Festpreis für die beschriebene Leistung ist grundsätzlich bindend. Anders kann es bei einem unverbindlichen Kostenvoranschlag oder einem tatsächlich geänderten Auftrag aussehen. Klären Sie Unterschiede vor Beginn der Arbeit.",
+  "sections": [
+    [
+      "Festpreis oder Kostenschätzung?",
+      "Ein Preis ab einem bestimmten Betrag ist noch kein verbindlicher Gesamtpreis. Fragen Sie ausdrücklich, ob Anfahrt, Mehrwertsteuer und Zuschläge enthalten sind. Notieren Sie die vereinbarte Leistung und den Betrag."
+    ],
+    [
+      "Wenn die Tür anders beschaffen ist als beschrieben",
+      "Eine abgeschlossene Tür kann mehr Aufwand erfordern als eine nur zugefallene Tür. Lassen Sie sich den Unterschied erklären und einen neuen Gesamtpreis nennen, bevor Sie einem geänderten Auftrag zustimmen."
+    ],
+    [
+      "Zusatzarbeiten nicht ungefragt akzeptieren",
+      "Ein neuer Schließzylinder ist nicht automatisch Teil einer Türöffnung. Fragen Sie, warum er erforderlich ist, welche Kosten für Material und Montage entstehen und ob die Öffnung ohne Austausch möglich ist."
+    ],
+    [
+      "Wenn die Rechnung höher ausfällt",
+      "Bitten Sie um eine nachvollziehbare Aufschlüsselung und vergleichen Sie diese mit der Vereinbarung. Dokumentieren Sie Abweichungen und wenden Sie sich bei Streit an die Verbraucherzentrale oder eine Rechtsberatung. Unterschreiben Sie keine unklaren Zusatzaufträge."
+    ],
+    [
+      "So vereinbaren wir den Preis bei Trust",
+      "Nennen Sie uns Adresse, Uhrzeit und Türzustand. Wir besprechen Anfahrt und konkreten Festpreis vor der Beauftragung. Zusatzarbeiten und Material werden vor der Ausführung gesondert abgestimmt."
+    ]
+  ],
+  "link": [
+    "/ratgeber/schluesseldienst-kosten-berlin/",
+    "Kostenratgeber ansehen"
+  ]
+},
   "ratgeber/schluesseldienst-kosten-berlin": {
     h1: "Schlüsseldienst-Kosten in Berlin verstehen",
     intro: "Die Kosten hängen vor allem von Türzustand, Uhrzeit, Anfahrt, Öffnungsmethode und vereinbartem Material ab. Dieser Ratgeber hilft Ihnen, ein telefonisches Angebot richtig einzuordnen.",
