@@ -116,22 +116,22 @@ window.addEventListener("load", () => {
 
   const suggestions = {
     en: {
-      text: "This page is also available in English.",
-      linkText: "View English version",
+      text: "Our locksmith service in Berlin is also available in English.",
+      linkText: "See locksmith service in English",
       stayText: "Stay in German",
       href: "/en/locksmith-berlin/",
       label: "English language suggestion"
     },
     es: {
-      text: "Esta página también está disponible en español.",
-      linkText: "Ver la versión en español",
+      text: "Nuestro servicio de cerrajería en Berlín también está disponible en español.",
+      linkText: "Ver servicio de cerrajería en español",
       stayText: "Continuar en alemán",
       href: "/es/cerrajero-berlin/",
       label: "Sugerencia de idioma español"
     },
     pt: {
-      text: "Esta página também está disponível em português.",
-      linkText: "Ver versão em português",
+      text: "Nosso serviço de chaveiro em Berlim também está disponível em português.",
+      linkText: "Ver serviço de chaveiro em português",
       stayText: "Continuar em alemão",
       href: "/pt/chaveiro-berlim/",
       label: "Sugestão de idioma português"

@@ -181,7 +181,7 @@ const districtDescriptions = {
   ,"schlüsseldienst-johannisthal": "Schlüsseldienst Berlin Johannisthal: Türöffnung ab 59 €, 24/7 erreichbar. Bei Wohnung, Haus oder Gewerbe werden Zugang und Preis vorher geklärt."
   ,"schlüsseldienst-karlshorst": "Schlüsseldienst Berlin Karlshorst: Türöffnung ab 59 €, 24/7 erreichbar. Für Altbau, Neubau oder Haus stimmen wir Türzustand und Kosten vorab ab."
   ,"schlüsseldienst-niederschoenhausen": "Schlüsseldienst Berlin Niederschönhausen: Türöffnung ab 59 €, 24/7 erreichbar. Für Wohnhaus und Altbau klären wir Anfahrt und Preis telefonisch."
-  ,"schlüsseldienst-rosenthal": "Schlüsseldienst Berlin Rosenthal: Türöffnung ab 59 €, 24/7 erreichbar. Bei Haus-, Wohnungs- oder Nebentür vereinbaren wir Strecke und Kosten vorab."
+  ,"schlüsseldienst-rosenthal": "Ausgesperrt in Berlin-Rosenthal? Zugefallene Tür ab 59 €. 24/7 erreichbar. Anfahrt und Gesamtpreis für die Türöffnung am Telefon vereinbaren."
   ,"schlüsseldienst-rummelsburg": "Schlüsseldienst Berlin Rummelsburg: Türöffnung ab 59 €, 24/7 erreichbar. Aufgang, Etage, Türzustand und Festpreis werden vor der Anfahrt geklärt."
   ,"schlüsseldienst-wilhelmsruh": "Schlüsseldienst Berlin Wilhelmsruh: Türöffnung ab 59 €, 24/7 erreichbar. Für Haus und Wohnung besprechen wir Adresse, Anfahrt und Kosten vorher."
 };
@@ -284,6 +284,7 @@ const routeUrl = (slug) => `${site}/${slug ? `${slug}/` : ""}`;
 const canonicalSlugFor = (slug) => canonicalRoutes.get(slug) ?? slug;
 const leaf = (slug) => slug.split("/").at(-1);
 const titleFor = (slug) => {
+  if (slug === "schlüsseldienst-rosenthal") return "Schlüsseldienst Rosenthal Berlin | 24h ab 59 €";
   if (["schlüsseldienst-charlottenburg", "schlüsseldienst-friedrichshagen"].includes(slug)) {
     return `Schlüsseldienst ${districtNames[slug.slice(16)]} | Türöffnung ab 59 €`;
   }
@@ -887,7 +888,7 @@ function guideArticleContent(slug, faqs) {
   const article = guideArticles[slug];
   if (!article) return guideIndexContent();
   if (article.published) {
-    return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber · <time datetime="${article.published}">${new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(article.published))}</time></span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container international-copy">${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${esc(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}<h2>Weitere Informationen</h2><p><a href="/schlüsseldienst-berlin-preise/">Preise für Türöffnungen</a> · <a href="/ratgeber/tuer-zugefallen-berlin/">Was tun, wenn die Tür zugefallen ist?</a> · <a href="/schlüssel-steckt-innen-tür-zu/">Schlüssel steckt innen</a></p><p>Weiterführende Verbraucherinformation: <a href="${esc(article.source[0])}" rel="noopener noreferrer">${esc(article.source[1])}</a>.</p><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${contactCta}</article>`;
+    return `<article><section class="page-hero compact"><div class="container"><h1>${esc(article.h1)}</h1><p class="article-meta">Veröffentlicht am <time datetime="${article.published}">${new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(article.published))}</time></p><p>${esc(article.intro)}</p></div></section><section><div class="container international-copy">${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${esc(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}<h2>Weitere Informationen</h2><p><a href="/schlüsseldienst-berlin-preise/">Preise für Türöffnungen</a> · <a href="/ratgeber/tuer-zugefallen-berlin/">Was tun, wenn die Tür zugefallen ist?</a> · <a href="/schlüssel-steckt-innen-tür-zu/">Schlüssel steckt innen</a></p><p>Weiterführende Verbraucherinformation: <a href="${esc(article.source[0])}" rel="noopener noreferrer">${esc(article.source[1])}</a>.</p><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${contactCta}</article>`;
   }
   return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${localHelp(slug)}${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
 }

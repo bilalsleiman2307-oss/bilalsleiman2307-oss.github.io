@@ -61,8 +61,8 @@
   },
   "ratgeber/dauer-tueroeffnung": {
     "date": "2026-12-18",
-    "fingerprint": "2aa56ca893753c1e619225802938356094a628755b4ef0d98f3e4e94352bcd2c",
-    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
+    "fingerprint": "50f7b9c5c175baaec1f4aa8778b191bfdd5e766d15f6dcdebb32662546696774",
+    "baseline": "7ee2ba82a783b43c3dc7f8c57d3dd2013d86083f"
   },
   "ratgeber/schluessel-verloren-berlin": {
     "date": "2026-12-15",
@@ -330,9 +330,9 @@
     "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
   },
   "schlüsseldienst-rosenthal": {
-    "date": "2026-12-15",
-    "fingerprint": "4dfdb3ec2eec3475294842c2d5e5d272461bcdbab1320e69b36f6ccc12ba613c",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-18",
+    "fingerprint": "34fab171d77c8964438e6e7537d17a7c29d52949936f3a345576ccf81f94b602",
+    "baseline": "7ee2ba82a783b43c3dc7f8c57d3dd2013d86083f"
   },
   "schlüsseldienst-rudow": {
     "date": "2026-12-15",
