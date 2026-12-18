@@ -38,6 +38,9 @@ function walk(dir) {
   }
 }
 walk(root);
+// Explicitly register scheduled guide routes even on a fresh checkout.
+const durationGuideSlug = "ratgeber/dauer-tueroeffnung";
+if (!allIndexes.includes(durationGuideSlug)) allIndexes.splice(allIndexes.indexOf("ratgeber") + 1, 0, durationGuideSlug);
 for (const slug of internationalSlugs) if (!allIndexes.includes(slug)) allIndexes.push(slug);
 const newDistrictSlugs = [
   "schlüsseldienst-tiergarten", "schlüsseldienst-tegel", "schlüsseldienst-wittenau", "schlüsseldienst-hellersdorf", "schlüsseldienst-hohenschoenhausen",
@@ -184,6 +187,7 @@ const districtDescriptions = {
 };
 
 const labels = {
+  "dauer-tueroeffnung": "Wie lange dauert eine Türöffnung?",
   "schluesseldienst-preis-vor-ort": "Schlüsseldienst: Preis vor Ort",
   "leistung":"Leistungen", "ratgeber":"Ratgeber", "impressum":"Impressum", "sitemap":"Sitemap", "startseite":"Startseite",
   "schlüsseldienst-berlin-preise":"Schlüsseldienst Berlin Preise", "schlüsseldienst-in-der-nähe":"Schlüsseldienst in der Nähe",
@@ -201,6 +205,7 @@ const labels = {
 };
 
 const titleOverrides = {
+  "ratgeber/dauer-tueroeffnung": "Wie lange dauert eine Türöffnung? Anfahrt & Öffnungszeit",
   "ratgeber/schluesseldienst-preis-vor-ort": "Schlüsseldienst verlangt mehr als vereinbart – was tun?",
   "": "Schlüsseldienst Berlin 24/7 | Türöffnung ab 59 €",
   "sitemap": "Sitemap | Trust Schlüsseldienst Berlin",
@@ -231,6 +236,7 @@ const titleOverrides = {
 };
 
 const descriptionOverrides = {
+  "ratgeber/dauer-tueroeffnung": "Wie lange dauert eine Türöffnung in Berlin? Anfahrt, Zugangsprüfung und Öffnungszeit unterscheiden. Tipps für eine realistische Zeitplanung.",
   "ratgeber/schluesseldienst-preis-vor-ort": "Was tun, wenn der Schlüsseldienst vor Ort mehr verlangt als am Telefon vereinbart? Festpreis, Zusatzarbeiten und Rechnung richtig prüfen.",
   "": `Schlüsseldienst Berlin: Türöffnung ab 59 €, 24/7 erreichbar und in 10–30 Minuten vor Ort. Festpreis vor der Anfahrt am Telefon klären. Jetzt anrufen.`,
   "sitemap": `Sitemap von Trust Schlüsseldienst Berlin mit allen Leistungen, Bezirksseiten, Ratgebern und den englischen, spanischen und portugiesischen Seiten.`,
@@ -445,9 +451,10 @@ function schema(slug, keyword, faqs) {
     }))
   });
   if (pageType === "guide") graph.push({
-    "@type": "Article",
+    "@type": guideArticles[slug]?.published ? "BlogPosting" : "Article",
     "@id": `${url}#article`,
-    headline: titleFor(slug),
+    headline: guideArticles[slug]?.published ? guideArticles[slug].h1 : titleFor(slug),
+    ...(guideArticles[slug]?.published ? { datePublished: guideArticles[slug].published, dateModified: guideArticles[slug].published } : {}),
     description: descriptionFor(slug),
     inLanguage: "de-DE",
     mainEntityOfPage: { "@id": `${url}#webpage` },
@@ -502,7 +509,7 @@ function faq(slug) {
 }
 
 function baseFaq(slug) {
-  if (slug === "ratgeber/schluesseldienst-preis-vor-ort") return [];
+  if (slug === "ratgeber/schluesseldienst-preis-vor-ort" || slug === durationGuideSlug) return [];
   if (slug === "ratgeber" || slug === "leistung" || slug === "impressum" || canonicalRoutes.has(slug)) return [];
   if (priorityDistrictPages[slug]) return priorityDistrictPages[slug].faqs;
   if (districtEnhancements[slug]?.faqs) return districtEnhancements[slug].faqs;
@@ -624,7 +631,7 @@ const pageDetails = {
     "Sie stehen vor dem Haus und der Wohnungsschlüssel liegt drinnen? Prüfen Sie zuerst, ob Ihnen jemand im Haus die Haustür öffnen kann. Dann können wir am Telefon gleich die Öffnung der Wohnungstür besprechen. Falls auch der Hauseingang verschlossen bleibt, klären wir vor der Anfahrt, wie Sie ins Haus kommen und welche Kosten dafür anfallen.",
     "Rund um den Savignyplatz und die Kantstraße gibt es oft mehrere Eingänge unter derselben Hausnummer. Sagen Sie uns zum Beispiel „Seitenflügel links, zweiter Hof“ und nennen Sie den Namen an der Klingel. Bei einer Ferienwohnung hilft es, wenn der Gastgeber erreichbar ist und Ihren Aufenthalt bestätigen kann."
   ],
-  "schlüsseldienst-baumschulenweg": ["Türöffnung zwischen Spree und Baumschulenstraße", "Rund um Baumschulenstraße, Kiefholzstraße und die Wohngebiete am Plänterwald liegen Altbauten, neuere Wohnhäuser und unterschiedliche Hofzugänge dicht beieinander.", "Nennen Sie Hausnummer, Aufgang und Etage sowie den Zustand der Tür. So können Anfahrt, Öffnung und Preis vor dem Auftrag konkret eingeordnet werden."],
+  "schlüsseldienst-baumschulenweg": ["Ausgesperrt in Baumschulenweg: Zugang zum richtigen Hauseingang", "Wenn Sie beispielsweise nahe dem S-Bahnhof Baumschulenweg oder in der Kiefholzstraße vor einem Mehrfamilienhaus warten, nennen Sie Hausnummer, Aufgang und Klingelnamen. Stehen Sie bereits vor der Wohnungstür oder kommen Sie auch nicht durch den Hauseingang? Geben Sie das vor der Anfahrt an, damit wir den richtigen Öffnungsauftrag besprechen können.", "Warten Sie an einem gut erreichbaren, sicheren Treffpunkt und bleiben Sie telefonisch erreichbar. Die voraussichtliche Anfahrt und den Festpreis für die beschriebene Türsituation vereinbaren wir vor der Fahrt. Ist der Ausweis drinnen, besprechen wir den Berechtigungsnachweis vorab."],
   "schlüsseldienst-fennpfuhl": ["Schlüsselhilfe in den Wohnanlagen am Fennpfuhl", "Die großen Wohnhäuser rund um Anton-Saefkow-Platz, Landsberger Allee und den Fennpfuhl besitzen häufig mehrere Aufgänge und ähnlich angelegte Eingänge.", "Für eine direkte Anfahrt benötigen wir Aufgang, Etage und Klingelname. Ist die Tür abgeschlossen oder steckt innen ein Schlüssel, sollte das bereits am Telefon genannt werden."],
   "schlüsseldienst-friedrichsfelde": ["Tür- und Schlossservice in Friedrichsfelde", "Zwischen Tierpark, Alt-Friedrichsfelde und den Wohnanlagen an der Sewanstraße wechseln sich Häuser, Wohnblöcke und Gewerberäume mit verschiedenen Schließsystemen ab.", "Teilen Sie mit, welcher Gebäudeteil und welche Tür betroffen sind. Ein Schloss- oder Zylinderwechsel wird getrennt von der Türöffnung geprüft und nur nach Absprache ausgeführt."],
   "schlüsseldienst-friedrichshagen": ["Ausgesperrt zwischen Bölschestraße und Müggelsee", "Sagen Sie uns, ob Sie vor der Haustür oder vor der Wohnungstür stehen. In einem Hinterhaus an der Bölschestraße helfen Aufgang und Klingelname. Bei einer Unterkunft am Müggelsee nennen Sie den erreichbaren Eingang und halten Sie, falls nötig, den Gastgeber für die Zugangsbestätigung erreichbar.", "Für die Preisabsprache ist wichtig, ob die Tür nur ins Schloss gefallen oder mit dem Schlüssel verriegelt ist. Anfahrt und Gesamtpreis für die beschriebene Öffnung vereinbaren wir vor dem Einsatz."],
@@ -725,7 +732,7 @@ function intentBlock(slug, keyword, district) {
     "Wir klären am Telefon, ob die Tür zugefallen oder abgeschlossen ist, ob ein Schlüssel innen steckt und welche Leistung tatsächlich benötigt wird.",
     "Vor Arbeitsbeginn werden Berechtigung, Vorgehen, Anfahrt und mögliche Zuschläge nachvollziehbar besprochen."
   ]);
-  return `<section class="seo-focus"><div class="container split"><div><h2>${esc(detail[0])}</h2><p>${esc(detail[1])}</p><p>${esc(detail[2])}</p>${slug === "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln" ? '<p>Für einen Austausch bei geöffneter Tür ist kein zusätzlicher Öffnungsauftrag nötig. Hinweise zur Vorbereitung des Zugangs und zur Anfahrt finden Sie für <a href="/schlüsseldienst-wedding/">Wohnungen in Wedding</a> und <a href="/schlüsseldienst-prenzlauerberg/">Altbautüren in Prenzlauer Berg</a>. Ob Schloss oder Zylinder betroffen ist und welche Teile passen, prüfen wir vor dem Einbau.</p>' : ""}</div><div class="card seo-link-card"><h3>Passende Leistungen und Informationen</h3><div class="area-links compact-links">${internalLinkList(slug)}</div></div></div></section>`;
+  return `<section class="seo-focus"><div class="container split"><div><h2>${esc(detail[0])}</h2><p>${esc(detail[1])}</p><p>${esc(detail[2])}</p>${slug === "schlüsseldienst-baumschulenweg" ? '<p>Was nach dem Eintreffen passiert, erklärt unser <a href="/ratgeber/dauer-tueroeffnung/">Ratgeber zur Dauer einer Türöffnung</a>. Die vereinbarte Anfahrtszeit ist nicht automatisch die Zeit bis zur offenen Tür.</p>' : ""}${slug === "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln" ? '<p>Für einen Austausch bei geöffneter Tür ist kein zusätzlicher Öffnungsauftrag nötig. Hinweise zur Vorbereitung des Zugangs und zur Anfahrt finden Sie für <a href="/schlüsseldienst-wedding/">Wohnungen in Wedding</a> und <a href="/schlüsseldienst-prenzlauerberg/">Altbautüren in Prenzlauer Berg</a>. Ob Schloss oder Zylinder betroffen ist und welche Teile passen, prüfen wir vor dem Einbau.</p>' : ""}</div><div class="card seo-link-card"><h3>Passende Leistungen und Informationen</h3><div class="area-links compact-links">${internalLinkList(slug)}</div></div></div></section>`;
 }
 
 function standardDistrictContent(slug, keyword, district, intro, faqs) {
@@ -741,6 +748,20 @@ function headingHtml(keyword) {
 }
 
 const guideArticles = {
+  "ratgeber/dauer-tueroeffnung": {
+    h1: "Wie lange dauert eine Türöffnung in Berlin?",
+    intro: "Wenn der Schlüsseldienst in 15 Minuten da ist, bedeutet das nicht, dass die Tür in 15 Minuten offen ist. Zur Anfahrt kommen die Prüfung der Zugangsberechtigung und die eigentliche Öffnungszeit hinzu. Eine nur zugefallene Tür ist oft schnell geöffnet; bei einer verriegelten oder defekten Tür kann es länger dauern.",
+    published: "2026-12-18",
+    sections: [
+      ["1. Anfahrt: Wann ist der Monteur bei mir?", "Trust ist in Berlin rund um die Uhr erreichbar. Die übliche Anfahrt liegt bei 10–30 Minuten, abhängig von der Adresse, der Verkehrslage und der aktuellen Auftragslage. Die voraussichtliche Ankunftszeit klären wir beim Anruf. In einem Hinterhaus oder einer größeren Wohnanlage hilft es, den genauen Aufgang mitzuteilen.", "Fragen Sie konkret: Wann sind Sie voraussichtlich an meiner Adresse? Sind Sie schon unterwegs? So können Sie die Wartezeit besser einschätzen, ohne eine nicht haltbare Zeitgarantie vorauszusetzen."],
+      ["2. Vor Ort: Warum beginnt die Öffnung nicht sofort?", "Zunächst muss klar sein, dass Sie zum Zugang berechtigt sind und welche Tür geöffnet werden soll. Wir prüfen deshalb den Auftrag, die Türsituation und den passenden Nachweis. Liegt Ihr Ausweis in der Wohnung, teilen Sie uns das bereits am Telefon mit, damit wir den Ablauf abstimmen können.", "Wenn die Tür anders beschaffen ist als telefonisch beschrieben, erklären wir das vor der Arbeit. Eine geänderte Leistung oder zusätzliches Material wird erst nach Preisabsprache und Zustimmung ausgeführt."],
+      ["3. Öffnungszeit: Zugefallen, abgeschlossen oder defekt?", "Bei einer nur zugefallenen, nicht verriegelten Tür ist die eigentliche Öffnung häufig eine Sache weniger Minuten. Bei einer tatsächlich abgeschlossenen Tür, einer zusätzlichen Verriegelung oder einem mechanischen Defekt lässt sich die Dauer erst nach der Prüfung genauer einschätzen.", "Ein festsitzender Riegel oder ein defektes Schloss erfordert unter Umständen mehr Arbeit. Entscheidend ist, dass die passende und möglichst schonende Methode gewählt wird, statt nur auf die Uhr zu schauen."],
+      ["Beispiel: In 15 Minuten da – wann bin ich wieder drin?", "Reines Rechenbeispiel, keine Messung eines Einsatzes: Angenommen, die Anfahrt dauert 15 Minuten, die Klärung vor Ort 3 Minuten und die eigentliche Öffnung 5 Minuten. Dann sind es insgesamt 23 Minuten ab der Auftragsbestätigung. Bei einem anderen Türzustand kann die Zeit deutlich abweichen.", "Auch nach der Öffnung kann Zeit hinzukommen, etwa für die Rechnung oder eine ausdrücklich beauftragte Reparatur. Wenn Sie einen Termin haben, planen Sie deshalb einen Puffer ein."],
+      ["So helfen Sie, unnötige Wartezeit zu vermeiden", "Nennen Sie beim Anruf Straße, Hausnummer, Postleitzahl, Aufgang und Etage. Schildern Sie, ob die Tür zugefallen, abgeschlossen oder das Schloss defekt ist. Sagen Sie auch, wenn der Schlüssel innen steckt oder der Ausweis in der Wohnung liegt. Halten Sie das Telefon erreichbar.", "Vergleichen Sie nicht nur Ankunftszeiten, sondern auch den Gesamtpreis für die beschriebene Leistung samt Anfahrt und möglichen Zuschlägen. Fragen Sie vor der Beauftragung nach dem Festpreis."]
+    ],
+    source: ["https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687", "Verbraucherzentrale: Schlüsseldienste und faire Preisvereinbarungen"],
+    link: ["/türöffnung-berlin-24h-notdienst/", "Türöffnung in Berlin anfragen"]
+  },
   "ratgeber/schluesseldienst-preis-vor-ort": {
   "h1": "Schlüsseldienst verlangt mehr als vereinbart – was tun?",
   "intro": "Ein am Telefon verbindlich vereinbarter Festpreis für die beschriebene Leistung ist grundsätzlich bindend. Anders kann es bei einem unverbindlichen Kostenvoranschlag oder einem tatsächlich geänderten Auftrag aussehen. Klären Sie Unterschiede vor Beginn der Arbeit.",
@@ -865,6 +886,9 @@ function localHelp(slug) {
 function guideArticleContent(slug, faqs) {
   const article = guideArticles[slug];
   if (!article) return guideIndexContent();
+  if (article.published) {
+    return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber · <time datetime="${article.published}">${new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(article.published))}</time></span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container international-copy">${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${esc(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}<h2>Weitere Informationen</h2><p><a href="/schlüsseldienst-berlin-preise/">Preise für Türöffnungen</a> · <a href="/ratgeber/tuer-zugefallen-berlin/">Was tun, wenn die Tür zugefallen ist?</a> · <a href="/schlüssel-steckt-innen-tür-zu/">Schlüssel steckt innen</a></p><p>Weiterführende Verbraucherinformation: <a href="${esc(article.source[0])}" rel="noopener noreferrer">${esc(article.source[1])}</a>.</p><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${contactCta}</article>`;
+  }
   return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${localHelp(slug)}${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
 }
 

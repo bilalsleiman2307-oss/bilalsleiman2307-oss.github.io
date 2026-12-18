@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-18",
   "mappings": [
     {
       "primaryKeyword": "Schlüsseldienst Berlin",
@@ -93,6 +93,13 @@
       "contentStatus": "eigenständige Suchintention"
     },
     {
+      "primaryKeyword": "Wie lange dauert eine Türöffnung?",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/dauer-tueroeffnung/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
       "primaryKeyword": "Schlüssel verloren in Berlin",
       "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
       "preferredUrl": "/ratgeber/schluessel-verloren-berlin/",
@@ -103,6 +110,13 @@
       "primaryKeyword": "Schlüsseldienst Kosten Berlin",
       "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
       "preferredUrl": "/ratgeber/schluesseldienst-kosten-berlin/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Schlüsseldienst: Preis vor Ort",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/schluesseldienst-preis-vor-ort/",
       "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
@@ -174,7 +188,7 @@
       "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Charlottenburg",
       "preferredUrl": "/schlüsseldienst-charlottenburg/",
       "pageGroup": "Einsatzgebiet",
-      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
     },
     {
       "primaryKeyword": "Schlüsseldienst Dahlem",
@@ -195,7 +209,7 @@
       "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Französisch Buchholz",
       "preferredUrl": "/schlüsseldienst-franzoesisch-buchholz/",
       "pageGroup": "Einsatzgebiet",
-      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
     },
     {
       "primaryKeyword": "Schlüsseldienst Friedenau",
@@ -321,7 +335,7 @@
       "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Kladow",
       "preferredUrl": "/schlüsseldienst-kladow/",
       "pageGroup": "Einsatzgebiet",
-      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
     },
     {
       "primaryKeyword": "Schlüsseldienst Köpenick",

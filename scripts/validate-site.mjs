@@ -391,11 +391,7 @@ const explicitServiceRoutes = new Set([
 ]);
 const nonDistrictRoutes = new Set(["/schlüsseldienst-berlin-preise/", "/schlüsseldienst-in-der-nähe/"]);
 const noBusinessRoutes = new Set(["/impressum/", "/sitemap/"]);
-const guideArticleRoutes = new Set([
-  "/ratgeber/schluessel-verloren-berlin/",
-  "/ratgeber/schluesseldienst-kosten-berlin/",
-  "/ratgeber/tuer-zugefallen-berlin/"
-]);
+
 
 const graphFor = (html, context) => {
   const scripts = [...html.matchAll(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/gi)];
@@ -415,7 +411,7 @@ for (const page of canonicalPages) {
   const webpageNodes = graph.filter((item) => item["@type"] === "WebPage");
   const serviceNodes = graph.filter((item) => item["@type"] === "Service");
   const faqNodes = graph.filter((item) => item["@type"] === "FAQPage");
-  const articleNodes = graph.filter((item) => item["@type"] === "Article");
+  const articleNodes = graph.filter((item) => ["Article", "BlogPosting"].includes(item["@type"]));
   const districtRoute = page.route.startsWith("/schlüsseldienst-") && !nonDistrictRoutes.has(page.route);
   const expectsService = districtRoute || explicitServiceRoutes.has(page.route);
   const expectedLanguage = page.route.startsWith("/en/") ? "en" : page.route.startsWith("/es/") ? "es" : page.route.startsWith("/pt/") ? "pt-BR" : "de-DE";
@@ -470,7 +466,7 @@ for (const page of canonicalPages) {
     }
   } else if (businessNodes[0]?.hasOfferCatalog) errors.push(`${page.route}: Leistungskatalog darf nur an der zentralen Unternehmensentität der Startseite ausgegeben werden`);
 
-  if (guideArticleRoutes.has(page.route)) {
+  if (page.route.startsWith("/ratgeber/") && page.route !== "/ratgeber/") {
     if (articleNodes.length !== 1 || articleNodes[0]?.author?.["@id"] !== businessId || articleNodes[0]?.publisher?.["@id"] !== businessId) errors.push(`${page.route}: Article ist nicht korrekt mit #business verknüpft`);
   } else if (articleNodes.length) errors.push(`${page.route}: Article-Schema ist auf diesem Seitentyp nicht vorgesehen`);
 

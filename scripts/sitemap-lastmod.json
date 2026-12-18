@@ -55,9 +55,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "ratgeber": {
-    "date": "2026-12-12",
-    "fingerprint": "a53cbd98e849a7a86a05ad623d4f1569671d9f8ca54338e9c34c6596d94c3433",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-18",
+    "fingerprint": "0dcebaacf68c4b5a15ef13f99a9b9995526bb46bae31f1f72ae89d4d91a3896f",
+    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
+  },
+  "ratgeber/dauer-tueroeffnung": {
+    "date": "2026-12-18",
+    "fingerprint": "2aa56ca893753c1e619225802938356094a628755b4ef0d98f3e4e94352bcd2c",
+    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
   },
   "ratgeber/schluessel-verloren-berlin": {
     "date": "2026-12-15",
@@ -68,6 +73,11 @@
     "date": "2026-12-15",
     "fingerprint": "64f6870138327f8c2fc206117d254e97104645198dadfa1efe5597101062df49",
     "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
+  },
+  "ratgeber/schluesseldienst-preis-vor-ort": {
+    "date": "2026-12-17",
+    "fingerprint": "c72c39816389c7b9c950a71532745ce30bd01e2400dc6f14f6ecbd6990c78371",
+    "baseline": "872942095dbfbfeb293778f4dfcf9172c5276394"
   },
   "ratgeber/tuer-zugefallen-berlin": {
     "date": "2026-12-15",
@@ -85,9 +95,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-baumschulenweg": {
-    "date": "2026-12-12",
-    "fingerprint": "f7b45caf0e69608b0d5c92d3c844f495b2d6c32a3a229ddfe5b42330b93a216b",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-18",
+    "fingerprint": "812db2df67d5fc6177db824ff5a617f6f020b3dba5751f10d4edee34eb7c2a03",
+    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
   },
   "schlüsseldienst-berlin-preise": {
     "date": "2026-12-12",
@@ -425,9 +435,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "sitemap": {
-    "date": "2026-11-30",
-    "fingerprint": "6a1fbf48a83aa639369ad1b205450af541c91c757ef3dc380458e9a813740ee8",
-    "baseline": "77bebedebaa85e95176cb06badccb8e387f82ca7"
+    "date": "2026-12-18",
+    "fingerprint": "867220f0876f7cfec3cf4048b26fd3e46333cd17cf67dd714aa66d398f315311",
+    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
   },
   "türöffnung-berlin-24h-notdienst": {
     "date": "2026-12-16",

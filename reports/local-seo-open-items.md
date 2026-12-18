@@ -1,19 +1,16 @@
 # Offene lokale Originalinformationen
 
-Stand: 2026-11-20
+Stand: 2026-12-18
 
 Die folgenden bestehenden Einsatzgebietsseiten bleiben indexierbar und technisch erreichbar. Für eine weitere inhaltliche Vertiefung fehlen im Repository jedoch überprüfbare eigene Einsatzfotos, dokumentierte Türsituationen oder andere originale Unternehmensinformationen. Deshalb wurden keine Einsätze, Straßen-Erfahrungen oder Niederlassungen erfunden.
 
 - /schlüsseldienst-buch/ — Schlüsseldienst Buch
-- /schlüsseldienst-charlottenburg/ — Schlüsseldienst Charlottenburg
-- /schlüsseldienst-franzoesisch-buchholz/ — Schlüsseldienst Französisch Buchholz
 - /schlüsseldienst-friedrichshain/ — Schlüsseldienst Friedrichshain
 - /schlüsseldienst-frohnau/ — Schlüsseldienst Frohnau
 - /schlüsseldienst-heiligensee/ — Schlüsseldienst Heiligensee
 - /schlüsseldienst-hermsdorf/ — Schlüsseldienst Hermsdorf
 - /schlüsseldienst-karow/ — Schlüsseldienst Karow
 - /schlüsseldienst-kaulsdorf/ — Schlüsseldienst Kaulsdorf
-- /schlüsseldienst-kladow/ — Schlüsseldienst Kladow
 - /schlüsseldienst-koepenick/ — Schlüsseldienst Köpenick
 - /schlüsseldienst-kreuzberg/ — Schlüsseldienst Kreuzberg
 - /schlüsseldienst-lichtenberg/ — Schlüsseldienst Lichtenberg
