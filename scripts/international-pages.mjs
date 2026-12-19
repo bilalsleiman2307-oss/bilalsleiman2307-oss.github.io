@@ -36,7 +36,7 @@ export const internationalPages = {
     },
     quickTitle: "Fast door opening when you are locked out in Berlin",
     quickParagraphs: [
-      "Did the door shut behind you or was it locked with a key? That determines the opening method and price. Tell us if the door has a security lock or if there is visible damage.",
+      "Did the door shut behind you or was it locked with a key? That determines the opening method and price. Tell us if the door has a security lock or if there is visible damage. If you live in a Berlin apartment block, distinguish the shared building entrance (Haustür) from your own flat door (Wohnungstür). If you are waiting outside the building, tell us which door you cannot open. This helps us plan the visit and clarify who can confirm your right of access.",
       "For a shut apartment door that has not been locked, the daytime price starts at €59 including VAT. This type of door is opened without damage. A locked, damaged or defective door may require a different method, so we do not promise damage-free opening for every possible condition. The fixed price for the described job and the travel charge are agreed by phone before the technician sets off.",
       "Trust is available around the clock in Berlin. Depending on the address and traffic, arrival usually takes around 10–30 minutes. The estimate is given for your location when you contact us; congestion, roadworks and current call-outs can affect the journey."
     ],
@@ -160,7 +160,7 @@ export const internationalPages = {
     },
     quickTitle: "Apertura urgente de puertas en Berlín",
     quickParagraphs: [
-      "Cuando una puerta se cierra, lo primero es saber si simplemente ha encajado o si se ha bloqueado con la llave. Esa diferencia determina el método de apertura y la tarifa aplicable. Al llamar, indica la dirección completa en Berlín, el tipo de puerta y qué ocurre al intentar usar la llave. También conviene mencionar un bombín protegido o cualquier daño visible.",
+      "Cuando una puerta se cierra, lo primero es saber si simplemente ha encajado o si se ha bloqueado con la llave. Esa diferencia determina el método de apertura y la tarifa aplicable. Al llamar, indica la dirección completa en Berlín, el tipo de puerta y qué ocurre al intentar usar la llave. También conviene mencionar un bombín protegido o cualquier daño visible. Si la puerta de tu piso compartido se ha cerrado y la llave sigue puesta por dentro, explica si hay alguien en la vivienda o si está vacía. No hace falta pedir un cambio de bombín de entrada: primero valoramos la apertura. Puedes escribirnos: «La puerta se cerró sola, no giré la llave y la llave está dentro».",
       "La apertura diurna de una puerta cerrada sin llave parte de 59 € con IVA incluido. En este estado la abrimos sin daños. Una puerta bloqueada, una cerradura averiada o una puerta ya dañada necesita otra valoración, por lo que no prometemos una apertura sin daños para cualquier situación. Antes de acudir se acuerdan el precio fijo del caso descrito y el desplazamiento.",
       "El servicio está disponible día y noche. La llegada suele tardar unos 10–30 minutos, según la dirección y el tráfico. Al contactar damos una previsión para el lugar concreto; las obras, los atascos o un servicio anterior pueden influir en el tiempo de viaje."
     ],
@@ -269,7 +269,7 @@ export const internationalPages = {
     },
     quickTitle: "Abertura de porta para quem ficou do lado de fora em Berlim",
     quickParagraphs: [
-      "Quando a porta fecha, a primeira pergunta é se ela apenas bateu ou se foi trancada com a chave. Essa diferença muda a técnica de abertura e o preço. Ao ligar, informe o endereço completo em Berlim, o tipo de porta e o que acontece quando você tenta usar a chave. Uma proteção no cilindro ou um dano visível também deve ser mencionado.",
+      "Quando a porta fecha, a primeira pergunta é se ela apenas bateu ou se foi trancada com a chave. Essa diferença muda a técnica de abertura e o preço. Ao ligar, informe o endereço completo em Berlim, o tipo de porta e o que acontece quando você tenta usar a chave. Uma proteção no cilindro ou um dano visível também deve ser mencionado. Em Berlim, quem procura um serralheiro de urgência (termo comum em Portugal) ou um chaveiro de emergência (Brasil) pode pedir o mesmo serviço à Trust. Se perdeu a chave do prédio, avise também a administração do imóvel (Hausverwaltung): a chave pode pertencer a um sistema de acesso partilhado. A abertura da porta e a eventual substituição do cilindro são serviços distintos, a combinar antes do trabalho.",
       "Durante o dia, a abertura de uma porta apenas fechada começa em 59 €, com IVA incluído. Nesse estado, fazemos a abertura sem danos. Uma porta trancada, danificada ou com fechadura defeituosa exige outra avaliação; por isso, não prometemos abertura sem danos em qualquer condição. O preço fixo para o serviço descrito e o deslocamento são combinados antes da saída.",
       "O atendimento funciona dia e noite. Conforme o endereço e o trânsito, a chegada costuma levar cerca de 10–30 minutos. Ao entrar em contato, damos uma previsão para o local informado. Obras, congestionamentos e o andamento de outro chamado podem alterar o tempo de viagem."
     ],

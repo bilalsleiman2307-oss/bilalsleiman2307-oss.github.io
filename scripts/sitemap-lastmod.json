@@ -5,14 +5,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "en/locksmith-berlin": {
-    "date": "2026-12-15",
-    "fingerprint": "d343c6eeef63e385fcc2c13877fe299a8e451f428f5fa3ad0522a30d9ca976bd",
-    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
+    "date": "2026-12-19",
+    "fingerprint": "a2dd19beb83692913ba9a74e72e558fb40e287408195956475cb5d3f502ad33a",
+    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
   },
   "es/cerrajero-berlin": {
-    "date": "2026-12-12",
-    "fingerprint": "6291532ee6f1669b09def666c6f16e95a647d8d74bebd253ffe7dfd05353388c",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-19",
+    "fingerprint": "3dd47d19b3d8478b1ad7760e177c663b61e0cf2c6925bc8a0105983d96315aaf",
+    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
   },
   "leistung": {
     "date": "2026-12-12",
@@ -50,9 +50,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "pt/chaveiro-berlim": {
-    "date": "2026-12-12",
-    "fingerprint": "9a040e04cf7d2899865ea63262a923b54e5f78e73e322ebb926ba7ab36fa8778",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-19",
+    "fingerprint": "b73338fdd45308f8667aee5c9eb66af9f5d2197c428bc50f26514505d85299a5",
+    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
   },
   "ratgeber": {
     "date": "2026-12-18",
