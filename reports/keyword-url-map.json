@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "mappings": [
     {
       "primaryKeyword": "Schlüsseldienst Berlin",
       "intent": "lokal-kommerziell: Schlüsseldienst in Berlin auswählen und direkt kontaktieren",
       "preferredUrl": "/",
       "pageGroup": "home",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Lost your keys on public transport in Berlin?",
+      "intent": "informational: praktische Hilfe in en",
+      "preferredUrl": "/en/guides/lost-keys-on-public-transport-berlin/",
+      "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
     {
@@ -20,6 +27,13 @@
       "intent": "lokal-transaktional: Schlüsseldienst Berlin in es",
       "preferredUrl": "/es/cerrajero-berlin/",
       "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Puerta cerrada en un piso compartido (WG) en Berlín: qué hacer",
+      "intent": "informational: praktische Hilfe in es",
+      "preferredUrl": "/es/guias/puerta-piso-compartido-berlin/",
+      "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
     {
@@ -83,6 +97,13 @@
       "intent": "lokal-transaktional: Schlüsseldienst Berlin in pt-BR",
       "preferredUrl": "/pt/chaveiro-berlim/",
       "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Perdi a chave do prédio em Berlim: e agora?",
+      "intent": "informational: praktische Hilfe in pt-BR",
+      "preferredUrl": "/pt/guias/perdi-chave-predio-berlim/",
+      "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
     {

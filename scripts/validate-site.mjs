@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { lastmodFor, readLedger } from "./sitemap-lastmod.mjs";
+import { internationalGuides } from "./international-guides.mjs";
 
 const root = process.cwd();
 const site = "https://www.trust-schluesseldienstberlin.de";
@@ -334,6 +335,17 @@ for (const expectation of internationalExpectations) {
   validateLanguageDropdown(html, expectation.hreflang, expectation.route);
 }
 
+for (const [slug, guide] of Object.entries(internationalGuides)) {
+  const page = pageByRoute.get(`/${slug}/`);
+  const parent = pageByRoute.get(`/${guide.parent}/`);
+  if (!page || !parent) { errors.push(`Internationaler Ratgeber fehlt: ${slug}`); continue; }
+  const main = page.html.match(/<main>([\s\S]*?)<\/main>/)?.[1] || "";
+  const parentMain = parent.html.match(/<main>([\s\S]*?)<\/main>/)?.[1] || "";
+  if (!main.includes(`href="/${guide.parent}/"`) || !parentMain.includes(`href="/${slug}/"`)) errors.push(`${slug}: wechselseitige Hauptinhaltslinks fehlen`);
+  if (page.html.includes('rel="alternate" hreflang=')) errors.push(`${slug}: keine hreflang-Zuordnung zu nicht äquivalenten Seiten`);
+  if (!main.includes(`datetime="${guide.published}"`)) errors.push(`${slug}: sichtbares Veröffentlichungsdatum fehlt`);
+  for (const [, href] of guide.sources) if (!main.includes(`href="${href}"`)) errors.push(`${slug}: Quellenlink fehlt`);
+}
 const htmlSitemap = pageByRoute.get("/sitemap/");
 if (!htmlSitemap) errors.push("HTML-Sitemap fehlt");
 else {
@@ -466,7 +478,7 @@ for (const page of canonicalPages) {
     }
   } else if (businessNodes[0]?.hasOfferCatalog) errors.push(`${page.route}: Leistungskatalog darf nur an der zentralen Unternehmensentität der Startseite ausgegeben werden`);
 
-  if (page.route.startsWith("/ratgeber/") && page.route !== "/ratgeber/") {
+  if ((page.route.startsWith("/ratgeber/") && page.route !== "/ratgeber/") || /^\/(?:en\/guides|es\/guias|pt\/guias)\//.test(page.route)) {
     if (articleNodes.length !== 1 || articleNodes[0]?.author?.["@id"] !== businessId || articleNodes[0]?.publisher?.["@id"] !== businessId) errors.push(`${page.route}: Article ist nicht korrekt mit #business verknüpft`);
   } else if (articleNodes.length) errors.push(`${page.route}: Article-Schema ist auf diesem Seitentyp nicht vorgesehen`);
 

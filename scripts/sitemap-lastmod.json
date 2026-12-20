@@ -5,14 +5,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "en/locksmith-berlin": {
-    "date": "2026-12-19",
-    "fingerprint": "a2dd19beb83692913ba9a74e72e558fb40e287408195956475cb5d3f502ad33a",
-    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
+    "date": "2026-12-20",
+    "fingerprint": "cb2d30728a0a1197a34c48b6addac035575dc9b2fdc4aa4e7888a4b51c2ca954",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   },
   "es/cerrajero-berlin": {
-    "date": "2026-12-19",
-    "fingerprint": "3dd47d19b3d8478b1ad7760e177c663b61e0cf2c6925bc8a0105983d96315aaf",
-    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
+    "date": "2026-12-20",
+    "fingerprint": "c95e27751b72af9f8e183bb0c9f31362ca22b10e029b6abaf0400ccad024caea",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   },
   "leistung": {
     "date": "2026-12-12",
@@ -50,9 +50,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "pt/chaveiro-berlim": {
-    "date": "2026-12-19",
-    "fingerprint": "b73338fdd45308f8667aee5c9eb66af9f5d2197c428bc50f26514505d85299a5",
-    "baseline": "2358a8a628f09bd715bdd2a934311bbd70caee72"
+    "date": "2026-12-20",
+    "fingerprint": "fe2bb59c65133f73add933432ce641e2a5b5ad3e9fa9bb43a8ac071e724ae495",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   },
   "ratgeber": {
     "date": "2026-12-18",
@@ -435,13 +435,28 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "sitemap": {
-    "date": "2026-12-18",
-    "fingerprint": "867220f0876f7cfec3cf4048b26fd3e46333cd17cf67dd714aa66d398f315311",
-    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
+    "date": "2026-12-20",
+    "fingerprint": "7cab72e15a932f7384b1e6774f8da934e292ba31e6bc15b4c2f1bcad88977c0a",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   },
   "türöffnung-berlin-24h-notdienst": {
     "date": "2026-12-16",
     "fingerprint": "a3356dd35c349bf6dab2ad822d9131825d5f0304d93fc8b962a5abc5d30ea238",
     "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
+  },
+  "en/guides/lost-keys-on-public-transport-berlin": {
+    "date": "2026-12-20",
+    "fingerprint": "4c75e61d7e88165fe6a27ca46966053fd2ba7df9299cb0316c3eeafcd37c17c4",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  },
+  "es/guias/puerta-piso-compartido-berlin": {
+    "date": "2026-12-20",
+    "fingerprint": "71123bd9af3580cef4f0e13c526378397b4151f2d8d6389b3802589059e01a51",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  },
+  "pt/guias/perdi-chave-predio-berlim": {
+    "date": "2026-12-20",
+    "fingerprint": "873ffe79fd3f064583983e468cb6585eeb5ab42d780699c71b07ffd9cc505153",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   }
 }

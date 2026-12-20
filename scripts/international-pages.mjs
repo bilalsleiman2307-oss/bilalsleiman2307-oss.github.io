@@ -36,9 +36,9 @@ export const internationalPages = {
     },
     quickTitle: "Fast door opening when you are locked out in Berlin",
     quickParagraphs: [
-      "Did the door shut behind you or was it locked with a key? That determines the opening method and price. Tell us if the door has a security lock or if there is visible damage. If you live in a Berlin apartment block, distinguish the shared building entrance (Haustür) from your own flat door (Wohnungstür). If you are waiting outside the building, tell us which door you cannot open. This helps us plan the visit and clarify who can confirm your right of access.",
+      "Tell us whether the door shut behind you or was locked with a key, and if there is visible damage or a security lock. Distinguish your building entrance (Haustür) from your flat door (Wohnungstür).",
       "For a shut apartment door that has not been locked, the daytime price starts at €59 including VAT. This type of door is opened without damage. A locked, damaged or defective door may require a different method, so we do not promise damage-free opening for every possible condition. The fixed price for the described job and the travel charge are agreed by phone before the technician sets off.",
-      "Trust is available around the clock in Berlin. Depending on the address and traffic, arrival usually takes around 10–30 minutes. The estimate is given for your location when you contact us; congestion, roadworks and current call-outs can affect the journey."
+      "Arrival usually takes around 10–30 minutes, depending on your Berlin address, traffic and availability."
     ],
     trustTitle: "What you know before the locksmith starts",
     trustIntro: "A clear call is the quickest way to avoid uncertainty. The door condition, expected arrival and price are discussed before travel.",
@@ -203,7 +203,7 @@ export const internationalPages = {
     areasTitle: "Servicio de cerrajería en todo Berlín",
     areas: [
       "Acudimos a direcciones de toda la ciudad, con servicios frecuentes en Wedding, Gesundbrunnen, Mitte, Prenzlauer Berg, Pankow, Reinickendorf y Weißensee. Son zonas de servicio, no sucursales; la dirección de la empresa sigue siendo Ramlerstr. 2a, 13355 Berlin.",
-      "Si buscas un cerrajero cerca de mí o un cerrajero urgente en Berlín, facilita calle y código postal. De este modo la previsión de llegada se calcula para tu ubicación real y no como una promesa general para toda la ciudad."
+      "Si buscas un cerrajero urgente cerca de ti en Berlín, facilita calle y código postal para calcular la llegada."
     ],
     areaLabel: "Zonas de servicio en Berlín",
     visitorsTitle: "Si no puedes entrar en tu piso o alojamiento en Berlín",
@@ -269,9 +269,9 @@ export const internationalPages = {
     },
     quickTitle: "Abertura de porta para quem ficou do lado de fora em Berlim",
     quickParagraphs: [
-      "Quando a porta fecha, a primeira pergunta é se ela apenas bateu ou se foi trancada com a chave. Essa diferença muda a técnica de abertura e o preço. Ao ligar, informe o endereço completo em Berlim, o tipo de porta e o que acontece quando você tenta usar a chave. Uma proteção no cilindro ou um dano visível também deve ser mencionado. Em Berlim, quem procura um serralheiro de urgência (termo comum em Portugal) ou um chaveiro de emergência (Brasil) pode pedir o mesmo serviço à Trust. Se perdeu a chave do prédio, avise também a administração do imóvel (Hausverwaltung): a chave pode pertencer a um sistema de acesso partilhado. A abertura da porta e a eventual substituição do cilindro são serviços distintos, a combinar antes do trabalho.",
+      "Informe se a porta apenas bateu ou foi trancada com a chave, se há proteção no cilindro ou dano visível. Em Berlim, quem procura um serralheiro de urgência (Portugal) ou um chaveiro de emergência (Brasil) pode pedir o mesmo serviço à Trust. Se perdeu a chave do prédio, avise a administração do imóvel (Hausverwaltung).",
       "Durante o dia, a abertura de uma porta apenas fechada começa em 59 €, com IVA incluído. Nesse estado, fazemos a abertura sem danos. Uma porta trancada, danificada ou com fechadura defeituosa exige outra avaliação; por isso, não prometemos abertura sem danos em qualquer condição. O preço fixo para o serviço descrito e o deslocamento são combinados antes da saída.",
-      "O atendimento funciona dia e noite. Conforme o endereço e o trânsito, a chegada costuma levar cerca de 10–30 minutos. Ao entrar em contato, damos uma previsão para o local informado. Obras, congestionamentos e o andamento de outro chamado podem alterar o tempo de viagem."
+      "A chegada costuma levar cerca de 10–30 minutos, dependendo do endereço, do trânsito e da disponibilidade. Informe a localização para receber uma previsão."
     ],
     trustTitle: "O que fica combinado antes do deslocamento",
     trustIntro: "A conversa inicial serve para identificar o problema e esclarecer preço, chegada e limites do serviço antes da saída.",

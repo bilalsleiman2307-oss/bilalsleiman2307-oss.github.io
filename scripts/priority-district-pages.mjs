@@ -27,7 +27,7 @@ export const priorityDistrictPages = {
       ["Schloss, Zylinder und Einbruchschutz", "Nach einem Defekt oder Schlüsselverlust kann ein Wechsel sinnvoll sein, er ist aber nicht automatisch Teil der Türöffnung. Wir prüfen vorhandene Maße und Komponenten. Material, Montage und Preis werden separat angeboten und erst nach Ihrer Zustimmung ausgeführt. Für Einbruchschutz betrachten wir Zylinder, Schutzbeschlag, Schloss und Schließblech als zusammengehöriges System."]
     ],
     areasTitle: "Lokale Hilfe von der Badstraße bis zum Humboldthain",
-    areas: "Unser Einsatzgebiet in Gesundbrunnen umfasst unter anderem die Badstraße, das Brunnenviertel, den Humboldthain, die Osloer Straße und die Pankstraße. Der ausgewiesene Unternehmenssitz befindet sich in der Ramlerstr. 2a, 13355 Berlin. Die kurzen Wege in den umliegenden Kiezen ermöglichen eine adressbezogene Anfahrtsplanung, die Verkehr und Zugangssituation berücksichtigt.",
+    areas: "Unser Einsatzgebiet in Gesundbrunnen umfasst unter anderem die Badstraße, das Brunnenviertel, den Humboldthain, die Osloer Straße und die Pankstraße. Der ausgewiesene Unternehmenssitz befindet sich in der Ramlerstr. 2a, 13355 Berlin. ",
     neighbors: [["/schlüsseldienst-wedding/", "Wedding"], ["/schlüsseldienst-mitte/", "Berlin-Mitte"], ["/schlüsseldienst-pankow/", "Pankow"]],
     faqs: [
       ["Was kostet eine Türöffnung in Gesundbrunnen?", "Eine nur zugefallene Tür kostet im Zeitfenster von 07–20 Uhr ab 59 €. Die Tabelle auf dieser Seite zeigt weitere Zeitfenster und Türzustände. Anfahrt und mögliche Zusatzarbeiten werden telefonisch genannt und vor Beginn vereinbart."],
