@@ -5,14 +5,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "en/locksmith-berlin": {
-    "date": "2026-12-20",
-    "fingerprint": "cb2d30728a0a1197a34c48b6addac035575dc9b2fdc4aa4e7888a4b51c2ca954",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+    "date": "2026-12-21",
+    "fingerprint": "5b266986c3d216cab25524982a189fe616b04eabc6391edbc4c3dd742792f5b2",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "es/cerrajero-berlin": {
-    "date": "2026-12-20",
-    "fingerprint": "c95e27751b72af9f8e183bb0c9f31362ca22b10e029b6abaf0400ccad024caea",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+    "date": "2026-12-21",
+    "fingerprint": "dd06eb7d5c28a3dde006b4462e839ccbc85f54f897d8449afa1b4990aeb57db9",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "leistung": {
     "date": "2026-12-12",
@@ -20,9 +20,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "leistung/montage-von-sicherheitsschlösser": {
-    "date": "2026-11-20",
-    "fingerprint": "3ef6dfa2294210fd8b73c4ea2cf1925e7a30dab78a2cd1617f75331132a3906c",
-    "baseline": "18e5dfc8857725210ad805048514ec6349b41ca7"
+    "date": "2026-12-21",
+    "fingerprint": "d8660c124ef237cbd33162c448e8f5738305f6324d49cfea877821dee0da1b6e",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln": {
     "date": "2026-12-12",
@@ -50,14 +50,14 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "pt/chaveiro-berlim": {
-    "date": "2026-12-20",
-    "fingerprint": "fe2bb59c65133f73add933432ce641e2a5b5ad3e9fa9bb43a8ac071e724ae495",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+    "date": "2026-12-21",
+    "fingerprint": "888474659fb04af843d4baf275861bb75bb438aee65a0cc9e9cf015ce2281e86",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "ratgeber": {
-    "date": "2026-12-18",
-    "fingerprint": "0dcebaacf68c4b5a15ef13f99a9b9995526bb46bae31f1f72ae89d4d91a3896f",
-    "baseline": "0441dabcecd57951d962dd070e422fb57c8e5371"
+    "date": "2026-12-21",
+    "fingerprint": "ca060238d273ac8f00d3d00d94aa8e830ddd0e50dfc83a99d40c1618d30e02b6",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "ratgeber/dauer-tueroeffnung": {
     "date": "2026-12-18",
@@ -200,9 +200,9 @@
     "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
   },
   "schlüsseldienst-hohenschoenhausen": {
-    "date": "2026-12-15",
-    "fingerprint": "2d8f545ee7f171e432d084de5d36404f3b9de2add4e1eba8a5fe1bee95b148e1",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-21",
+    "fingerprint": "418ddd4428e7168a84eff4c074184dc68f1eeaf8971b416706a815a15cb7a37e",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "schlüsseldienst-in-der-nähe": {
     "date": "2026-12-15",
@@ -325,9 +325,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-reinickendorf": {
-    "date": "2026-12-15",
-    "fingerprint": "5c4d268c0ec1f4b568ff3025390e4def72551532fc4922788cc8feb121fa6791",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-21",
+    "fingerprint": "111971a71511ed2f0b1c2558b9b6e3bdff479f4636bc4f9e785504e97e1f1a52",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "schlüsseldienst-rosenthal": {
     "date": "2026-12-18",
@@ -360,9 +360,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-spandau": {
-    "date": "2026-12-12",
-    "fingerprint": "569ed53d5314571b74d04099fa403192b7163e78ff7125682ceb544cad043222",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-21",
+    "fingerprint": "bb0c156ba766f4fcc5768d814e34ea6cc296b0e4cc6827708ba2e80e5604bc30",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "schlüsseldienst-staaken": {
     "date": "2026-12-12",
@@ -390,9 +390,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-treptow": {
-    "date": "2026-12-15",
-    "fingerprint": "840df9e3bd87fd188b3c9dcf26ee55361a9e1d9ea5b23929e6468203cdd956c9",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-21",
+    "fingerprint": "9635d4e752dc67c7167bc6ceedde536a64032bb41f7645582843dc01484da5c1",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "schlüsseldienst-wannsee": {
     "date": "2026-12-12",
@@ -435,9 +435,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "sitemap": {
-    "date": "2026-12-20",
-    "fingerprint": "7cab72e15a932f7384b1e6774f8da934e292ba31e6bc15b4c2f1bcad88977c0a",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+    "date": "2026-12-21",
+    "fingerprint": "7d42a299b655301c927addf156c85978ae423515555b65594e8566f15af548bc",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   },
   "türöffnung-berlin-24h-notdienst": {
     "date": "2026-12-16",
@@ -458,5 +458,25 @@
     "date": "2026-12-20",
     "fingerprint": "873ffe79fd3f064583983e468cb6585eeb5ab42d780699c71b07ffd9cc505153",
     "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  },
+  "en/guides/key-turns-door-will-not-lock-berlin": {
+    "date": "2026-12-21",
+    "fingerprint": "ea3947b0b6c9e72f71fe1a66e1d57ac1b8d2aa8a6de57135476b462955336176",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  },
+  "es/guias/puerta-no-queda-cerrada-berlin": {
+    "date": "2026-12-21",
+    "fingerprint": "27862149f584ab368b6f4a8141c003e75d009b0bb8dcdbca64f58105fef73ee2",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  },
+  "pt/guias/chave-nao-gira-berlim": {
+    "date": "2026-12-21",
+    "fingerprint": "7717761a9bb4db67484f22616867bb0aa0bde39d39652558801b099fdf417f34",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  },
+  "ratgeber/zusatzschloss-vergleich": {
+    "date": "2026-12-21",
+    "fingerprint": "5ee3cdebf309db8322f08634b8a2a527e944c5c1d5a5d88058eddfca04f366cc",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
   }
 }

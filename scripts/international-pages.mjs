@@ -17,7 +17,7 @@ export const internationalPages = {
       details: ["Your Berlin street, house number and postcode. Add the entrance or floor if needed.", "Whether the door shut behind you or is locked, and whether the key is inside, missing or broken.", "Say which language you prefer. Ask for the total for the described job, including the travel charge, before booking."]
     },
     priceTitle: "Door opening prices from €59",
-    priceIntro: "The published prices apply to doors that have shut but have not been locked with a key. We clarify the fixed price for your situation and the travel charge by phone before the journey begins.",
+    priceIntro: "The table distinguishes a shut door, a locked door and cylinder replacement. Ask for the total, including travel and any agreed parts, before we set off.",
     pricePoints: [
       "All displayed prices include VAT.",
       "A key left or inserted inside does not increase the door-opening price.",
@@ -141,7 +141,7 @@ export const internationalPages = {
       details: ["La calle, el número y el código postal de Berlín. Añade el portal o piso si hace falta.", "Si la puerta se ha cerrado sola o está bloqueada con llave. Indica si la llave está dentro, se perdió o se rompió.", "Indica el idioma que prefieres y pregunta por el precio del servicio y del desplazamiento antes de contratar."]
     },
     priceTitle: "Precios de apertura de puertas desde 59 €",
-    priceIntro: "Las tarifas publicadas corresponden a una puerta que se ha cerrado, pero no ha sido bloqueada con llave. Antes del desplazamiento acordamos por teléfono el precio fijo para tu caso y el coste de la salida.",
+    priceIntro: "La tabla distingue puerta sin bloquear, puerta bloqueada con llave y cambio de bombín. Confirma el total con desplazamiento y material antes de contratar.",
     pricePoints: [
       "Todos los precios visibles incluyen IVA.",
       "Una llave puesta por dentro no encarece la apertura.",
@@ -160,7 +160,7 @@ export const internationalPages = {
     },
     quickTitle: "Apertura urgente de puertas en Berlín",
     quickParagraphs: [
-      "Cuando una puerta se cierra, lo primero es saber si simplemente ha encajado o si se ha bloqueado con la llave. Esa diferencia determina el método de apertura y la tarifa aplicable. Al llamar, indica la dirección completa en Berlín, el tipo de puerta y qué ocurre al intentar usar la llave. También conviene mencionar un bombín protegido o cualquier daño visible. Si la puerta de tu piso compartido se ha cerrado y la llave sigue puesta por dentro, explica si hay alguien en la vivienda o si está vacía. No hace falta pedir un cambio de bombín de entrada: primero valoramos la apertura. Puedes escribirnos: «La puerta se cerró sola, no giré la llave y la llave está dentro».",
+      "Indica la dirección, qué puerta no puedes abrir y si se cerró sola o con llave. Menciona daños visibles, un bombín protegido o una llave puesta por dentro. Si vives en una WG, explica si hay alguien dentro. No pidas un cambio de bombín de entrada: primero valoramos la apertura. Puedes escribirnos: «La puerta se cerró sola, no giré la llave y la llave está dentro».",
       "La apertura diurna de una puerta cerrada sin llave parte de 59 € con IVA incluido. En este estado la abrimos sin daños. Una puerta bloqueada, una cerradura averiada o una puerta ya dañada necesita otra valoración, por lo que no prometemos una apertura sin daños para cualquier situación. Antes de acudir se acuerdan el precio fijo del caso descrito y el desplazamiento.",
       "El servicio está disponible día y noche. La llegada suele tardar unos 10–30 minutos, según la dirección y el tráfico. Al contactar damos una previsión para el lugar concreto; las obras, los atascos o un servicio anterior pueden influir en el tiempo de viaje."
     ],
@@ -250,7 +250,7 @@ export const internationalPages = {
       details: ["Rua, número e código postal em Berlim. Se precisar, informe também a entrada e o andar.", "Diga se a porta só bateu ou se está trancada com a chave. Informe se a chave ficou dentro, sumiu ou quebrou.", "Indique o idioma que prefere e pergunte o valor do serviço e do deslocamento antes de confirmar."]
     },
     priceTitle: "Preços de abertura de porta a partir de 59 €",
-    priceIntro: "Os valores publicados valem para uma porta que apenas fechou, sem ter sido trancada com a chave. Antes do deslocamento, combinamos por telefone o preço fixo para a situação descrita e a taxa de saída.",
+    priceIntro: "A tabela distingue porta apenas fechada, porta trancada e troca do cilindro. Antes da saída, confirme o valor total com deslocamento e eventual material autorizado.",
     pricePoints: [
       "Todos os preços exibidos incluem IVA.",
       "Uma chave deixada por dentro não aumenta o preço da abertura.",

@@ -480,6 +480,14 @@ for (const page of canonicalPages) {
 
   if ((page.route.startsWith("/ratgeber/") && page.route !== "/ratgeber/") || /^\/(?:en\/guides|es\/guias|pt\/guias)\//.test(page.route)) {
     if (articleNodes.length !== 1 || articleNodes[0]?.author?.["@id"] !== businessId || articleNodes[0]?.publisher?.["@id"] !== businessId) errors.push(`${page.route}: Article ist nicht korrekt mit #business verknüpft`);
+    if (articleNodes[0]?.["@type"] === "BlogPosting") {
+      const article = articleNodes[0];
+      const main = page.html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
+      const visibleDate = main.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})"/i)?.[1];
+      const visibleHeadline = decode(main.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "");
+      if (!visibleDate || article.datePublished !== visibleDate || article.dateModified < article.datePublished || !article.dateModified) errors.push(`${page.route}: BlogPosting-Publikationsdatum passt nicht zum sichtbaren Datum`);
+      if (article.headline !== visibleHeadline) errors.push(`${page.route}: BlogPosting-Überschrift passt nicht zur sichtbaren H1`);
+    }
   } else if (articleNodes.length) errors.push(`${page.route}: Article-Schema ist auf diesem Seitentyp nicht vorgesehen`);
 
   const visibleFaqCount = (page.html.match(/<details class="faq-item">/g) || []).length;

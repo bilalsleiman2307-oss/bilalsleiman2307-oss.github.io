@@ -55,5 +55,149 @@ export const internationalGuides = {
       ["Buscar a chave e avaliar a segurança são ações diferentes", "Se a perda aconteceu em um transporte público ou em local público, consulte o serviço de achados e perdidos correspondente. A cidade de Berlim mantém uma lista dos Fundbüros. Enquanto aguarda, avalie com a administração se a chave pode ser associada ao endereço.", "Mesmo depois de conseguir uma reserva, pode ser necessário avaliar a segurança do cilindro. A abertura, o fornecimento de um cilindro novo e o trabalho em um sistema compartilhado são serviços distintos. Combine os materiais e o preço antes de autorizar qualquer troca."]
     ],
     sources: [["Fundbüros de Berlim (em alemão)", "https://www.berlin.de/tourismus/infos/1735948-1721039-fundbueros-in-berlin.html"], ["Verbraucherzentrale: contratação de chaveiros (em alemão)", "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687"]]
-  }
+  } ,
+  "en/guides/key-turns-door-will-not-lock-berlin": {
+  "parent": "en/locksmith-berlin",
+  "title": "Key turns but the door won't lock in Berlin? What to check",
+  "h1": "Your key turns, but your Berlin flat door won't lock",
+  "description": "Is your key turning without securing the door? Learn which details to report, when a cylinder or lock case may need attention, and how to request a quote in Berlin.",
+  "published": "2026-12-21",
+  "label": "Practical locksmith guide",
+  "guideHeading": "Practical locksmith guides for Berlin",
+  "back": "Emergency locksmith in Berlin",
+  "sourceLabel": "Further information",
+  "intro": "You are about to leave your Berlin flat. The key turns in the lock, but you cannot be sure the door is actually secured. Treat it as a fault to be assessed, not automatically a lost-key or lockout emergency. If the door is open and can safely remain supervised, do not shut it just to test a suspected fault.",
+  "sections": [
+    [
+      "Describe what the key and door actually do",
+      "A flat door can have a working cylinder but a problem elsewhere in the lock, door or frame. Tell the locksmith whether the key turns normally, spins unusually freely, or stops before the door can be secured. If you noticed that the problem occurs only when the door is closed, say so; do not repeatedly force it or close an already suspect door to reproduce the symptom.",
+      "Do not assume the key itself is at fault. A cylinder (Schließzylinder) is the part into which the key goes. The lock case (Einsteckschloss) and the frame-side hardware are separate parts. Identifying which is affected takes a professional inspection."
+    ],
+    [
+      "Decide whether you need an opening or a repair",
+      "If you still have access to the flat, you may need a repair or replacement rather than a door opening. If the door is jammed shut or you cannot enter, explain that separately. A damaged or unsecured door should not be left unattended if there is another safe option.",
+      "For rented accommodation, report the malfunction to the landlord or building manager and explain whether the property can be secured. For a common entrance or a master-key system, coordinate any replacement with the responsible management."
+    ],
+    [
+      "What a locksmith needs to know before quoting",
+      "You can write: 'I can get into my apartment, but the key turns and the door will not lock. I am in [street and postcode]. Could you assess the fault and tell me the total cost, including travel and any replacement parts, before I agree to the work?'",
+      "If an existing lock has visible damage, an ordinary photograph of the door and hardware can help prepare the visit. Do not send detailed images of key cuts. If access is blocked, mention it and explain how you can show that you are authorised to enter."
+    ],
+    [
+      "Cylinder replacement or a new lock case?",
+      "A new cylinder may be appropriate when the cylinder itself is faulty, while replacing the entire lock case may be unnecessary. Conversely, if the internal lock mechanism or the door alignment is the issue, replacing a working cylinder alone may not solve it. Ask which component needs attention and why.",
+      "At Trust, an opening, repair work and replacement material are separate items to agree before work begins. Ask for the complete quote including the work, travel, VAT and any parts, rather than assuming the advertised price for a simple shut-door opening applies to a mechanical fault."
+    ]
+  ],
+  "sources": [
+    [
+      "Police consumer guide to door security (German)",
+      "https://www.polizei-beratung.de/fileadmin/Medien/001-BR-Sicher-wohnen.pdf"
+    ],
+    [
+      "Verbraucherzentrale: choosing and agreeing prices with a locksmith (German)",
+      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687"
+    ]
+  ],
+  "related": [
+    "Lost your keys instead? See the Berlin public-transport guide",
+    "/en/guides/lost-keys-on-public-transport-berlin/"
+  ]
+},
+  "es/guias/puerta-no-queda-cerrada-berlin": {
+  "parent": "es/cerrajero-berlin",
+  "title": "La puerta de tu piso no queda cerrada en Berlín: qué hacer",
+  "h1": "La puerta de tu piso en Berlín no se queda cerrada: ¿cerrajero o administración?",
+  "description": "Si la puerta de tu vivienda en Berlín no queda encajada al cerrarla, descarta una apertura de urgencia innecesaria y explica la avería del pestillo, cierre o marco.",
+  "published": "2026-12-21",
+  "label": "Guía práctica de cerrajería",
+  "guideHeading": "Guías de cerrajería y acceso en Berlín",
+  "back": "Cerrajero de urgencia en Berlín",
+  "sourceLabel": "Información de referencia",
+  "intro": "Llegas a casa y ves que la puerta del piso rebota o vuelve a abrirse cuando intentas cerrarla. No es lo mismo que haberte quedado fuera: puedes necesitar una revisión del cierre, no una apertura de puerta. Evita forzarla o dejar la vivienda sin asegurar.",
+  "sections": [
+    [
+      "Una puerta que no encaja no siempre tiene el bombín roto",
+      "El bombín o cilindro (Schließzylinder) es donde introduces la llave. La cerradura de embutir (Einsteckschloss), el pestillo y la pieza del marco que lo recibe tienen otras funciones. Una puerta que no permanece cerrada puede presentar un problema de ajuste, de las piezas de cierre o del propio marco. No se puede determinar la causa únicamente por teléfono.",
+      "Si el problema ya se había manifestado, describe lo que viste: la puerta roza, no encaja o se vuelve a abrir. No hagas pruebas que puedan dejarte fuera ni fuerces el mecanismo."
+    ],
+    [
+      "¿Es la puerta del piso o el portal del edificio?",
+      "En una vivienda alquilada, avisa al propietario o a la Hausverwaltung si la puerta presenta una avería. Si es el portal comunitario, es especialmente importante que la administración coordine la revisión, pues el acceso afecta a otros vecinos.",
+      "Si no puedes asegurar la vivienda y la administración no responde, pide una valoración de la situación. Explica si puedes esperar dentro, si la puerta está bloqueada o si se necesita recuperar el acceso. No confundas esos casos."
+    ],
+    [
+      "Cómo explicar la avería en alemán",
+      "Puedes escribir: «Meine Wohnungstür schließt nicht richtig. Sie bleibt nicht zu. Ich kann die Wohnung betreten, aber ich kann die Tür nicht sicher schließen.» Significa que puedes entrar, pero que la puerta no se cierra de forma segura.",
+      "Si se trata del portal, sustituye Wohnungstür por Haustür. Añade la dirección y el piso, y pregunta quién debe autorizar el trabajo si no eres la persona responsable del inmueble."
+    ],
+    [
+      "Pide un presupuesto para la reparación indicada",
+      "Pregunta si la visita es para diagnosticar, reparar o sustituir una pieza concreta. El precio de una apertura sencilla no es un presupuesto para reparar una cerradura averiada. Solicita el total con desplazamiento, IVA, mano de obra y material, si hace falta.",
+      "En Trust acordamos los trabajos y las piezas antes de realizarlos. Si el cilindro funciona y el problema está en otro componente, cambiarlo sin diagnóstico puede ser un gasto innecesario. Confirma la solución y su precio antes de dar tu autorización."
+    ]
+  ],
+  "sources": [
+    [
+      "Policía alemana: seguridad de puertas, guía Sicher wohnen (en alemán)",
+      "https://www.polizei-beratung.de/fileadmin/Medien/001-BR-Sicher-wohnen.pdf"
+    ],
+    [
+      "Verbraucherzentrale: contratación y precios de cerrajeros (en alemán)",
+      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687"
+    ]
+  ],
+  "related": [
+    "Si te has quedado fuera de una WG, consulta esta guía",
+    "/es/guias/puerta-piso-compartido-berlin/"
+  ]
+},
+  "pt/guias/chave-nao-gira-berlim": {
+  "parent": "pt/chaveiro-berlim",
+  "title": "A chave não gira na fechadura em Berlim: o que fazer?",
+  "h1": "A chave não gira na fechadura da porta em Berlim: o que fazer?",
+  "description": "A chave entra, mas não gira? Saiba o que informar ao chaveiro ou serralheiro em Berlim, quando pedir uma avaliação e como combinar o preço da visita.",
+  "published": "2026-12-21",
+  "label": "Guia prático de chaveiro",
+  "guideHeading": "Guias de chaveiro e serralheiro em Berlim",
+  "back": "Chaveiro de emergência em Berlim",
+  "sourceLabel": "Informações de referência",
+  "intro": "Você chega ao apartamento em Berlim, coloca a chave na fechadura e ela não gira como de costume. Não aplique força: uma chave presa ou partida pode tornar o problema maior. A situação pode exigir avaliação do cilindro, da fechadura ou do alinhamento da porta, e não necessariamente a troca de todas as peças.",
+  "sections": [
+    [
+      "Primeiro, diga exatamente o que aconteceu",
+      "A chave é a de uso habitual ou uma cópia recente? Ela entra normalmente, mas para antes de girar? A porta já estava fechada à chave quando o problema apareceu? São perguntas úteis para explicar a situação ao chaveiro, no Brasil, ou serralheiro, termo comum em Portugal.",
+      "Se você ainda está dentro e a porta funciona mal, evite sair e fechar a porta apenas para testar. Se ficou do lado de fora, informe isso logo no primeiro contacto. Não introduza ferramentas ou substâncias no cilindro sem orientação técnica."
+    ],
+    [
+      "O cilindro e a fechadura não são a mesma peça",
+      "O cilindro, também chamado canhão em Portugal, é a peça onde se insere a chave. O mecanismo de fecho da porta, por sua vez, pode ter uma avaria diferente. Se não for possível identificar a causa com segurança, peça uma avaliação profissional.",
+      "Se a chave é comum ao prédio e ao apartamento, entre em contacto com a Hausverwaltung antes de encomendar alterações no sistema colectivo. Informe também se a porta pertence a um alojamento, residência de estudantes ou imóvel arrendado."
+    ],
+    [
+      "Frase útil para pedir ajuda em alemão",
+      "Pode escrever: «Der Schlüssel lässt sich nicht drehen. Ich bin [vor der Wohnungstür / in der Wohnung]. Können Sie mir sagen, was die Anfahrt und die Prüfung kosten?» A mensagem explica que a chave não gira, indica se está fora ou dentro e pede o preço do deslocamento e da avaliação.",
+      "Acrescente a morada completa, incluindo o código postal e a entrada. Caso os documentos estejam dentro do apartamento, avise antes para combinar como confirmar a autorização de acesso."
+    ],
+    [
+      "Peça o valor para a situação real",
+      "O preço de abrir uma porta simplesmente fechada não é necessariamente o mesmo de uma porta trancada ou de uma fechadura avariada. Na Trust, o valor de abertura diurna a partir de 59 € aplica-se à porta apenas fechada, com IVA; o deslocamento e o valor total são combinados antecipadamente.",
+      "Peça que indiquem separadamente a abertura, a eventual reparação, a peça e a montagem. Se for necessária uma substituição, autorize-a só depois de compreender qual peça será trocada e quanto vai pagar. Peça a fatura do serviço acordado."
+    ]
+  ],
+  "sources": [
+    [
+      "Polícia alemã: componentes e segurança das portas (em alemão)",
+      "https://www.polizei-beratung.de/fileadmin/Medien/001-BR-Sicher-wohnen.pdf"
+    ],
+    [
+      "Verbraucherzentrale: contratação de chaveiros (em alemão)",
+      "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/schluesseldienste-so-schuetzen-sie-sich-vor-ueberzogen-hohen-rechnungen-6687"
+    ]
+  ],
+  "related": [
+    "Se perdeu a chave do prédio, veja o que comunicar à administração",
+    "/pt/guias/perdi-chave-predio-berlim/"
+  ]
+}
 };

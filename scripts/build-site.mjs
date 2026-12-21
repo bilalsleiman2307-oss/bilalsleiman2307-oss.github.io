@@ -41,8 +41,9 @@ function walk(dir) {
 walk(root);
 // Explicitly register scheduled guide routes even on a fresh checkout.
 const durationGuideSlug = "ratgeber/dauer-tueroeffnung";
+const securityGuideSlug = "ratgeber/zusatzschloss-vergleich";
 if (!allIndexes.includes(durationGuideSlug)) allIndexes.splice(allIndexes.indexOf("ratgeber") + 1, 0, durationGuideSlug);
-for (const slug of [...internationalSlugs, ...Object.keys(internationalGuides)]) if (!allIndexes.includes(slug)) allIndexes.push(slug);
+for (const slug of [securityGuideSlug, ...internationalSlugs, ...Object.keys(internationalGuides)]) if (!allIndexes.includes(slug)) allIndexes.push(slug);
 const newDistrictSlugs = [
   "schlüsseldienst-tiergarten", "schlüsseldienst-tegel", "schlüsseldienst-wittenau", "schlüsseldienst-hellersdorf", "schlüsseldienst-hohenschoenhausen",
   "schlüsseldienst-lichterfelde", "schlüsseldienst-mariendorf", "schlüsseldienst-britz", "schlüsseldienst-adlershof", "schlüsseldienst-westend",
@@ -199,6 +200,7 @@ const labels = {
   "schlosswechsel-berlin-schlösser-schnell-sicher-wechseln":"Schlosswechsel Berlin",
   "sicherheitstechnik-berlin-einbruchschutz-vom-profi":"Sicherheitstechnik & Einbruchschutz Berlin",
   "schlüsseldienst-berlin-türöffnung-notdienst-24h":"Schlüsseldienst Berlin – Türöffnung & Notdienst 24h",
+  "zusatzschloss-vergleich":"Zusatzschloss, Stangenschloss oder Panzerriegel?",
   "tuer-zugefallen-berlin":"Tür zugefallen in Berlin", "schluesseldienst-kosten-berlin":"Schlüsseldienst Kosten Berlin",
   "schluessel-verloren-berlin":"Schlüssel verloren in Berlin", "tuer-zugefallen-wedding":"Tür zugefallen in Wedding",
   "schluessel-verloren-gesundbrunnen":"Schlüssel verloren in Gesundbrunnen", "tuer-zugefallen-pankow":"Tür zugefallen in Pankow",
@@ -206,6 +208,7 @@ const labels = {
 };
 
 const titleOverrides = {
+  [securityGuideSlug]: "Zusatzschloss, Stangenschloss oder Panzerriegel? Vergleich",
   "ratgeber/dauer-tueroeffnung": "Wie lange dauert eine Türöffnung? Anfahrt & Öffnungszeit",
   "ratgeber/schluesseldienst-preis-vor-ort": "Schlüsseldienst verlangt mehr als vereinbart – was tun?",
   "": "Schlüsseldienst Berlin 24/7 | Türöffnung ab 59 €",
@@ -237,6 +240,7 @@ const titleOverrides = {
 };
 
 const descriptionOverrides = {
+  [securityGuideSlug]: "Welcher zusätzliche Türschutz passt zu Ihrer Wohnungstür? Unterschiede zwischen Zusatzschloss, Stangenschloss und Panzerriegel sowie Fragen vor der Montage in Berlin.",
   "ratgeber/dauer-tueroeffnung": "Wie lange dauert eine Türöffnung in Berlin? Anfahrt, Zugangsprüfung und Öffnungszeit unterscheiden. Tipps für eine realistische Zeitplanung.",
   "ratgeber/schluesseldienst-preis-vor-ort": "Was tun, wenn der Schlüsseldienst vor Ort mehr verlangt als am Telefon vereinbart? Festpreis, Zusatzarbeiten und Rechnung richtig prüfen.",
   "": `Schlüsseldienst Berlin: Türöffnung ab 59 €, 24/7 erreichbar und in 10–30 Minuten vor Ort. Festpreis vor der Anfahrt am Telefon klären. Jetzt anrufen.`,
@@ -512,7 +516,7 @@ function faq(slug) {
 }
 
 function baseFaq(slug) {
-  if (slug === "ratgeber/schluesseldienst-preis-vor-ort" || slug === durationGuideSlug) return [];
+  if (slug === "ratgeber/schluesseldienst-preis-vor-ort" || slug === durationGuideSlug || slug === securityGuideSlug) return [];
   if (slug === "ratgeber" || slug === "leistung" || slug === "impressum" || canonicalRoutes.has(slug)) return [];
   if (priorityDistrictPages[slug]) return priorityDistrictPages[slug].faqs;
   if (districtEnhancements[slug]?.faqs) return districtEnhancements[slug].faqs;
@@ -620,7 +624,7 @@ function relatedDistricts(slug) {
 function internalLinkList(slug) {
   const contextualLinks = slug === "leistung/öffnung-bei-zugefallenen-türen"
     ? [["/ratgeber/tuer-zugefallen-berlin/", "Ratgeber: Tür zugefallen"]]
-    : [];
+    : slug === "leistung/montage-von-sicherheitsschlösser" ? [["/ratgeber/zusatzschloss-vergleich/", "Zusatzschloss, Stangenschloss und Panzerriegel vergleichen"]] : [];
   return [...contextualLinks, ...priorityLinks]
     .filter(([href]) => href !== `/${slug}/`)
     .slice(0, 6)
@@ -629,6 +633,12 @@ function internalLinkList(slug) {
 }
 
 const pageDetails = {
+  "schlüsseldienst-treptow": ["Türöffnung im Berliner Südosten: Welche Adresse und welche Tür?", "Wenn Sie im Bezirk Treptow-Köpenick Hilfe benötigen, nennen Sie den tatsächlichen Ortsteil. Grünau liegt an der Dahme; bei einem Grundstück oder einem Haus mit mehreren Zugängen hilft die genaue Zufahrt sowie die Hausnummer.", "Klären Sie am Telefon, ob Sie vor dem Grundstück, vor dem Hauseingang oder vor der Wohnungstür stehen. Für die bezeichnete Tür stimmen wir Anfahrt, Türzustand und Gesamtpreis vor Beginn ab."],
+  "schlüsseldienst-spandau": [
+    "Ausgesperrt in Spandau: Türöffnung und Anfahrt vorher klären",
+    "Ob in der Altstadt rund um den Markt oder in einem Wohnhaus nahe der Havel: Nennen Sie uns die vollständige Adresse und bei mehreren Hofeingängen den richtigen Aufgang. Kommen Sie bereits ins Haus oder stehen Sie noch vor der Haustür? Das sind unterschiedliche Zugangssituationen.",
+    "Fragen Sie für die beschriebene Tür nach dem Gesamtpreis einschließlich Anfahrt, Mehrwertsteuer und möglichen Zuschlägen. Ist das Schloss defekt oder die Tür verriegelt, sagen Sie das gleich. Wir besprechen die voraussichtliche Anfahrt und den passenden Auftrag vor der Fahrt."
+  ],
   "schlüsseldienst-charlottenburg": [
     "Ausgesperrt in Charlottenburg – welche Tür ist zu?",
     "Sie stehen vor dem Haus und der Wohnungsschlüssel liegt drinnen? Prüfen Sie zuerst, ob Ihnen jemand im Haus die Haustür öffnen kann. Dann können wir am Telefon gleich die Öffnung der Wohnungstür besprechen. Falls auch der Hauseingang verschlossen bleibt, klären wir vor der Anfahrt, wie Sie ins Haus kommen und welche Kosten dafür anfallen.",
@@ -660,7 +670,7 @@ const pageDetails = {
   "schlüsseldienst-tegel": ["Schlüsselhilfe von Alt-Tegel bis zum Borsighafen", "Rund um Alt-Tegel, Greenwichpromenade und Borsigwerke treffen ältere Haustüren auf moderne Wohnanlagen. Eine genaue Beschreibung von Schloss und Beschlag erleichtert die Vorbereitung.", "Ob die Tür nur zugefallen oder verriegelt ist, entscheidet über das Vorgehen. Die Anfahrt wird anhand der vollständigen Adresse und der aktuellen Verkehrslage eingeordnet."],
   "schlüsseldienst-wittenau": ["Schlüsseldienst für Wittenauer Wohnlagen", "Zwischen Rathaus Reinickendorf, Oranienburger Straße und den Wohnanlagen am Wilhelmsruher Damm sind Aufgang, Hausnummer und Etage für eine gezielte Anfahrt wichtig.", "Teilen Sie uns mit, ob ein Schlüssel innen steckt oder sich der Zylinder nicht drehen lässt. Zusatzarbeiten und Material erfolgen nur nach einer neuen, eindeutigen Vereinbarung."],
   "schlüsseldienst-hellersdorf": ["Türöffnung in Hellersdorf ohne unnötige Umwege", "Große Wohnanlagen rund um Helle Mitte, Neue Grottkauer Straße und Kaulsdorf-Nord besitzen oft mehrere Aufgänge. Klingelname, Etage und Hauseingang gehören deshalb zur Einsatzangabe.", "Eine nur zugefallene Tür öffnen wir ohne Beschädigung. Bei Verriegelung oder Defekt werden Schloss, Zylinder und Beschlag geprüft, bevor die Methode festgelegt wird."],
-  "schlüsseldienst-hohenschoenhausen": ["Hilfe für Türen in Hohenschönhausen", "Von Alt-Hohenschönhausen bis zu den Wohnquartieren am Prerower Platz unterscheiden sich Gebäudestruktur und Schließtechnik deutlich. Der richtige Aufgang verkürzt die Suche vor Ort.", "Beschreiben Sie Tür, Verriegelung und einen eventuell innen steckenden Schlüssel. Vor der Ausführung bestätigen wir den vereinbarten Preis und prüfen die Zugangsberechtigung."],
+  "schlüsseldienst-hohenschoenhausen": ["Hilfe für Türen in Hohenschönhausen", "Von Alt-Hohenschönhausen bis zu den Wohnquartieren am Prerower Platz unterscheiden sich Gebäudestruktur und Schließtechnik. Wenn Sie in Wartenberg Hilfe benötigen, nennen Sie Straße und Postleitzahl statt nur den S-Bahnhof Wartenberg; bei Hofgebäuden zusätzlich den erreichbaren Eingang.", "Beschreiben Sie Tür, Verriegelung und einen eventuell innen steckenden Schlüssel. Vor der Ausführung bestätigen wir den vereinbarten Preis und prüfen die Zugangsberechtigung."],
   "schlüsseldienst-lichterfelde": ["Tür- und Schlüsselservice in Lichterfelde", "Lichterfelde umfasst Gründerzeitvillen, Einfamilienhäuser und größere Wohnanlagen rund um den Kranoldplatz. Haustür, Gartenzugang und Wohnungstür können getrennte Schließungen besitzen.", "Nennen Sie beim Anruf die tatsächlich betroffene Tür und sichtbare Sicherungen. Ein Zylinder- oder Schlosswechsel wird separat angeboten und nicht automatisch ausgeführt."],
   "schlüsseldienst-mariendorf": ["Türöffnung rund um Alt-Mariendorf", "Zwischen Alt-Mariendorf, Britzer Straße und den Wohngebieten am Volkspark gibt es Mehrfamilienhäuser, Reihenhäuser und Gewerbeobjekte mit verschiedenen Zugangssituationen.", "Wir klären, ob die Tür zugefallen, abgeschlossen oder technisch blockiert ist. Bei größeren Anlagen helfen Aufgang, Hoflage und ein genauer Treffpunkt bei der Anfahrt."],
   "schlüsseldienst-britz": ["Schlüsselnotdienst für Britzer Häuser und Wohnungen", "Britz verbindet Altbauten, Siedlungshäuser und große Wohnanlagen rund um den Britzer Garten und die Hufeisensiedlung. Entsprechend verschieden sind Türen und Schließsysteme.", "Eine präzise Schilderung verhindert falsche Annahmen zum Aufwand. Festpreis, Anfahrt und erkennbare Besonderheiten werden am Telefon besprochen, bevor wir losfahren."],
@@ -751,6 +761,60 @@ function headingHtml(keyword) {
 }
 
 const guideArticles = {
+  "ratgeber/zusatzschloss-vergleich": {
+  "h1": "Zusatzschloss, Stangenschloss oder Panzerriegel – was passt zur Wohnungstür?",
+  "intro": "Sie möchten Ihre Wohnungstür in Berlin besser sichern, ohne gleich die ganze Tür auszutauschen? Ein Zusatzschloss, ein Stangenschloss und ein Panzerriegel sind keine austauschbaren Produkte. Entscheidend sind der Zustand Ihrer Tür, die verfügbare Fläche, der Rahmen und die Bedienung im Alltag. Lassen Sie die Tür zuerst als Ganzes beurteilen.",
+  "published": "2026-12-21",
+  "sections": [
+    [
+      "Zusatzschloss mit Sperrbügel: zusätzlicher Verschlusspunkt",
+      "Ein Türzusatzschloss ergänzt das vorhandene Hauptschloss. Ein Modell mit Sperrbügel kann zusätzlich ermöglichen, die Tür einen Spalt weit zu öffnen, ohne sie ganz freizugeben. Für eine Wohnungstür, an der der Platz begrenzt ist, kann dies eine interessante Lösung sein. Wie sinnvoll sie ist, hängt auch von Rahmen und Türblatt ab.",
+      "Beispiel: Sie möchten tagsüber an der Tür mit Besuchern sprechen, ohne sie vollständig zu öffnen. Dann ist die Bedienbarkeit eines Sperrbügels wichtiger als möglichst viele zusätzliche Verriegelungspunkte. Prüfen lassen sollten Sie trotzdem den Zustand des vorhandenen Schlosses und des Beschlags."
+    ],
+    [
+      "Stangenschloss: vertikale Sicherung",
+      "Bei einem Stangenschloss wird die zusätzliche Verriegelung über Stangen in vertikaler Richtung geführt. Die Ausführung muss zum Türblatt, Rahmen, Boden- und oberen Anschluss passen. Gerade bei älteren oder profilierten Türen ist vor der Auswahl zu prüfen, ob genügend geeignete Fläche für die Bauteile vorhanden ist.",
+      "Diese Lösung lohnt sich als Beratungsthema, wenn eine seitliche Zusatzsicherung konstruktiv nicht ohne Weiteres passt oder eine vertikale Verriegelung gewünscht ist. Sie ist nicht automatisch für jede Altbautür geeignet."
+    ],
+    [
+      "Panzerriegel oder Querriegelschloss: Sicherung über die Türbreite",
+      "Ein Querriegelschloss sichert eine geeignete Tür quer über das Türblatt mit Verriegelung an beiden Seiten. Es benötigt Platz auf der Innenseite und tragfähige Anschlussbereiche. Bei einer Tür mit Glaseinsatz, besonderen Verzierungen oder einem empfindlichen Rahmen sollte erst geklärt werden, ob die Konstruktion dafür geeignet ist.",
+      "Ein breiter Riegel ist kein Ersatz für ein intaktes Hauptschloss. Die Polizeiliche Kriminalprävention empfiehlt, Türblatt, Rahmen, Beschlag und Verriegelung zusammen zu betrachten und Nachrüstungen fachgerecht planen zu lassen."
+    ],
+    [
+      "Vergleich vor der Montage: Platz, Nutzung und Aufwand",
+      "Zusatzschloss: zusätzlicher Verschlusspunkt, abhängig von seitlichem Platz und Rahmen. Stangenschloss: vertikale Sicherung, abhängig von den oberen und unteren Anschlüssen. Querriegel: Sicherung über die Türbreite, abhängig von geeigneter Türfläche und beidseitiger Befestigung. Der konkrete Montageaufwand lässt sich erst nach Prüfung der Tür einschätzen.",
+      "Wer in einer Mietwohnung wohnt, sollte vor Eingriffen an Tür und Rahmen die Zustimmung bzw. Vorgaben der Vermieterseite klären. Bei Türen mit besonderen Brandschutz- oder Fluchtweganforderungen ist die technische Eignung vor jeder Änderung zu prüfen. Sicherheit darf die sichere Nutzung von innen nicht beeinträchtigen."
+    ],
+    [
+      "Was gehört in eine Anfrage an den Schlüsseldienst?",
+      "Beschreiben Sie das Ziel: zusätzlicher Schutz, defektes vorhandenes Schloss oder Ersatz einer bestehenden Sicherung. Ein Übersichtsbild der Türinnenseite, Angaben zum Türmaterial und zum vorhandenen Beschlag helfen bei der Vorbereitung; versenden Sie keine detaillierten Fotos von Schlüsselprofilen oder vertraulichen Zugangsdaten.",
+      "Lassen Sie sich Material, Montageumfang und Gesamtpreis getrennt erklären. Wenn nur der Schließzylinder defekt ist, kann ein passender Zylinderwechsel genügen. Trust klärt vor der Beauftragung, welche Arbeit an der vorhandenen Tür möglich ist und welche Komponenten angeboten werden können."
+    ]
+  ],
+  "source": [
+    "https://www.polizei-beratung.de/fileadmin/Medien/001-BR-Sicher-wohnen.pdf",
+    "Polizeiliche Kriminalprävention: Sicher wohnen (Abschnitt Türen)"
+  ],
+  "link": [
+    "/leistung/montage-von-sicherheitsschlösser/",
+    "Sicherheitsschloss und Montage anfragen"
+  ],
+  "related": [
+    [
+      "/leistung/sicherheitstechnik-berlin-einbruchschutz-vom-profi/",
+      "Einbruchschutz für Berliner Türen"
+    ],
+    [
+      "/leistung/schlosswechsel-berlin-schlösser-schnell-sicher-wechseln/",
+      "Schloss- und Zylinderwechsel"
+    ],
+    [
+      "/schlüsseldienst-berlin-preise/",
+      "Preisabsprache"
+    ]
+  ]
+},
   "ratgeber/dauer-tueroeffnung": {
     h1: "Wie lange dauert eine Türöffnung in Berlin?",
     intro: "Wenn der Schlüsseldienst in 15 Minuten da ist, bedeutet das nicht, dass die Tür in 15 Minuten offen ist. Zur Anfahrt kommen die Prüfung der Zugangsberechtigung und die eigentliche Öffnungszeit hinzu. Eine nur zugefallene Tür ist oft schnell geöffnet; bei einer verriegelten oder defekten Tür kann es länger dauern.",
@@ -890,7 +954,7 @@ function guideArticleContent(slug, faqs) {
   const article = guideArticles[slug];
   if (!article) return guideIndexContent();
   if (article.published) {
-    return `<article><section class="page-hero compact"><div class="container"><h1>${esc(article.h1)}</h1><p class="article-meta">Veröffentlicht am <time datetime="${article.published}">${new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(article.published))}</time></p><p>${esc(article.intro)}</p></div></section><section><div class="container international-copy">${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${esc(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}<h2>Weitere Informationen</h2><p><a href="/schlüsseldienst-berlin-preise/">Preise für Türöffnungen</a> · <a href="/ratgeber/tuer-zugefallen-berlin/">Was tun, wenn die Tür zugefallen ist?</a> · <a href="/schlüssel-steckt-innen-tür-zu/">Schlüssel steckt innen</a></p><p>Weiterführende Verbraucherinformation: <a href="${esc(article.source[0])}" rel="noopener noreferrer">${esc(article.source[1])}</a>.</p><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${contactCta}</article>`;
+    return `<article><section class="page-hero compact"><div class="container"><h1>${esc(article.h1)}</h1><p class="article-meta">Veröffentlicht am <time datetime="${article.published}">${new Intl.DateTimeFormat("de-DE", { dateStyle: "long", timeZone: "UTC" }).format(new Date(article.published))}</time></p><p>${esc(article.intro)}</p></div></section><section><div class="container international-copy">${article.sections.map(([heading, ...paragraphs]) => `<section><h2>${esc(heading)}</h2>${paragraphs.map(text => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}<h2>Weitere Informationen</h2><p>${article.related ? article.related.map(([href,label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join(" · ") : `<a href="/schlüsseldienst-berlin-preise/">Preise für Türöffnungen</a> · <a href="/ratgeber/tuer-zugefallen-berlin/">Was tun, wenn die Tür zugefallen ist?</a> · <a href="/schlüssel-steckt-innen-tür-zu/">Schlüssel steckt innen</a>`}</p><p>${article.related ? "Weiterführende Fachinformation" : "Weiterführende Verbraucherinformation"}: <a href="${esc(article.source[0])}" rel="noopener noreferrer">${esc(article.source[1])}</a>.</p><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${contactCta}</article>`;
   }
   return `<article><section class="page-hero compact"><div class="container"><span class="eyebrow">Ratgeber</span><h1>${esc(article.h1)}</h1><p>${esc(article.intro)}</p></div></section><section><div class="container"><div class="grid-3 service-cards-clean">${article.sections.map(([heading, ...paragraphs]) => `<section class="card service-card-clean"><h2>${esc(heading)}</h2>${paragraphs.map((text) => `<p>${esc(text)}</p>`).join("")}</section>`).join("")}</div><div class="review-actions"><a class="button button-primary" href="${article.link[0]}">${esc(article.link[1])}</a><a class="button button-secondary" href="/ratgeber/">Alle Ratgeber</a></div></div></section>${localHelp(slug)}${faqSection(slug, article.h1, faqs)}${contactCta}</article>`;
 }
@@ -1050,7 +1114,7 @@ function internationalReviewsSection(config) {
 function internationalGuideLinks(config) {
   const links = Object.entries(internationalGuides).filter(([, guide]) => internationalPages[guide.parent] === config);
   if (!links.length) return "";
-  return `<section class="section-soft"><div class="container international-copy"><h2>${esc(links[0][1].guideHeading)}</h2><ul>${links.map(([slug, guide]) => `<li><a href="/${slug}/">${esc(guide.h1)}</a></li>`).join("")}</ul></div></section>`;
+  return `<section class="section-soft"><div class="container international-copy"><h2>${esc(({en:"Practical locksmith guides for Berlin",es:"Guías de cerrajería y acceso en Berlín","pt-BR":"Guias de chaveiro e serralheiro em Berlim"})[config.lang] || links[0][1].guideHeading)}</h2><ul>${links.map(([slug, guide]) => `<li><a href="/${slug}/">${esc(guide.h1)}</a></li>`).join("")}</ul></div></section>`;
 }
 
 function renderInternationalGuide(slug, guide) {
@@ -1067,7 +1131,7 @@ function renderInternationalGuide(slug, guide) {
   const navigation = headerFor(config, guide.parent).replaceAll('href="#', `href="${parent}#`);
   const pageFooter = footerFor(config).replaceAll('href="#', `href="${parent}#`);
   const date = new Intl.DateTimeFormat(config.lang, {dateStyle:"long",timeZone:"UTC"}).format(new Date(guide.published));
-  const content = `<article><section class="page-hero compact"><div class="container"><p>${esc(guide.label)}</p><h1>${esc(guide.h1)}</h1><p class="article-meta"><time datetime="${guide.published}">${esc(date)}</time> · Trust Schlüsseldienst Berlin</p><p>${esc(guide.intro)}</p></div></section><section><div class="container international-copy">${guide.sections.map(([heading,...paragraphs])=>`<section><h2>${esc(heading)}</h2>${paragraphs.map(p=>`<p>${esc(p)}</p>`).join("")}</section>`).join("")}<h2>${esc(guide.sourceLabel)}</h2><ul>${guide.sources.map(([label,href])=>`<li><a href="${esc(href)}" rel="noopener noreferrer">${esc(label)}</a></li>`).join("")}</ul><p><a href="${parent}">${esc(guide.back)}</a> · <a href="${parent}#prices">${esc(config.nav.prices)}</a></p></div></section><section><div class="container"><div class="cta-panel"><div><h2>${esc(config.ctaTitle)}</h2><p>${esc(config.ctaText)}</p></div><div class="cta-actions"><a class="button button-primary" href="${internationalPhone}">${schemaPhone}</a><a class="button button-whatsapp" href="${internationalWhatsApp(config)}">${esc(config.whatsapp.buttonText ?? "WhatsApp")}</a></div></div></div></section></article>`;
+  const content = `<article><section class="page-hero compact"><div class="container"><p>${esc(guide.label)}</p><h1>${esc(guide.h1)}</h1><p class="article-meta"><time datetime="${guide.published}">${esc(date)}</time> · Trust Schlüsseldienst Berlin</p><p>${esc(guide.intro)}</p></div></section><section><div class="container international-copy">${guide.sections.map(([heading,...paragraphs])=>`<section><h2>${esc(heading)}</h2>${paragraphs.map(p=>`<p>${esc(p)}</p>`).join("")}</section>`).join("")}<h2>${esc(guide.sourceLabel)}</h2><ul>${guide.sources.map(([label,href])=>`<li><a href="${esc(href)}" rel="noopener noreferrer">${esc(label)}</a></li>`).join("")}</ul><p><a href="${parent}">${esc(guide.back)}</a> · <a href="${parent}#prices">${esc(config.nav.prices)}</a></p>${guide.related ? `<p><a href="${esc(guide.related[1])}">${esc(guide.related[0])}</a></p>` : ""}</div></section><section><div class="container"><div class="cta-panel"><div><h2>${esc(config.ctaTitle)}</h2><p>${esc(config.ctaText)}</p></div><div class="cta-actions"><a class="button button-primary" href="${internationalPhone}">${schemaPhone}</a><a class="button button-whatsapp" href="${internationalWhatsApp(config)}">${esc(config.whatsapp.buttonText ?? "WhatsApp")}</a></div></div></div></section></article>`;
   return `<!doctype html><html lang="${config.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(guide.title)}</title><meta name="description" content="${esc(guide.description)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="${url}">${openGraphTags({...guide,ogLocale:config.ogLocale},url,true).replace('content="website"','content="article"')}<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/css/styles.css?v=${styleVersion}"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@graph":graph})}</script></head><body class="international-page">${navigation}<main><nav class="breadcrumb" aria-label="${esc(config.nav.home)}"><div class="container"><a href="${parent}">${esc(guide.back)}</a><span aria-hidden="true">›</span><span aria-current="page">${esc(guide.h1)}</span></div></nav>${content}</main>${pageFooter}<script src="/assets/js/main.js?v=${version}" defer></script></body></html>`;
 }
 

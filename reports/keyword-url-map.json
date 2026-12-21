@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "mappings": [
     {
       "primaryKeyword": "Schlüsseldienst Berlin",
       "intent": "lokal-kommerziell: Schlüsseldienst in Berlin auswählen und direkt kontaktieren",
       "preferredUrl": "/",
       "pageGroup": "home",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Your key turns, but your Berlin flat door won't lock",
+      "intent": "informational: praktische Hilfe in en",
+      "preferredUrl": "/en/guides/key-turns-door-will-not-lock-berlin/",
+      "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
     {
@@ -27,6 +34,13 @@
       "intent": "lokal-transaktional: Schlüsseldienst Berlin in es",
       "preferredUrl": "/es/cerrajero-berlin/",
       "pageGroup": "service",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "La puerta de tu piso en Berlín no se queda cerrada: ¿cerrajero o administración?",
+      "intent": "informational: praktische Hilfe in es",
+      "preferredUrl": "/es/guias/puerta-no-queda-cerrada-berlin/",
+      "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
     {
@@ -100,6 +114,13 @@
       "contentStatus": "eigenständige Suchintention"
     },
     {
+      "primaryKeyword": "A chave não gira na fechadura da porta em Berlim: o que fazer?",
+      "intent": "informational: praktische Hilfe in pt-BR",
+      "preferredUrl": "/pt/guias/chave-nao-gira-berlim/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
       "primaryKeyword": "Perdi a chave do prédio em Berlim: e agora?",
       "intent": "informational: praktische Hilfe in pt-BR",
       "preferredUrl": "/pt/guias/perdi-chave-predio-berlim/",
@@ -145,6 +166,13 @@
       "primaryKeyword": "Tür zugefallen in Berlin",
       "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
       "preferredUrl": "/ratgeber/tuer-zugefallen-berlin/",
+      "pageGroup": "guide",
+      "contentStatus": "eigenständige Suchintention"
+    },
+    {
+      "primaryKeyword": "Zusatzschloss, Stangenschloss oder Panzerriegel?",
+      "intent": "informational: Problem, Kosten oder nächste Schritte verstehen",
+      "preferredUrl": "/ratgeber/zusatzschloss-vergleich/",
       "pageGroup": "guide",
       "contentStatus": "eigenständige Suchintention"
     },
@@ -538,7 +566,7 @@
       "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Spandau",
       "preferredUrl": "/schlüsseldienst-spandau/",
       "pageGroup": "Einsatzgebiet",
-      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
     },
     {
       "primaryKeyword": "Schlüsseldienst Staaken",
@@ -580,7 +608,7 @@
       "intent": "lokal-transaktional: Schlüsseldienst und Türöffnung in Treptow",
       "preferredUrl": "/schlüsseldienst-treptow/",
       "pageGroup": "Einsatzgebiet",
-      "contentStatus": "zusätzliche Originalinformationen erforderlich"
+      "contentStatus": "lokale Strukturinformationen vorhanden; weitere Originalinformationen sinnvoll"
     },
     {
       "primaryKeyword": "Schlüsseldienst Wannsee",

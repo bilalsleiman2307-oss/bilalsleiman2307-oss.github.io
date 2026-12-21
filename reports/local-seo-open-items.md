@@ -1,6 +1,6 @@
 # Offene lokale Originalinformationen
 
-Stand: 2026-12-18
+Stand: 2026-12-21
 
 Die folgenden bestehenden Einsatzgebietsseiten bleiben indexierbar und technisch erreichbar. Für eine weitere inhaltliche Vertiefung fehlen im Repository jedoch überprüfbare eigene Einsatzfotos, dokumentierte Türsituationen oder andere originale Unternehmensinformationen. Deshalb wurden keine Einsätze, Straßen-Erfahrungen oder Niederlassungen erfunden.
 
@@ -23,11 +23,9 @@ Die folgenden bestehenden Einsatzgebietsseiten bleiben indexierbar und technisch
 - /schlüsseldienst-rahnsdorf/ — Schlüsseldienst Rahnsdorf
 - /schlüsseldienst-rudow/ — Schlüsseldienst Rudow
 - /schlüsseldienst-schoeneberg/ — Schlüsseldienst Schöneberg
-- /schlüsseldienst-spandau/ — Schlüsseldienst Spandau
 - /schlüsseldienst-staaken/ — Schlüsseldienst Staaken
 - /schlüsseldienst-steglitz/ — Schlüsseldienst Steglitz
 - /schlüsseldienst-tempelhof/ — Schlüsseldienst Tempelhof
-- /schlüsseldienst-treptow/ — Schlüsseldienst Treptow
 - /schlüsseldienst-wannsee/ — Schlüsseldienst Wannsee
 - /schlüsseldienst-weißensee/ — Schlüsseldienst Weißensee
 - /schlüsseldienst-wilmersdorf/ — Schlüsseldienst Wilmersdorf
