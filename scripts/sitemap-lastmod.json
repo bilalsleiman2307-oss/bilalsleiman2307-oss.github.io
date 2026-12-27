@@ -1,18 +1,38 @@
 {
   "": {
-    "date": "2026-12-12",
-    "fingerprint": "5969de7e83b39f58172716eeb44242fb78d50c093d15a2dde8be88f7e48b7c31",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-25",
+    "fingerprint": "fe70642b1c0a4f9f15e98f0c538974dcf5b8e61ecaa7c61cac0cdb3d12af80ae",
+    "baseline": "290f58cb137bbf5023285d6956da9d58e5d5186b"
+  },
+  "en/guides/key-turns-door-will-not-lock-berlin": {
+    "date": "2026-12-21",
+    "fingerprint": "ea3947b0b6c9e72f71fe1a66e1d57ac1b8d2aa8a6de57135476b462955336176",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  },
+  "en/guides/lost-keys-on-public-transport-berlin": {
+    "date": "2026-12-20",
+    "fingerprint": "4c75e61d7e88165fe6a27ca46966053fd2ba7df9299cb0316c3eeafcd37c17c4",
+    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
   },
   "en/locksmith-berlin": {
-    "date": "2026-12-21",
-    "fingerprint": "5b266986c3d216cab25524982a189fe616b04eabc6391edbc4c3dd742792f5b2",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+    "date": "2026-12-27",
+    "fingerprint": "71cc9993b8cb9a5c93b0f13c61c941815e16dbbea28db6b52d410077258f8969",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "es/cerrajero-berlin": {
-    "date": "2026-12-21",
-    "fingerprint": "dd06eb7d5c28a3dde006b4462e839ccbc85f54f897d8449afa1b4990aeb57db9",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+    "date": "2026-12-27",
+    "fingerprint": "2bbdea95e273265ccae4ff3653c1a2ea942651dc529f9b958e6d0c839e6237d8",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
+  },
+  "es/guias/puerta-no-queda-cerrada-berlin": {
+    "date": "2026-12-27",
+    "fingerprint": "d2e582c47e040da694bea009d3c03d995575e5477891d7f66895b9e5713a7970",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
+  },
+  "es/guias/puerta-piso-compartido-berlin": {
+    "date": "2026-12-27",
+    "fingerprint": "352ae172eef23449448b8e416b290b22c2a3952932df4dc636b009938d3f1316",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "leistung": {
     "date": "2026-12-12",
@@ -50,14 +70,24 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "pt/chaveiro-berlim": {
-    "date": "2026-12-21",
-    "fingerprint": "888474659fb04af843d4baf275861bb75bb438aee65a0cc9e9cf015ce2281e86",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+    "date": "2026-12-27",
+    "fingerprint": "512f5a3da3551ed619cd6c2f366b524371a34af9370041027d1aa584ecf4e29b",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
+  },
+  "pt/guias/chave-nao-gira-berlim": {
+    "date": "2026-12-27",
+    "fingerprint": "204fda0f18c7b8450ab1e35d096e3ed7f83b7c1eb076e1e7988cff6ee46be307",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
+  },
+  "pt/guias/perdi-chave-predio-berlim": {
+    "date": "2026-12-27",
+    "fingerprint": "49ae891fcea56d64a0adbff580a5706e1918ef259d84a335466d43d8e676c3ac",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "ratgeber": {
-    "date": "2026-12-21",
-    "fingerprint": "ca060238d273ac8f00d3d00d94aa8e830ddd0e50dfc83a99d40c1618d30e02b6",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+    "date": "2026-12-27",
+    "fingerprint": "db27b448080daeae83ad7c011f6310e3edf350f94b7dda3e5c19719c3ebc076e",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "ratgeber/dauer-tueroeffnung": {
     "date": "2026-12-18",
@@ -84,15 +114,20 @@
     "fingerprint": "e52e13443713bcafa7c326bb584fb46708f873e66d7b6875e287512a5a6675bd",
     "baseline": "15b5d5ac49c37a83342e75112eb391f8d6c963ae"
   },
+  "ratgeber/zusatzschloss-vergleich": {
+    "date": "2026-12-21",
+    "fingerprint": "5ee3cdebf309db8322f08634b8a2a527e944c5c1d5a5d88058eddfca04f366cc",
+    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  },
   "schlüssel-steckt-innen-tür-zu": {
     "date": "2026-12-17",
     "fingerprint": "5e5fb3c9b43c91f6a0c081c51cfa717994eeedff85320e59384e3b57747dc947",
     "baseline": "df30f663aa0898cf89fa4fe43023c8eec2d9d45f"
   },
   "schlüsseldienst-adlershof": {
-    "date": "2026-12-12",
-    "fingerprint": "71a9088a850792793c310059ca71c54975187c0dff9db2611382379f204d610c",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-27",
+    "fingerprint": "b9788520fb0bece84cc5731b914b95c5fc2f9b8d4802fbad8b86249a5eff5468",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "schlüsseldienst-baumschulenweg": {
     "date": "2026-12-18",
@@ -140,9 +175,9 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "schlüsseldienst-franzoesisch-buchholz": {
-    "date": "2026-12-15",
-    "fingerprint": "45a0e2e648ed312797d10d578ef35c089f125579ec31dbd433f4a455f63deb63",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-25",
+    "fingerprint": "26f5798150b48e9d40e8d8767d5fca6f6beae998d44181df5cb23f65e5a8354f",
+    "baseline": "290f58cb137bbf5023285d6956da9d58e5d5186b"
   },
   "schlüsseldienst-friedenau": {
     "date": "2026-12-16",
@@ -150,9 +185,9 @@
     "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
   "schlüsseldienst-friedrichsfelde": {
-    "date": "2026-12-12",
-    "fingerprint": "a9ef0db46405fcaf085c0adaf31836cbb84e4f69380c82867c05895167751b19",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-27",
+    "fingerprint": "e9ad9001557489bf45d5b133540f585ffe29c0b1f95320f89a671bc62b423c43",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "schlüsseldienst-friedrichshagen": {
     "date": "2026-12-16",
@@ -168,11 +203,6 @@
     "date": "2026-12-12",
     "fingerprint": "12914e321fe228f4236a23015b084926164d250d44ab84f30368b4865645d74f",
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
-  },
-  "schlüsseldienst-gesundbrunnen": {
-    "date": "2026-12-15",
-    "fingerprint": "1ac14e346c1545d2cbb3afd73763a2f484abda41c1dff582b54bceed2d2dc43e",
-    "baseline": "a8c59f15a84cab86aa59f69fb5ff8743112fbccb"
   },
   "schlüsseldienst-grunewald": {
     "date": "2026-12-15",
@@ -289,11 +319,6 @@
     "fingerprint": "c515bef9686632969b2ff538f310ff506856dc22bf87961f6136f123da38176d",
     "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
   },
-  "schlüsseldienst-moabit": {
-    "date": "2026-12-12",
-    "fingerprint": "ef937ef636881e033f3cee76edd6f52352dd32d1ae8d8ed536b6619c5a29a545",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
-  },
   "schlüsseldienst-mueggelheim": {
     "date": "2026-12-12",
     "fingerprint": "f1199aea6757769c983c95715bad633786a2af44de4e8f1c11f3b4b6bba82e81",
@@ -315,14 +340,14 @@
     "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
   },
   "schlüsseldienst-prenzlauerberg": {
-    "date": "2026-12-15",
-    "fingerprint": "8fe81cc0a2c72b7686ce9183c50358a69e8fc1fcd3b72612daad423859c5cba9",
-    "baseline": "aae59005c482b08d9ade4f87276ada7520904c44"
+    "date": "2026-12-27",
+    "fingerprint": "16f9bbd6df079d7c69483bace9ca4c29a8709215bd4ed5500ecea640efa938e3",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "schlüsseldienst-rahnsdorf": {
-    "date": "2026-12-12",
-    "fingerprint": "a03d89dee90150dacfa8c98474c8bddeb3f49b08266e2e2d639e0fc80b20f67b",
-    "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
+    "date": "2026-12-25",
+    "fingerprint": "da0e45865105bdfd5fe8c71993f2b3204c70da780dfe118077a4842ad1d4cde4",
+    "baseline": "290f58cb137bbf5023285d6956da9d58e5d5186b"
   },
   "schlüsseldienst-reinickendorf": {
     "date": "2026-12-21",
@@ -435,48 +460,33 @@
     "baseline": "0478cf26bfac5bcf8487d96d17721e8da3a35e11"
   },
   "sitemap": {
-    "date": "2026-12-21",
-    "fingerprint": "7d42a299b655301c927addf156c85978ae423515555b65594e8566f15af548bc",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+    "date": "2026-12-27",
+    "fingerprint": "d106a1f7143e4df8490349e7c6e74da21d4e06ccd3a156c7efb6c86180de96d9",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
   "türöffnung-berlin-24h-notdienst": {
     "date": "2026-12-16",
     "fingerprint": "a3356dd35c349bf6dab2ad822d9131825d5f0304d93fc8b962a5abc5d30ea238",
     "baseline": "0e996cad0528282e32bc218e50d288f94382e9cb"
   },
-  "en/guides/lost-keys-on-public-transport-berlin": {
-    "date": "2026-12-20",
-    "fingerprint": "4c75e61d7e88165fe6a27ca46966053fd2ba7df9299cb0316c3eeafcd37c17c4",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  "ratgeber/transponder-studentenwohnheim-verloren-berlin": {
+    "date": "2026-12-27",
+    "fingerprint": "cee541580284c70b5c600213c6bddcc9dcb7adf09c5ae764136ecc33d2d15a24",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
-  "es/guias/puerta-piso-compartido-berlin": {
-    "date": "2026-12-20",
-    "fingerprint": "71123bd9af3580cef4f0e13c526378397b4151f2d8d6389b3802589059e01a51",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  "en/guides/locked-out-student-residence-berlin": {
+    "date": "2026-12-27",
+    "fingerprint": "94ef67001d2b7ecc0ff0c335cb247751f33e8cb876fad7bddb0c827af2463211",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
-  "pt/guias/perdi-chave-predio-berlim": {
-    "date": "2026-12-20",
-    "fingerprint": "873ffe79fd3f064583983e468cb6585eeb5ab42d780699c71b07ffd9cc505153",
-    "baseline": "5afef344bf6641c4c58f0b87e1e1378e7fea297c"
+  "es/guias/perdi-llave-portal-berlin": {
+    "date": "2026-12-27",
+    "fingerprint": "ca311165ba12d9c0ced2305b59e9f867a501f74fb5bae145b3fc09770c61de33",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   },
-  "en/guides/key-turns-door-will-not-lock-berlin": {
-    "date": "2026-12-21",
-    "fingerprint": "ea3947b0b6c9e72f71fe1a66e1d57ac1b8d2aa8a6de57135476b462955336176",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
-  },
-  "es/guias/puerta-no-queda-cerrada-berlin": {
-    "date": "2026-12-21",
-    "fingerprint": "27862149f584ab368b6f4a8141c003e75d009b0bb8dcdbca64f58105fef73ee2",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
-  },
-  "pt/guias/chave-nao-gira-berlim": {
-    "date": "2026-12-21",
-    "fingerprint": "7717761a9bb4db67484f22616867bb0aa0bde39d39652558801b099fdf417f34",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
-  },
-  "ratgeber/zusatzschloss-vergleich": {
-    "date": "2026-12-21",
-    "fingerprint": "5ee3cdebf309db8322f08634b8a2a527e944c5c1d5a5d88058eddfca04f366cc",
-    "baseline": "7f400cb28a43f7e9c1d939901ed94f0da7ad104c"
+  "pt/guias/perdi-chave-apartamento-alugado-berlim": {
+    "date": "2026-12-27",
+    "fingerprint": "21f73cc61fbec4539537c1afefc8e0c165db0c7581d60dd2bfd67e27e48fef26",
+    "baseline": "b79a997bd104e5a453a083529d36a4b8873475c9"
   }
 }

@@ -4,18 +4,19 @@ export const internationalPages = {
     hreflang: "en",
     ogLocale: "en_GB",
     title: "Emergency Locksmith Berlin 24/7 | Door Opening from €59",
-    description: "Locked out in Berlin? Trust is a 24/7 emergency locksmith. Door opening from €59. Start your request in English on WhatsApp. Price agreed before travel.",
+    description: "English-speaking emergency locksmith in Berlin, 24/7. Door opening from €59. Call or message in English on WhatsApp for an arrival estimate and total quote.",
     h1: "Emergency Locksmith in Berlin – 24/7 Door Opening from €59",
     hero: "Locked out in Berlin and need help in English? Message Trust on WhatsApp in English or call our 24/7 emergency locksmith. We confirm the price for your door and the travel charge before setting off.",
-    heroFacts: ["24/7 emergency service", "Arrival in around 10–30 minutes", "Fixed price agreed by phone", "Shut, unlocked doors opened without damage"],
+    heroFacts: ["24/7 emergency service", "Arrival in around 10–30 minutes", "Fixed price agreed by phone", "Shut, unlocked doors usually opened without damage"],
     nav: { home: "Home", situations: "Lockout help", services: "Services", process: "How it works", prices: "Prices", faq: "FAQ", call: "Call now", menu: "Open menu", language: "Choose language" },
     whatsapp: {
       buttonText: "WhatsApp in English",
       label: "WhatsApp in English – start your locksmith request",
       message: "Hello, I need a locksmith in Berlin. I found the English page.\nCould you confirm your arrival time and the total price including travel and any surcharges?\nStreet, house number and postcode: \nEntrance or floor: \nDoor (pulled shut, locked with a key or unsure): \nKey (inside, lost or broken): ",
-      title: "What to include in your WhatsApp message",
+      title: "How to book a locksmith in Berlin in English",
       details: ["Your Berlin street, house number and postcode. Add the entrance or floor if needed.", "Whether the door shut behind you or is locked, and whether the key is inside, missing or broken.", "Say which language you prefer. Ask for the total for the described job, including the travel charge, before booking."]
     },
+    contactExtra: "<p><a href=\"https://wa.me/493040563878?text=Hello%2C%20I%20need%20a%20locksmith%20in%20Berlin.%20I%20found%20the%20English%20page.%0ACould%20you%20confirm%20your%20arrival%20time%20and%20the%20total%20price%20including%20travel%20and%20any%20surcharges%3F%0AStreet%2C%20house%20number%20and%20postcode%3A%20%0AEntrance%20or%20floor%3A%20%0ADoor%20(pulled%20shut%2C%20locked%20with%20a%20key%20or%20unsure)%3A%20%0AKey%20(inside%2C%20lost%20or%20broken)%3A%20\">Request a quote and estimated arrival time on WhatsApp</a>. Confirm the dispatch only after we have agreed the total price and arrival estimate.</p>",
     priceTitle: "Door opening prices from €59",
     priceIntro: "The table distinguishes a shut door, a locked door and cylinder replacement. Ask for the total, including travel and any agreed parts, before we set off.",
     pricePoints: [
@@ -37,7 +38,7 @@ export const internationalPages = {
     quickTitle: "Fast door opening when you are locked out in Berlin",
     quickParagraphs: [
       "Tell us whether the door shut behind you or was locked with a key, and if there is visible damage or a security lock. Distinguish your building entrance (Haustür) from your flat door (Wohnungstür).",
-      "For a shut apartment door that has not been locked, the daytime price starts at €59 including VAT. This type of door is opened without damage. A locked, damaged or defective door may require a different method, so we do not promise damage-free opening for every possible condition. The fixed price for the described job and the travel charge are agreed by phone before the technician sets off.",
+      "For a shut apartment door that has not been locked, the daytime price starts at €59 including VAT. In most cases, this type of door can be opened without damage. A locked, damaged or defective door may require a different method, so we do not promise damage-free opening for every possible condition. The fixed price for the described job and the travel charge are agreed by phone before the technician sets off.",
       "Arrival usually takes around 10–30 minutes, depending on your Berlin address, traffic and availability."
     ],
     trustTitle: "What you know before the locksmith starts",
@@ -45,7 +46,7 @@ export const internationalPages = {
     trust: [
       ["24/7 in Berlin", "Call during the day, at night, on weekends or on public holidays."],
       ["Price before travel", "The fixed price for the described work and the travel charge are confirmed by phone."],
-      ["No damage to shut doors", "A door that has only shut and has not been locked is opened without damage."],
+      ["Non-destructive door opening", "A door that has only shut and has not been locked can usually be opened without damage."],
       ["Key inside", "A key left on the inside does not increase our price for the opening."],
       ["Material by agreement", "A cylinder, lock or fitting is installed only after the need and cost are agreed."],
       ["Access check", "Proof that you are entitled to enter is checked before or immediately after opening."]
@@ -101,7 +102,7 @@ export const internationalPages = {
       ["How much does it cost to open a locked door?", "The listed opening prices are €89 during the day, €109 in the evening and €129 overnight, including VAT. We assess the lock and agree your price and travel charge before setting off."],
       ["Will the price change after you arrive?", "If inspection shows that different work or extra parts are needed, we explain the reason and price first. We carry out extra work only if you approve it."],
       ["Can I get an invoice for the locksmith visit?", "Yes. The approved work is shown on your invoice. If you need it addressed to your landlord or property manager, mention that before booking."],
-      ["Can you open a shut door without damage?", "Yes. We open doors without damage when they have only shut and have not been locked with a key. Locked, damaged or defective doors need a separate assessment."],
+      ["Can you open a shut door without damage?", "In most cases, yes, if the door has only shut and has not been locked with a key. Locked, damaged or defective doors need a separate assessment."],
       ["How do I tell if my door is shut or locked?", "Tell us whether anyone turned the key to lock it or it simply clicked shut behind you. If you are unsure, describe what happened and we will assess it."],
       ["Is there a locksmith near me in Berlin open now?", "Trust offers emergency door opening around the clock in Berlin. Call with your full address and postcode. We can tell you when we can reach you and what the visit will cost before you book."],
       ["Can I get a spare key cut at your address?", "Trust is a mobile locksmith. For a spare key, look for a key-cutting shop, called a Schlüsselladen. If the missing key has left you locked out, call or send us a WhatsApp message."],
@@ -129,17 +130,18 @@ export const internationalPages = {
     hreflang: "es",
     ogLocale: "es_ES",
     title: "Cerrajero en Berlín 24 horas desde 59 € | Trust",
-    description: "Cerrajero en Berlín disponible 24 horas. Apertura sin daños de puertas cerradas sin llave desde 59 €, llegada en 10–30 minutos y precio fijo por teléfono.",
+    description: "¿Cerrajero de urgencia en Berlín? Atención 24 horas y apertura de puertas desde 59 €. Escribe en español por WhatsApp y consulta el precio total antes de contratar.",
     h1: "Cerrajero en Berlín 24 horas – Apertura desde 59 €",
     hero: "¿Te has quedado fuera de casa en Berlín? Llama a Trust o escribe por WhatsApp en español para pedir un cerrajero de urgencia. Abrimos puertas en todo Berlín las 24 horas. Acordamos por teléfono el precio y el desplazamiento antes de salir.",
-    heroFacts: ["Servicio urgente 24 horas", "Llegada aproximada en 10–30 minutos", "Precio fijo acordado por teléfono", "Puertas cerradas sin llave, apertura sin daños"],
+    heroFacts: ["Servicio urgente 24 horas", "Llegada aproximada en 10–30 minutos", "Precio fijo acordado por teléfono", "Puertas cerradas sin echar la llave: normalmente sin daños"],
     nav: { home: "Inicio", situations: "Urgencias", services: "Servicios", process: "Cómo funciona", prices: "Precios", faq: "Preguntas", call: "Llamar ahora", menu: "Abrir menú", language: "Elegir idioma" },
     whatsapp: {
       label: "Solicitar un cerrajero por WhatsApp en español",
-      message: "Hola, necesito un cerrajero en Berlín. Llegué desde la página en español.\nCalle y código postal: \nPuerta cerrada o bloqueada con llave: \nProblema con la llave: ",
+      message: "Hola, necesito un cerrajero en Berlín. Llegué desde la página en español.\n¿Podéis confirmar el tiempo de llegada y el precio total con desplazamiento y posibles recargos?\nCalle, número y código postal: \nPortal o planta: \nPuerta (se cerró sola, cerrada con llave o no lo sé): \nProblema con la llave: ",
       title: "Qué enviar al cerrajero por WhatsApp",
       details: ["La calle, el número y el código postal de Berlín. Añade el portal o piso si hace falta.", "Si la puerta se ha cerrado sola o está bloqueada con llave. Indica si la llave está dentro, se perdió o se rompió.", "Indica el idioma que prefieres y pregunta por el precio del servicio y del desplazamiento antes de contratar."]
     },
+    contactExtra: "<p><strong>¿Se cerró la puerta sin echar la llave?</strong> Añade tu dirección al mensaje para preguntar cuánto tardamos en llegar y cuánto cuesta la apertura con el desplazamiento y los posibles recargos incluidos.</p><p><a href=\"https://wa.me/493040563878?text=Hola%2C%20os%20escribo%20desde%20la%20p%C3%A1gina%20en%20espa%C3%B1ol.%20La%20puerta%20se%20ha%20cerrado%20y%20no%20he%20echado%20la%20llave.%20%C2%BFCu%C3%A1nto%20tardar%C3%ADais%20en%20llegar%20y%20cu%C3%A1nto%20costar%C3%ADa%20en%20total%2C%20con%20desplazamiento%20y%20posibles%20recargos%20incluidos%3F%0ACalle%2C%20n%C3%BAmero%20y%20c%C3%B3digo%20postal%3A%20\" rel=\"noopener noreferrer\">Consultar precio y tiempo de llegada por WhatsApp</a></p>",
     priceTitle: "Precios de apertura de puertas desde 59 €",
     priceIntro: "La tabla distingue puerta sin bloquear, puerta bloqueada con llave y cambio de bombín. Confirma el total con desplazamiento y material antes de contratar.",
     pricePoints: [
@@ -161,7 +163,7 @@ export const internationalPages = {
     quickTitle: "Apertura urgente de puertas en Berlín",
     quickParagraphs: [
       "Indica la dirección, qué puerta no puedes abrir y si se cerró sola o con llave. Menciona daños visibles, un bombín protegido o una llave puesta por dentro. Si vives en una WG, explica si hay alguien dentro. No pidas un cambio de bombín de entrada: primero valoramos la apertura. Puedes escribirnos: «La puerta se cerró sola, no giré la llave y la llave está dentro».",
-      "La apertura diurna de una puerta cerrada sin llave parte de 59 € con IVA incluido. En este estado la abrimos sin daños. Una puerta bloqueada, una cerradura averiada o una puerta ya dañada necesita otra valoración, por lo que no prometemos una apertura sin daños para cualquier situación. Antes de acudir se acuerdan el precio fijo del caso descrito y el desplazamiento.",
+      "La apertura diurna de una puerta cerrada sin llave parte de 59 € con IVA incluido. En este estado normalmente podemos abrirla sin daños. Una puerta bloqueada, una cerradura averiada o una puerta ya dañada necesita otra valoración, por lo que no prometemos una apertura sin daños para cualquier situación. Antes de acudir se acuerdan el precio fijo del caso descrito y el desplazamiento.",
       "El servicio está disponible día y noche. La llegada suele tardar unos 10–30 minutos, según la dirección y el tráfico. Al contactar damos una previsión para el lugar concreto; las obras, los atascos o un servicio anterior pueden influir en el tiempo de viaje."
     ],
     trustTitle: "Información que queda clara antes de la salida",
@@ -169,7 +171,7 @@ export const internationalPages = {
     trust: [
       ["Disponible 24 horas", "Puedes contactar por la mañana, de noche, durante el fin de semana o en festivo."],
       ["Precio antes de salir", "El precio fijo del trabajo descrito y el desplazamiento se acuerdan por teléfono."],
-      ["Puerta cerrada sin daños", "Si la puerta solo se ha cerrado y no está bloqueada con llave, se abre sin daños."],
+      ["Apertura sin daños cuando es posible", "Si la puerta solo se ha cerrado y no está bloqueada con llave, normalmente podemos abrirla sin daños."],
       ["Llave por dentro", "Una llave puesta o dejada en el interior no aumenta el precio de la apertura."],
       ["Material autorizado", "Solo se instala un bombín, una cerradura o un herraje después de acordar su coste."],
       ["Control de acceso", "Comprobamos que puedes entrar en la vivienda antes o justo después de abrir."]
@@ -219,7 +221,7 @@ export const internationalPages = {
     faqs: [
       ["¿Cuánto cuesta un cerrajero de urgencia en Berlín?", "Abrir una puerta que se ha cerrado sin llave cuesta desde 59 € de 07 a 20 h, 79 € de 20 a 00 h y 99 € de 00 a 07 h, con IVA. Una puerta bloqueada con llave tiene otra tarifa. Antes de salir acordamos por teléfono el precio del trabajo y el desplazamiento. El material y los extras requieren tu aprobación."],
       ["¿Puedo escribir por WhatsApp en español si no hablo alemán?", "Sí. Puedes iniciar la solicitud en español por WhatsApp. Envía la calle y el código postal, indica si la puerta está bloqueada con llave y explica qué pasó con la llave. Si prefieres una llamada en español, pregunta primero por la disponibilidad."],
-      ["¿Se puede abrir la puerta sin causar daños?", "Sí, cuando solo se ha cerrado y no está bloqueada con llave. Una puerta bloqueada, averiada o dañada necesita una valoración individual."],
+      ["¿Se puede abrir la puerta sin causar daños?", "En la mayoría de los casos, sí, si solo se ha cerrado y no está bloqueada con llave. Una puerta bloqueada, averiada o dañada necesita una valoración individual."],
       ["¿Cuánto tardáis en llegar?", "Según la dirección de Berlín y el tráfico, la llegada suele tardar unos 10–30 minutos. Al llamar damos una previsión para tu ubicación."],
       ["¿Hay un cerrajero cerca de mí abierto ahora en Berlín?", "Atendemos urgencias las 24 horas en Berlín. Escribe por WhatsApp con la calle, el número y el código postal. Te decimos cuándo podemos llegar y cuánto cuesta el servicio con desplazamiento."],
       ["¿Dónde puedo hacer una copia de la llave?", "Para una copia normal busca una tienda de llaves, llamada Schlüsselladen en alemán. Trust es un servicio móvil. Si la has perdido y no puedes entrar, indícanos la dirección y si la puerta está cerrada con llave."],
@@ -238,17 +240,18 @@ export const internationalPages = {
     hreflang: "pt-BR",
     ogLocale: "pt_BR",
     title: "Chaveiro em Berlim 24 horas a partir de 59 € | Trust",
-    description: "Chaveiro em Berlim disponível 24 horas. Abertura sem danos de portas apenas fechadas a partir de 59 €, chegada em 10–30 minutos e preço fixo por telefone.",
+    description: "Chaveiro ou serralheiro de urgência em Berlim, 24 horas. Abertura de portas a partir de 59 €. WhatsApp em português e preço combinado antes da saída.",
     h1: "Chaveiro em Berlim 24 horas – Abertura a partir de 59 €",
     hero: "Ficou do lado de fora do apartamento em Berlim? Ligue para a Trust ou envie uma mensagem em português pelo WhatsApp. Nosso serviço de chaveiro 24 horas faz abertura de portas em toda Berlim. Combinamos o preço e o deslocamento por telefone antes de sair.",
-    heroFacts: ["Atendimento de emergência 24 horas", "Chegada aproximada em 10–30 minutos", "Preço fixo combinado por telefone", "Porta apenas fechada, abertura sem danos"],
+    heroFacts: ["Atendimento de emergência 24 horas", "Chegada aproximada em 10–30 minutos", "Preço fixo combinado por telefone", "Porta apenas fechada: abertura normalmente sem danos"],
     nav: { home: "Início", situations: "Emergências", services: "Serviços", process: "Como funciona", prices: "Preços", faq: "Dúvidas", call: "Ligar agora", menu: "Abrir menu", language: "Escolher idioma" },
     whatsapp: {
       label: "Solicitar um chaveiro pelo WhatsApp em português",
-      message: "Olá, preciso de um chaveiro em Berlim. Vim pela página em português.\nRua e código postal: \nA porta só fechou ou está trancada: \nProblema com a chave: ",
+      message: "Olá, preciso de um chaveiro/serralheiro em Berlim. Vim pela página em português.\nPodem confirmar a previsão de chegada e o valor total com deslocamento e eventuais adicionais?\nRua, número e código postal: \nEntrada e andar/piso: \nPorta (só fechou, está trancada/fechada à chave ou não sei): \nProblema com a chave: ",
       title: "O que enviar pelo WhatsApp",
       details: ["Rua, número e código postal em Berlim. Se precisar, informe também a entrada e o andar.", "Diga se a porta só bateu ou se está trancada com a chave. Informe se a chave ficou dentro, sumiu ou quebrou.", "Indique o idioma que prefere e pergunte o valor do serviço e do deslocamento antes de confirmar."]
     },
+    contactExtra: "<p><a href=\"https://wa.me/493040563878?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro%2Fserralheiro%20em%20Berlim.%20Vim%20pela%20p%C3%A1gina%20em%20portugu%C3%AAs.%0APodem%20confirmar%20a%20previs%C3%A3o%20de%20chegada%20e%20o%20valor%20total%20com%20deslocamento%20e%20eventuais%20adicionais%3F%0ARua%2C%20n%C3%BAmero%20e%20c%C3%B3digo%20postal%3A%20%0AEntrada%20e%20andar%2Fpiso%3A%20%0APorta%20(s%C3%B3%20fechou%2C%20est%C3%A1%20trancada%2Ffechada%20%C3%A0%20chave%20ou%20n%C3%A3o%20sei)%3A%20%0AProblema%20com%20a%20chave%3A%20\">Consultar o preço total e a previsão de chegada pelo WhatsApp</a></p>",
     priceTitle: "Preços de abertura de porta a partir de 59 €",
     priceIntro: "A tabela distingue porta apenas fechada, porta trancada e troca do cilindro. Antes da saída, confirme o valor total com deslocamento e eventual material autorizado.",
     pricePoints: [
@@ -270,7 +273,7 @@ export const internationalPages = {
     quickTitle: "Abertura de porta para quem ficou do lado de fora em Berlim",
     quickParagraphs: [
       "Informe se a porta apenas bateu ou foi trancada com a chave, se há proteção no cilindro ou dano visível. Em Berlim, quem procura um serralheiro de urgência (Portugal) ou um chaveiro de emergência (Brasil) pode pedir o mesmo serviço à Trust. Se perdeu a chave do prédio, avise a administração do imóvel (Hausverwaltung).",
-      "Durante o dia, a abertura de uma porta apenas fechada começa em 59 €, com IVA incluído. Nesse estado, fazemos a abertura sem danos. Uma porta trancada, danificada ou com fechadura defeituosa exige outra avaliação; por isso, não prometemos abertura sem danos em qualquer condição. O preço fixo para o serviço descrito e o deslocamento são combinados antes da saída.",
+      "Durante o dia, a abertura de uma porta apenas fechada começa em 59 €, com IVA incluído. Nesse estado, normalmente conseguimos abrir sem danos. Uma porta trancada, danificada ou com fechadura defeituosa exige outra avaliação; por isso, não prometemos abertura sem danos em qualquer condição. O preço fixo para o serviço descrito e o deslocamento são combinados antes da saída.",
       "A chegada costuma levar cerca de 10–30 minutos, dependendo do endereço, do trânsito e da disponibilidade. Informe a localização para receber uma previsão."
     ],
     trustTitle: "O que fica combinado antes do deslocamento",
@@ -278,7 +281,7 @@ export const internationalPages = {
     trust: [
       ["Atendimento 24 horas", "Você pode entrar em contato de manhã, à noite, no fim de semana ou em feriados."],
       ["Preço antes da saída", "O valor fixo do serviço descrito e o deslocamento são combinados por telefone."],
-      ["Porta fechada sem danos", "Se a porta apenas bateu e não foi trancada com a chave, ela é aberta sem danos."],
+      ["Abertura sem danos quando possível", "Se a porta apenas bateu e não foi trancada com a chave, normalmente conseguimos abri-la sem danos."],
       ["Chave do lado de dentro", "Uma chave deixada ou inserida por dentro não aumenta o preço da abertura."],
       ["Material autorizado", "Cilindro, fechadura ou ferragem só são instalados depois de combinar a necessidade e o custo."],
       ["Verificação de acesso", "A autorização para entrar é conferida antes ou logo depois da abertura."]
@@ -328,7 +331,7 @@ export const internationalPages = {
     faqs: [
       ["Quanto custa chamar um chaveiro de emergência em Berlim?", "A abertura de uma porta que só bateu custa a partir de 59 € das 07h às 20h, 79 € das 20h à meia-noite e 99 € da meia-noite às 07h, com IVA. Porta trancada com a chave tem outra tarifa. Combinamos o valor do serviço e do deslocamento por telefone antes da saída. Materiais ou serviços extras precisam da sua aprovação."],
       ["Posso chamar um chaveiro pelo WhatsApp sem falar alemão?", "Sim. Você pode iniciar a solicitação em português pelo WhatsApp. Envie a rua, o código postal e explique se a porta está trancada e onde ficou a chave. Se preferir falar por telefone em português, consulte a disponibilidade antes."],
-      ["A porta pode ser aberta sem danos?", "Sim, quando apenas fechou e não foi trancada com a chave. Porta trancada, danificada ou defeituosa precisa de avaliação individual."],
+      ["A porta pode ser aberta sem danos?", "Na maioria dos casos, sim, quando apenas fechou e não foi trancada com a chave. Porta trancada, danificada ou defeituosa precisa de avaliação individual."],
       ["Em quanto tempo vocês chegam?", "Conforme o endereço em Berlim e o trânsito, a chegada costuma levar cerca de 10–30 minutos. Ao ligar, damos uma previsão para o local."],
       ["Tem chaveiro perto de mim agora em Berlim?", "A Trust atende emergências 24 horas na cidade de Berlim. Envie rua, número e código postal pelo WhatsApp. Informamos quando conseguimos chegar e combinamos o valor total com deslocamento antes da saída."],
       ["A porta bateu e tranquei a chave dentro. O que escrevo em alemão?", "Se a porta só bateu com a chave dentro, você pode dizer: Die Tür ist zugefallen und der Schlüssel ist drinnen. Também pode escrever em português e enviar o endereço completo."],

@@ -91,8 +91,10 @@ export const priorityDistrictPages = {
     intro: [
       "Prenzlauer Berg verbindet sanierte Altbauten, moderne Wohnhäuser und Gewerberäume. Entsprechend unterschiedlich sind Türblatt, Einsteckschloss, Profilzylinder und Beschlag. Wer ausgesperrt ist, braucht keine pauschale Aussage, sondern eine Einschätzung der konkreten Konstruktion. Deshalb fragen wir schon am Telefon, ob die Tür verriegelt wurde, ein Schlüssel auf der Innenseite steckt oder ein sichtbarer Defekt vorliegt.",
       "Eine lediglich zugefallene und nicht abgeschlossene Tür öffnen wir ohne Beschädigung. Bei abgeschlossenen Türen oder alten, schwergängigen Bauteilen prüfen wir vor Ort zunächst die technische Situation. Erst danach erklären wir den nächsten Schritt. Zusätzliche Arbeit und Material, etwa ein neuer Schließzylinder, werden separat benannt und nur mit Ihrer Zustimmung ausgeführt. So bleiben Türöffnung und mögliche Reparatur klar voneinander getrennt.",
-      "Einsatz in Prenzlauer Berg: In einem Studentenwohnheim war eine Tür zugefallen. Wir öffneten sie beschädigungsfrei."
+      "Einsatz in Prenzlauer Berg: In einem Studentenwohnheim war eine Tür zugefallen. Wir öffneten sie beschädigungsfrei.",
+      "Fehlt statt des Zimmerschlüssels ein elektronischer Chip, ist zuerst die Verwaltung des Wohnheims gefragt. Unser Ratgeber zum verlorenen Transponder erklärt die Unterschiede zwischen Sperrung, Ersatzmedium und Türöffnung."
     ],
+    introReferences: { 3: ["Ratgeber zum verlorenen Transponder", "/ratgeber/transponder-studentenwohnheim-verloren-berlin/"] },
     arrivalTitle: "10–30 Minuten bis zur gemeldeten Adresse",
     arrival: "Kollwitzkiez, Helmholtzkiez, Bötzowviertel, Schönhauser Allee und Winsviertel erreichen wir abhängig von der konkreten Anschrift und dem Verkehr in 10–30 Minuten. In Straßen mit eingeschränkter Zufahrt, Lieferverkehr oder dichter Parkplatzsituation kann der Weg bis zur Haustür länger dauern. Teilen Sie uns deshalb neben Straße und Hausnummer auch Hinterhof, Seitenflügel, Etage und eine erreichbare Mobilnummer mit.",
     servicesTitle: "Schlüsseldienst-Leistungen in Prenzlauer Berg",

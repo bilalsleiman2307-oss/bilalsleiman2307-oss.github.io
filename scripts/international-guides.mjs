@@ -199,5 +199,152 @@ export const internationalGuides = {
     "Se perdeu a chave do prédio, veja o que comunicar à administração",
     "/pt/guias/perdi-chave-predio-berlim/"
   ]
-}
+},
+  "en/guides/locked-out-student-residence-berlin": {
+    "parent": "en/locksmith-berlin",
+    "title": "Locked out of a student residence in Berlin? What to do",
+    "h1": "Locked out of your student residence in Berlin?",
+    "description": "Outside your Berlin dorm room without a key? Find out who to call, how to confirm access and when an emergency locksmith is appropriate.",
+    "published": "2026-12-27",
+    "label": "Practical help for students",
+    "guideHeading": "Practical locksmith guides for Berlin",
+    "back": "Emergency locksmith in Berlin",
+    "sourceLabel": "Official residence information",
+    "intro": "You have just gone downstairs to collect a parcel, your dorm room door shuts behind you and your keys are inside. Start with the emergency or reception contact for your residence. If that service cannot arrange access and a locksmith is permitted, explain exactly which door is shut. That matters more than simply saying that you have lost your key.",
+    "sections": [
+      [
+        "Step 1: Work out where you are locked out",
+        "In a Berlin student residence, the entrance to the building, the door to a shared corridor and the door to your individual room may be controlled by different systems. If you can get into the building but not into your room, tell the person you contact that the room door shut behind you. If you cannot even enter the building, say so instead.",
+        "If the door is actually locked with a key or has an electronic fault, do not describe it as a simple shut door just to obtain a lower quotation. The job and price may be different."
+      ],
+      [
+        "Step 2: Contact the residence before booking an external locksmith",
+        "Check the welcome email, residence noticeboard or housing portal for the after-hours contact. The studierendenWERK Berlin has a published emergency service for its own residences; private student halls may have a different arrangement. Have the name of the residence and your room number ready. Ask if staff can arrange entry and whether an external locksmith may be booked.",
+        "If an external service is authorised, ask the residence how to confirm your occupancy and whether you or the residence will be responsible for arranging the appointment. You can avoid paying twice if the housing provider is already sending someone."
+      ],
+      [
+        "Step 3: What if your ID is inside the room?",
+        "A locksmith needs to establish that the person requesting entry is entitled to access that particular room. Tell the service that your physical ID is inside before they travel. A resident portal, housing confirmation or an authorised residence contact may help; ask which form of confirmation is acceptable instead of assuming that a digital document alone is sufficient.",
+        "Keep your phone charged and stay reachable. Meet the technician at the agreed entrance. Do not send sensitive identity details in a public group chat."
+      ],
+      [
+        "What to text in English",
+        "Here is a message for your residence: “I’m locked out of my room at [residence, room number]. My key is inside and the door shut behind me. Can the emergency service help, or may I arrange a locksmith?”",
+        "If the residence permits a locksmith, send the street, house number, postcode, entrance and floor. State whether the key is inside or missing and whether the door was locked. Ask for the total quote including travel and any agreed additional charges, and for an estimated arrival time before confirming."
+      ],
+      [
+        "When Trust can help",
+        "Trust has opened a shut door at a student residence in Prenzlauer Berg. The specific door and the resident's authorisation determine the appropriate next step; there is no blanket assurance that every residence uses a conventional lock. For a shut, unlocked door that can be assessed as such, published daytime opening prices start at €59 including VAT, with the travel charge and total agreed before dispatch. Locked or defective doors need a separate assessment.",
+        "If your electronic access card is missing rather than a mechanical door being shut, report that to the residence so it can advise on a replacement and access permissions. If you need a locksmith for an authorised opening, you can start your request in English through the contact options below."
+      ]
+    ],
+    "sources": [
+      [
+        "studierendenWERK Berlin – Emergency service for its residences",
+        "https://www.stw.berlin/en/housing/faq/emergency-service.html"
+      ]
+    ],
+    "related": [
+      "Lost your keys on public transport in Berlin?",
+      "/en/guides/lost-keys-on-public-transport-berlin/"
+    ]
+  },
+  "es/guias/perdi-llave-portal-berlin": {
+    "parent": "es/cerrajero-berlin",
+    "title": "Perdí la llave del portal en Berlín: qué hacer",
+    "h1": "He perdido la llave del portal de mi edificio en Berlín: ¿qué hago?",
+    "description": "Si pierdes la llave del portal de un edificio en Berlín, avisa a la administración, distingue el acceso común de tu piso y acuerda cualquier apertura.",
+    "published": "2026-12-27",
+    "label": "Guía de acceso a edificios",
+    "guideHeading": "Guías de cerrajería y acceso en Berlín",
+    "back": "Cerrajero de urgencia en Berlín",
+    "sourceLabel": "Información oficial",
+    "intro": "Has perdido la llave del portal al volver a casa en Berlín. Aunque tengas otra llave para el piso, puede que no puedas entrar en el edificio. Informa a la administración de la finca y pregunta qué procedimiento tiene para el acceso comunitario. No encargues por tu cuenta un cambio de bombín en el portal.",
+    "sections": [
+      [
+        "Primero distingue el portal de la puerta de tu piso",
+        "En Alemania, Haustür suele referirse a la entrada común del edificio y Wohnungstür a la puerta de la vivienda. Una misma llave puede abrir las dos, o puede haber llaves diferentes. Haz una lista de las que faltan: portal, piso, garaje, trastero o buzón. Si utilizabas una tarjeta o un chip, descríbelo como tal.",
+        "Si estás en la calle pero tu llave de vivienda sigue contigo, tu problema inmediato es el acceso al portal. Si ya puedes entrar en el edificio pero no en tu piso, es una situación diferente. Dilo claramente para que no se solicite un trabajo innecesario."
+      ],
+      [
+        "Avisa a la Hausverwaltung",
+        "La Hausverwaltung es la administración del inmueble. Comunica qué llave falta, cuándo la usaste por última vez y si llevaba una etiqueta o documentos con tu dirección. Si no sabes qué puertas abría exactamente, pide a la administración que compruebe el sistema. No publiques una foto detallada de la llave ni tu dirección junto al aviso de pérdida.",
+        "Una llave de un sistema compartido puede requerir una copia autorizada o una decisión sobre el acceso del edificio. Si era un medio electrónico, consulta si la administración puede bloquearlo. La respuesta depende de la instalación; no des por hecho que hay que sustituir todas las cerraduras."
+      ],
+      [
+        "Mensaje en alemán que puedes enviar a la administración",
+        "«Guten Tag, ich habe den Haustürschlüssel meines Wohnhauses verloren. Welche Zugänge betrifft der Schlüssel, und wie kann ich einen Ersatz erhalten? Ich wohne in [Adresse, Wohnung].» Significa que has perdido la llave de la entrada y preguntas qué accesos están afectados y cómo obtener otra.",
+        "Si además no puedes entrar ahora, añade: «Ich stehe vor dem Haus und komme nicht hinein. Können Sie mir sagen, wer den Zugang organisieren kann?» Explica que estás fuera y necesitas saber quién puede organizar la entrada."
+      ],
+      [
+        "Si necesitas entrar hoy",
+        "Pregunta si la administración, el conserje o una persona autorizada puede ayudarte. Si hace falta un servicio externo, aclara quién puede encargarlo y qué puerta se debe abrir. La autorización para entrar en tu propio piso no constituye por sí sola autorización para modificar una cerradura comunitaria.",
+        "Si se perdió la llave en la ciudad, consulta el Fundbüro de Berlín o la oficina de objetos perdidos del transporte correspondiente. Una notificación de pérdida es útil, pero puede tardar: no sustituye un plan para entrar hoy. Conserva cualquier referencia que te den."
+      ],
+      [
+        "Cuándo contactar con un cerrajero",
+        "Si también has perdido la llave de tu piso y necesitas una apertura autorizada, Trust puede valorar el estado de la puerta y acordar precio y desplazamiento antes de salir. Si quieres cambiar el bombín por motivos de seguridad, discute primero la situación con la administración o el propietario y solicita un presupuesto separado. No prometemos que la apertura o la sustitución de una pieza resuelva todos los accesos del edificio.",
+        "Puedes escribirnos en español indicando calle, código postal, puerta afectada y si está cerrada con llave o solo se cerró. Pregunta por el precio total antes de confirmar."
+      ]
+    ],
+    "sources": [
+      [
+        "Berlín: oficinas de objetos perdidos (información en alemán)",
+        "https://www.berlin.de/tourismus/infos/1735948-1721039-fundbueros-in-berlin.html"
+      ]
+    ],
+    "related": [
+      "Si no puedes entrar en tu piso compartido (WG)",
+      "/es/guias/puerta-piso-compartido-berlin/"
+    ]
+  },
+  "pt/guias/perdi-chave-apartamento-alugado-berlim": {
+    "parent": "pt/chaveiro-berlim",
+    "title": "Perdi a chave do apartamento alugado em Berlim: e agora?",
+    "h1": "Perdi a chave do apartamento alugado em Berlim: preciso trocar o cilindro?",
+    "description": "Perdeu a chave da casa alugada em Berlim? Saiba quando recuperar o acesso, conversar com o proprietário e pedir uma avaliação do cilindro.",
+    "published": "2026-12-27",
+    "label": "Guia prático para inquilinos",
+    "guideHeading": "Guias de chaveiro e serralheiro em Berlim",
+    "back": "Chaveiro de urgência em Berlim",
+    "sourceLabel": "Informações úteis",
+    "intro": "Você ainda consegue entrar no apartamento alugado em Berlim com uma chave de reserva, mas a original desapareceu. Trocar o cilindro da fechadura não é automaticamente necessário. Antes de encomendar qualquer trabalho, identifique quais portas a chave abria e se alguém poderia relacioná-la ao seu endereço; depois combine a solução com o senhorio ou a administração.",
+    "sections": [
+      [
+        "O primeiro objetivo é voltar para casa",
+        "Se tiver uma chave de reserva autorizada, pode resolver o acesso sem chamar um serviço de emergência. Se não consegue entrar, diga se é a porta do próprio apartamento que está fechada, se foi fechada à chave ou se há uma avaria. A abertura de uma porta e a troca de uma peça são trabalhos diferentes.",
+        "Caso tenha perdido também a carteira ou documentos com o endereço, informe isso no pedido de avaliação. Uma reserva permite entrar, mas não impede que a chave desaparecida seja usada por outra pessoa."
+      ],
+      [
+        "Avalie o risco em vez de trocar peças por impulso",
+        "Uma chave solta sem identificação perdida longe do prédio é uma situação diferente de um molho de chaves que desapareceu junto com um documento que indica a morada. Descreva o caso sem divulgar a morada em anúncios públicos de objetos perdidos. Pergunte ao proprietário ou à administração quais medidas consideram adequadas.",
+        "Se a chave só abria a porta privada do apartamento, a avaliação concentra-se nesse acesso. Se também abria a entrada comum, explique isso e consulte a administração antes de alterar qualquer componente. Há um guia separado abaixo sobre a chave do prédio."
+      ],
+      [
+        "O que perguntar antes de autorizar a troca",
+        "Em alemão, um cilindro de fechadura é um Schließzylinder. A fechadura em si (Schloss) é outra peça. Perder uma chave não significa que ambas estejam avariadas. Peça que expliquem qual componente seria substituído, por quê e quantas chaves acompanham o novo cilindro.",
+        "Como imóvel alugado, combine com o proprietário ou a Hausverwaltung a solução, as peças aceitas e o que fazer com as chaves restantes. Não há um valor universal a pagar por uma chave desaparecida: registe por escrito quem autoriza o trabalho e como serão tratados os custos, sem presumir cobertura de seguro."
+      ],
+      [
+        "Exemplo: você ainda tem a chave de reserva",
+        "Imagine que a chave perdida não tinha identificação e foi extraviada num trajeto pela cidade. Com a reserva, você consegue entrar normalmente. Nesse cenário, pode comunicar o ocorrido, procurar o objeto perdido no Fundbüro e pedir uma avaliação do risco sem encomendar uma abertura de emergência.",
+        "Se o molho perdido estiver claramente ligado ao endereço, a prioridade é esclarecer a segurança com quem administra o imóvel. Uma eventual troca autorizada pode ser planeada separadamente da abertura. Este exemplo é apenas ilustrativo, não uma avaliação de um caso real."
+      ],
+      [
+        "Como pedir orçamento à Trust",
+        "Envie a rua, número e código postal, indique que se trata de um apartamento alugado e diga se ainda consegue entrar. Se a porta estiver aberta, explique que pretende uma avaliação da troca do cilindro, não uma abertura de emergência. Se estiver do lado de fora, descreva o estado da porta.",
+        "Pode iniciar o pedido em português por WhatsApp. Antes de sair, combinamos o preço do serviço descrito e o deslocamento. Só instalamos material após explicar e obter a sua aprovação. Se a peça pertence a um sistema compartilhado, a administração deve ser envolvida antes de qualquer alteração."
+      ]
+    ],
+    "sources": [
+      [
+        "Berlim: serviços de objetos perdidos (em alemão)",
+        "https://www.berlin.de/tourismus/infos/1735948-1721039-fundbueros-in-berlin.html"
+      ]
+    ],
+    "related": [
+      "Perdeu também a chave da entrada do prédio?",
+      "/pt/guias/perdi-chave-predio-berlim/"
+    ]
+  }
 };
